@@ -1,27 +1,57 @@
 [
   {
-    "hash": "4458fc1",
+    "hash": "5a31ebb",
+    "date": "2026-11-28T20:33:45+08:00",
+    "message": "chore: 每日公告：发布【2026-11-28】游戏资源更新通知（5 条新资源）",
+    "url": "https://github.com/xi7ang/GameHub/commit/5a31ebb2cb5b1f89241939f7cac0be46b14a524a"
+  },
+  {
+    "hash": "c3dae5c",
+    "date": "2026-11-28T07:21:00+08:00",
+    "message": "sync: 新增资源《重燃炉火：悠闲酒馆生活/Rekindled Cozy Tavern Life  》",
+    "url": "https://github.com/xi7ang/GameHub/commit/c3dae5c37d386f3990f39b821d6c1b6287de4ebd"
+  },
+  {
+    "hash": "341650a",
     "date": "2026-11-28T07:15:52+08:00",
     "message": "sync: 新增资源《一起开电脑店/PC Store Together   Build.2690919》",
-    "url": "https://github.com/xi7ang/GameHub/commit/4458fc17a46f0b1874674a1c7a1db389c64e8f44"
+    "url": "https://github.com/xi7ang/GameHub/commit/341650a8ba128758480da169b13c5a6ed2ab7e10"
   },
   {
-    "hash": "8ede91a",
+    "hash": "5413b1b",
     "date": "2026-11-28T07:12:27+08:00",
     "message": "sync: 新增资源《钢铁之泪|金属之泪 /Tears of Metal / 单机+联机   v0.2》",
-    "url": "https://github.com/xi7ang/GameHub/commit/8ede91a5fdf74b22937d47194209b343a683f443"
+    "url": "https://github.com/xi7ang/GameHub/commit/5413b1bb147e48b15f8766939dece4934e9053a7"
   },
   {
-    "hash": "cf51586",
+    "hash": "7f6a84b",
     "date": "2026-11-28T07:08:43+08:00",
     "message": "sync: 新增资源《开拓物语/Frontier Tale   v2.1.6   免安装中文版》",
-    "url": "https://github.com/xi7ang/GameHub/commit/cf515868e4ab9a31e528ff5cd5463ac318b44095"
+    "url": "https://github.com/xi7ang/GameHub/commit/7f6a84bd03ae50e621c510a06d6d3d6ac41a8a70"
   },
   {
-    "hash": "88e4dc3",
+    "hash": "7170d1b",
     "date": "2026-11-28T07:05:07+08:00",
     "message": "sync: 新增资源《尼瓦利斯之夜/ Nivalis Nights    v1.1.0045    免》",
-    "url": "https://github.com/xi7ang/GameHub/commit/88e4dc3fa5961a0ddf74e8757be6ce23a4384316"
+    "url": "https://github.com/xi7ang/GameHub/commit/7170d1b705dabdf0857eaf9d81b5941921977159"
+  },
+  {
+    "hash": "5e32466",
+    "date": "2026-11-27T21:12:07+08:00",
+    "message": "data: 分类修正 2 条（深海拓荒者 other→action，天坑追匪 visual-novel→adventure）",
+    "url": "https://github.com/xi7ang/GameHub/commit/5e3246656365661be619efa599188f351774e474"
+  },
+  {
+    "hash": "8a0798e",
+    "date": "2026-11-27T21:03:06+08:00",
+    "message": "data: 每日自动补齐新资源 Steam 资料",
+    "url": "https://github.com/xi7ang/GameHub/commit/8a0798ea3c5aa13365908d949ec8da5b2e50a924"
+  },
+  {
+    "hash": "aa48307",
+    "date": "2026-11-27T20:32:39+08:00",
+    "message": "covers: add official Steam covers 3052510, 2124120, 5457010, 3636770",
+    "url": "https://github.com/xi7ang/GameHub/commit/aa4830796cd614b00b839bb3e71071fc24a31b22"
   },
   {
     "hash": "7265d6f",
@@ -148,35 +178,5 @@
     "date": "2026-11-25T11:45:36+08:00",
     "message": "sync: 新增资源《不/存在的莉莉丝 /The NOexistenceN of Lilith    》",
     "url": "https://github.com/xi7ang/GameHub/commit/af7860498efa91cf6ac8610e280e0c4107ca7ec6"
-  },
-  {
-    "hash": "235257b",
-    "date": "2026-11-25T11:42:27+08:00",
-    "message": "sync: 新增资源《恋爱字节/lovebyte.exe   Build.26796971   免安装》",
-    "url": "https://github.com/xi7ang/GameHub/commit/235257b13f1faf9635b89b2bac50028cab2bd667"
-  },
-  {
-    "hash": "060c569",
-    "date": "2026-11-25T07:07:08+08:00",
-    "message": "sync: 新增资源《连锁城邦 类Rogue城市营造游戏/Combolands Roguelike C》",
-    "url": "https://github.com/xi7ang/GameHub/commit/060c569a9f6ad8628c83d2d32115c07d73422fe2"
-  },
-  {
-    "hash": "1255b06",
-    "date": "2026-11-24T20:31:43+08:00",
-    "message": "chore: 每日公告：发布【2026-11-24】游戏资源更新通知（1 条新资源）",
-    "url": "https://github.com/xi7ang/GameHub/commit/1255b062b8998fd6c5d6d0888a060630108d2b4c"
-  },
-  {
-    "hash": "d08c65b",
-    "date": "2026-11-24T07:39:51+08:00",
-    "message": "data: 每日自动补齐新资源 Steam 资料",
-    "url": "https://github.com/xi7ang/GameHub/commit/d08c65b270b8626c4a29321adc9f7f27eafb0301"
-  },
-  {
-    "hash": "2d6e085",
-    "date": "2026-11-24T07:04:56+08:00",
-    "message": "sync: 新增资源《盛夏的我们 /Love in Summer    Build.26664842 》",
-    "url": "https://github.com/xi7ang/GameHub/commit/2d6e085ef5831132306ab91c1816381a1b12c281"
   }
 ]
