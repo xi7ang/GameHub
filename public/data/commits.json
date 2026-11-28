@@ -1,5 +1,11 @@
 [
   {
+    "hash": "9713a3b",
+    "date": "2026-11-29T07:12:18+08:00",
+    "message": "sync: 新增资源《破灭的御宅族/Doomed Otaku   Build.26889311   免》",
+    "url": "https://github.com/xi7ang/GameHub/commit/9713a3b110217193353ea0d57327b235de2d9fcb"
+  },
+  {
     "hash": "b699298",
     "date": "2026-11-29T07:08:44+08:00",
     "message": "sync: 新增资源《酒店建筑师/Hotel Architect    v1.1.0.15     免》",
@@ -172,11 +178,5 @@
     "date": "2026-11-25T12:42:07+08:00",
     "message": "sync: 新增资源《蓬莱的雪/Snow of Penglai   Build.26644878   》",
     "url": "https://github.com/xi7ang/GameHub/commit/07b72e758edd7dad99fc362fd9636d8accf52b42"
-  },
-  {
-    "hash": "d15e70d",
-    "date": "2026-11-25T11:54:12+08:00",
-    "message": "sync: 新增资源《摇滚乐队模拟器/Rock Band Simulator   Build.2681》",
-    "url": "https://github.com/xi7ang/GameHub/commit/d15e70d3d9b05e64d32708622bf90c4c5512fd1d"
   }
 ]
