@@ -1,5 +1,17 @@
 [
   {
+    "hash": "6c00b19",
+    "date": "2026-11-29T20:31:23+08:00",
+    "message": "chore: 每日公告：发布【2026-11-29】游戏资源更新通知（4 条新资源）",
+    "url": "https://github.com/xi7ang/GameHub/commit/6c00b19bbcc691b6762e5e66c985d5421c049dc9"
+  },
+  {
+    "hash": "7cf9e31",
+    "date": "2026-11-29T07:15:58+08:00",
+    "message": "sync: 新增资源《重金属死亡罐头/Heavy Metal Death Can   Build.25》",
+    "url": "https://github.com/xi7ang/GameHub/commit/7cf9e316bc388c02462501d5e0020e03aa8f91f1"
+  },
+  {
     "hash": "9713a3b",
     "date": "2026-11-29T07:12:18+08:00",
     "message": "sync: 新增资源《破灭的御宅族/Doomed Otaku   Build.26889311   免》",
@@ -166,17 +178,5 @@
     "date": "2026-11-25T14:16:54+08:00",
     "message": "covers: add official header for Love in Summer (4767430)",
     "url": "https://github.com/xi7ang/GameHub/commit/507d53ce13bb441277f80538d1a722e5f26db273"
-  },
-  {
-    "hash": "37544f8",
-    "date": "2026-11-25T14:12:37+08:00",
-    "message": "sync: 新增资源《编程农场/The Farmer Was Replaced   Build.267》",
-    "url": "https://github.com/xi7ang/GameHub/commit/37544f8d2d414c27ecd4d8857d5fcbb763d3ba3d"
-  },
-  {
-    "hash": "07b72e7",
-    "date": "2026-11-25T12:42:07+08:00",
-    "message": "sync: 新增资源《蓬莱的雪/Snow of Penglai   Build.26644878   》",
-    "url": "https://github.com/xi7ang/GameHub/commit/07b72e758edd7dad99fc362fd9636d8accf52b42"
   }
 ]
