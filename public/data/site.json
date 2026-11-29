@@ -7,8 +7,40 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-11-28-61",
+    "version": "2026-11-29-62",
     "items": [
+      {
+        "date": "2026-11-29",
+        "tag": "更新",
+        "title": "【2026-11-29】游戏资源更新通知",
+        "games": [
+          {
+            "title": "考古致富：挖出个博物馆/Big Dig   Build.26508359   免安装中文版",
+            "description": "挖宝、建馆、接待客人，把考古现场经营成一座热闹博物馆。",
+            "url": "https://pan.devmini.space/resource.html?id=1e3qz0",
+            "cover": "/covers/4304900.webp"
+          },
+          {
+            "title": "酒店建筑师/Hotel Architect    v1.1.0.15     免安装中文版",
+            "description": "亲手设计并经营豪华酒店，从灯光到布局都由你打造。",
+            "url": "https://pan.devmini.space/resource.html?id=923266",
+            "cover": "/covers/1602000.webp"
+          },
+          {
+            "title": "破灭的御宅族/Doomed Otaku   Build.26889311   免安装中文版",
+            "description": "在现实与网络之间奔波，体验一场关于债务与选择的心理惊悚冒险。",
+            "url": "https://pan.devmini.space/resource.html?id=9a13l6",
+            "cover": "/covers/5123550.webp"
+          },
+          {
+            "title": "重金属死亡罐头/Heavy Metal Death Can   Build.25033053   免安装中文版",
+            "description": "潜入幽闭锈蚀的瑞典潜艇，在有限资源中对抗泥浆病毒与生存恐惧。",
+            "url": "https://pan.devmini.space/resource.html?id=9k0pa5",
+            "cover": "/covers/4511370.webp"
+          }
+        ],
+        "content": "📢 今天又有新资源到站啦，来看看这批新鲜出炉的游戏！\n\n🎮《考古致富：挖出个博物馆/Big Dig   Build.26508359   免安装中文版》（休闲）\n挖宝、建馆、接待客人，把考古现场经营成一座热闹博物馆。\n详情链接 https://pan.devmini.space/resource.html?id=1e3qz0（11-29 上新）\n\n🎮《酒店建筑师/Hotel Architect    v1.1.0.15     免安装中文版》（模拟）\n亲手设计并经营豪华酒店，从灯光到布局都由你打造。\n详情链接 https://pan.devmini.space/resource.html?id=923266（11-29 上新）\n\n🎮《破灭的御宅族/Doomed Otaku   Build.26889311   免安装中文版》（恐怖）\n在现实与网络之间奔波，体验一场关于债务与选择的心理惊悚冒险。\n详情链接 https://pan.devmini.space/resource.html?id=9a13l6（11-29 上新）\n\n🎮《重金属死亡罐头/Heavy Metal Death Can   Build.25033053   免安装中文版》（恐怖）\n潜入幽闭锈蚀的瑞典潜艇，在有限资源中对抗泥浆病毒与生存恐惧。\n详情链接 https://pan.devmini.space/resource.html?id=9k0pa5（11-29 上新）\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-11-28",
         "tag": "更新",
@@ -782,7 +814,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-11-28T07:20:57+08:00"
+    "watermark": "2026-11-29T07:15:55+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
