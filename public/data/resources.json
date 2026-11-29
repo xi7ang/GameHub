@@ -90279,7 +90279,7 @@
       },
       "storeUrl": "https://store.steampowered.com/app/3726370/",
       "fetchedAt": "2026-11-29T12:30:30.697Z"
-    }
+    },
     "month": "202611"
   },
   {
@@ -90300,6 +90300,26 @@
     "featured": false,
     "addedAt": "2026-11-30T07:05:48+08:00",
     "updatedAt": "2026-11-30T07:05:48+08:00",
+    "month": "202611"
+  },
+  {
+    "id": "simulation-202611-0021",
+    "title": "超级大卖场模拟器/Megastore Simulator   v0.8.5   免安装中文版",
+    "enTitle": "",
+    "category": "simulation",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/54a3b6397dac?pwd=iLRE",
+    "pwd": "iLRE",
+    "size": "",
+    "sizeBytes": null,
+    "cover": "/covers/4511370.webp",
+    "steamAppID": 4511370,
+    "desc": "更新内容 查看所有更新 性能与补货改进 📦 补货机和卸料机改进 5 to 7 最多可装箱的装货机和卸货器可装5至7个。 身高限制仍然适用,但工人现在可以同时携带更小的箱子。 25% 将卸货员的最大承载高度提高了25%。 改进的补货工作流程! 补货人员现在先丢弃空箱子 ,然后将剩余箱子退回仓库 ,减少不必要的步行,尤其是在大型仓库中。 🗑️ 新补货垃圾桶 增加了一个专用的补货垃圾桶 ,可在家具店购买。 这使您能够将补货处理区域与自身区域分开,从而使仓库更加有序。 Efficiency Tip: 效率提示:将补货垃圾桶放在仓库入口附近,以减少步行距离。 Important: first floor 重要提示:补货人员仅在一楼使用垃圾桶。 放置在二楼的垃圾箱将不予理会。 🛒 Product Purchase Window 彻底重新设计底层系统以提高性能,尤其是许多杂货许可证被解锁的情况下。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-11-30T07:09:25+08:00",
+    "updatedAt": "2026-11-30T07:09:25+08:00",
     "month": "202611"
   }
 ]
