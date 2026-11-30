@@ -7,8 +7,28 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-11-29-62",
+    "version": "2026-11-30-63",
     "items": [
+      {
+        "date": "2026-11-30",
+        "tag": "更新",
+        "title": "【2026-11-30】游戏资源更新通知",
+        "games": [
+          {
+            "title": "米粒新世界 /Pibcremental     Build.26542648    免安装中文版",
+            "description": "安排米粒采集资源、建设设施，让小小文明在巨树上自动运转并不断成长。",
+            "url": "https://pan.devmini.space/resource.html?id=m97q2b",
+            "cover": "/covers/4573090.webp"
+          },
+          {
+            "title": "超级大卖场模拟器/Megastore Simulator   v0.8.5   免安装中文版",
+            "description": "经营超级卖场、优化补货与仓库动线，把每一箱货都安排得明明白白。",
+            "url": "https://pan.devmini.space/resource.html?id=9c2nv5",
+            "cover": "/covers/4511370.webp"
+          }
+        ],
+        "content": "📢 新资源到站！今天这波两款新货，来看看有没有你的菜~\n\n🎮《米粒新世界 /Pibcremental     Build.26542648    免安装中文版》（策略）\n安排米粒采集资源、建设设施，让小小文明在巨树上自动运转并不断成长。\n详情链接 https://pan.devmini.space/resource.html?id=m97q2b（11-30 上新）\n\n🎮《超级大卖场模拟器/Megastore Simulator   v0.8.5   免安装中文版》（模拟）\n经营超级卖场、优化补货与仓库动线，把每一箱货都安排得明明白白。\n详情链接 https://pan.devmini.space/resource.html?id=9c2nv5（11-30 上新）\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-11-29",
         "tag": "更新",
@@ -814,7 +834,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-11-29T07:15:55+08:00"
+    "watermark": "2026-11-30T07:09:25+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
