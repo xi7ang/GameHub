@@ -24896,7 +24896,7 @@
   {
     "id": "mobile-202604-0249",
     "title": "杀戮尖塔2 / Slay the Spire 2 / 单机+联机 v0.111.0 送修改器 免安装中文版",
-    "enTitle": "Slay the Spire",
+    "enTitle": "Slay the Spire 2",
     "category": "card",
     "tags": [],
     "platform": "quark",
@@ -24904,60 +24904,69 @@
     "pwd": null,
     "size": "794.7MB",
     "sizeBytes": 833288018,
-    "cover": "/covers/646570.webp",
-    "desc": "版本 v2.3.13",
+    "cover": "/covers/2868840.webp",
+    "desc": "版本 v0.111.0",
     "status": "active",
     "featured": false,
     "addedAt": "2026-04-01T00:00:00+08:00",
     "updatedAt": "2026-08-25T10:45:29+08:00",
     "month": "202604",
-    "steamAppID": 646570,
+    "steamAppID": 2868840,
     "steam": {
-      "appId": 646570,
+      "appId": 2868840,
       "developer": "Mega Crit",
       "publisher": "Mega Crit",
-      "releaseDate": "2019 年 1 月 23 日",
+      "releaseDate": "2026 年 3 月 5 日",
       "genres": [
         "独立",
-        "策略"
+        "策略",
+        "抢先体验"
       ],
-      "languages": "英语, 简体中文, 法语, 德语, 韩语, 俄语, 日语, 波兰语, 乌克兰语, 西班牙语 - 西班牙, 意大利语, 荷兰语, 繁体中文, 土耳其语, 泰语, 葡萄牙语 - 巴西, 越南语",
-      "summary": "我们将卡牌游戏与Roguelike游戏融为一体，制作出了这款最棒的单机组牌游戏。打造出独一无二的牌组、遇见无数离奇的生物、发现威力强大的遗物、去屠戮这座高塔吧！",
-      "description": "你可以通过如下操作将游戏语言设置为简体中文：点击游戏菜单中的“Settings”选项，在设置窗口中将右下角的“Language”从“English”改为“Chinese (Simplified)”，然后重新启动游戏。\n我们将卡牌游戏与Roguelike游戏融为一体，制作出了这款最棒的单机组牌游戏。打造出独一无二的牌组、遇见无数离奇的生物、发现威力强大的遗物、去屠戮这座高塔吧！\n游戏特色\n动态构建的牌组：谨慎选择你的卡牌！在攀爬高塔的途中邂逅百余张不同的卡牌，选择是否将它们加入你的牌组，通过组合和搭配来让牌组发挥力量，打败敌人、挑战登顶。\n不断变化的高塔：每次开始爬塔的旅程时，高塔的构造都会发生变化。是选择高风险高回报，还是谨慎前行？面对不同的敌人、选择不同的卡牌、发现不同的遗物、甚至挑战不同的Boss！\n威力强大的遗物：在塔中你将发现名为遗物的各种强大物品，这些遗物可能会与你的牌组产生强大的化学反应，让你的战力得到飞跃。但也不要过于大意，为了获得遗物，有时你所付出的代价，可会超过区区金钱……\n《Slay the Spire》已经结束抢先体验，目前游戏共有下述内容：\n四名角色，各自拥有独特的牌组。\n350多张可用的卡牌。\n200多种可被找到的物品与道具。\n50多场完全不同的战斗。\n50多件神秘的事件，可能给你带来帮助，也可能将你害得很惨。\n每日挑战模式，让你可以在进行独特游戏的同时，与世界各地的玩家们比较你的表现。\n自定模式，让你可以自由混合各种疯狂的特殊效果。",
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 泰语, 土耳其语",
+      "summary": "标志性Rogue-like卡牌构筑游戏回归啦！在《杀戮尖塔2》中创建独特的卡组，遭遇各种奇异的生物，发掘含有无尽力量的遗物吧！",
+      "description": "高塔苏醒了\n究极的卡牌肉鸽游戏再度归来！\n一千年来，高塔一直在沉睡。其中的秘密被深埋、恐怖被遗忘。如今，高塔再次开启，比以往更加饥饿与危险，吞噬每一个胆敢前来攀升的人。\n新的危险要求你使用更敏锐的策略、最无情的计算与毫不动摇的决心。克服高塔残酷的考验，发现藏在它顶峰的真相吧。\n你是会独自攀爬，还是征求其他冒险者同伴们的支持呢？\n不断变化的高塔\n踏进已经焕然一新的高塔，这里是一个充满奇异与致命敌人的扭曲迷宫。试着熟悉全新的卡牌、遗物与药水，每一样都有可能改变你的整局游戏——或是带来危险的后果。\n和众多新老角色一起爬塔，每位角色都有自己的卡牌、动机和秘密。\n没有哪两次攀登会一模一样。不可预料的挑战与不断进化的策略等待着那些勇敢——或愚昧——的爬塔者们。\n独自攀登，或与盟友共同进退\n是独自挑战高塔，还是最多4名玩家一起在全新的合作模式中共同面对高塔，决定在你！发现多人模式专属的卡牌、强大的团队连携、扛起你的队友们（或是被队友们扛着）去获得胜利！\n众多新老角色\n从五名不同的角色中选择一位踏上爬塔的旅程，有一些角色对老玩家们会相当熟悉，而另两位则是全新登场。在扫清一切拦路敌人的途中，发现每一位角色的独特游玩风格、发挥他们的全部潜力、了解他们秘密的背景故事。\n发现高塔的故事\n高塔的历史和其中众多无论敌友的居民，如今你都可以用全新的方式发现和了解他们。解锁高塔神秘时间线中的无数碎片，在你无数次的爬塔旅程中，邂逅其中最为古老的居民们。\n抢先体验期间还会有更多内容\n高塔总是不断变化……并且变化的层面多种多样。更多内容——包括卡牌、事件、环境、敌人和更多——都会在抢先体验期间不断添加和调整平衡。来抢先加入这段旅程，成为高塔下一次进化的一部分吧。\n那么，为什么要用抢先体验的模式发布呢？你可能会问。因为《杀戮尖塔1》的成功就源于我们的社区！这听起来很俗套，但当初众多玩家们为游戏所付出的额外助力，无论是汇报问题、翻译内容与新闻、发布长篇论文式视频、制作优秀的（哈哈）强度表/排行榜、还是绘制各种精美或搞怪的同人图，这一切都是让我们能够再次制作续作的原因。我们热爱我们的工作！",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_01aa3e7759e457bfbf2422f31c325d7b3ba8a6eb.1920x1080.jpg?t=1774015376",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_b757436d08ba08292796bfed9c60e7cc99d5f2c3.1920x1080.jpg?t=1774015376",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_1299d7fe55771cf564848c5046fbef7936178440.1920x1080.jpg?t=1774015376",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_8af73365121b1b1e2d8004fca2cbffb9b9f6d7a5.1920x1080.jpg?t=1774015376",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_5b2b32f09da5a5bed99d5c5168b50fd681a4690c.1920x1080.jpg?t=1774015376"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1787169309",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg?t=1787169309",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.1920x1080.jpg?t=1787169309",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg?t=1787169309",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.1920x1080.jpg?t=1787169309",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b/ss_0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b.1920x1080.jpg?t=1787169309"
       ],
       "requirements": {
         "minimum": [
-          "操作系统 *: Windows XP, Vista, 7, 8/8.1, 10",
-          "处理器: 2.0 Ghz",
-          "内存: 2 GB RAM",
-          "显卡: 1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)",
-          "存储空间: 需要 1 GB 可用空间"
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (64-bit)",
+          "处理器: Dual-core 2.0 GHz",
+          "内存: 4 GB RAM",
+          "显卡: DirectX 12 or Vulkan compatible, 1 GB VRAM",
+          "存储空间: 需要 4 GB 可用空间"
         ],
-        "recommended": []
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (64-bit)",
+          "处理器: Quad-core 3.0 GHz",
+          "内存: 8 GB RAM",
+          "显卡: DirectX 12 or Vulkan compatible, 2 GB VRAM",
+          "存储空间: 需要 4 GB 可用空间"
+        ]
       },
       "price": {
         "free": false,
         "currency": "CNY",
-        "final": 22,
+        "final": 88,
         "initial": 88,
-        "discountPercent": 75
+        "discountPercent": 0
       },
       "rating": {
-        "scoreDesc": "Overwhelmingly Positive",
-        "totalReviews": 219619,
-        "positive": 214019,
-        "negative": 5600,
-        "positiveRate": 97.5
+        "scoreDesc": "Very Positive",
+        "totalReviews": 85251,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 93
       },
-      "storeUrl": "https://store.steampowered.com/app/646570/",
-      "fetchedAt": "2026-10-22T04:14:55.028Z"
+      "storeUrl": "https://store.steampowered.com/app/2868840/",
+      "fetchedAt": "2026-12-01T06:27:17.220Z"
     }
   },
   {
