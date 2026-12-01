@@ -1,5 +1,35 @@
 [
   {
+    "hash": "5bd2005",
+    "date": "2026-12-01T20:31:11+08:00",
+    "message": "chore: 每日公告：发布【2026-12-01】游戏资源更新通知（1 条新资源）",
+    "url": "https://github.com/xi7ang/GameHub/commit/5bd2005685666fe0b27a3f056c683632c029b3d2"
+  },
+  {
+    "hash": "2eb0e77",
+    "date": "2026-12-01T14:27:41+08:00",
+    "message": "纠正杀戮尖塔2数据：appid 646570→2868840，Steam资料/封面/截图换成2代官方",
+    "url": "https://github.com/xi7ang/GameHub/commit/2eb0e77ac2262a3df763da5c5b9c42abd3f5d98f"
+  },
+  {
+    "hash": "b0d507c",
+    "date": "2026-12-01T14:27:29+08:00",
+    "message": "封面：杀戮尖塔2（Slay the Spire 2，AppID 2868840）官方头图",
+    "url": "https://github.com/xi7ang/GameHub/commit/b0d507c35096b75903466effe95aa0a88dcca16e"
+  },
+  {
+    "hash": "fb40a25",
+    "date": "2026-12-01T08:01:17+08:00",
+    "message": "下架失效链接资源：黑夜刀锋：幸存者、地平线 西之绝境 完整版",
+    "url": "https://github.com/xi7ang/GameHub/commit/fb40a2583853af96574842230a819e74f2a008ac"
+  },
+  {
+    "hash": "980a23a",
+    "date": "2026-12-01T07:07:08+08:00",
+    "message": "sync: 新增资源《咒语旅团/ The Spell Brigade/ 单机+联机   v1.3.1.》",
+    "url": "https://github.com/xi7ang/GameHub/commit/980a23a8457a97a8edd3aafcb0d547a272567dc1"
+  },
+  {
     "hash": "e901cff",
     "date": "2026-11-30T20:34:55+08:00",
     "message": "chore: 每日公告：发布【2026-11-30】游戏资源更新通知（2 条新资源）",
@@ -148,35 +178,5 @@
     "date": "2026-11-26T20:31:45+08:00",
     "message": "chore: 每日公告：发布【2026-11-26】游戏资源更新通知（5 条新资源）",
     "url": "https://github.com/xi7ang/GameHub/commit/e913263e5aafe2920f69e279c184b6953ae2e1a3"
-  },
-  {
-    "hash": "f038f3e",
-    "date": "2026-11-26T00:45:50+08:00",
-    "message": "sync: 新增资源《锈湖：湖之仆从/Servant of the Lake   v1.6.3.W  》",
-    "url": "https://github.com/xi7ang/GameHub/commit/f038f3ee0eaf35650d21d5af26755d3897f64086"
-  },
-  {
-    "hash": "bb71dbc",
-    "date": "2026-11-26T00:42:13+08:00",
-    "message": "sync: 新增资源《天坑追匪   Build.26883895   免安装中文版》",
-    "url": "https://github.com/xi7ang/GameHub/commit/bb71dbc10356a3f1263f8a7780b67da167767a3f"
-  },
-  {
-    "hash": "5c34cc3",
-    "date": "2026-11-26T00:14:37+08:00",
-    "message": "sync: 新增资源《777勇者 ～逆时之人～/The One Who Defies Time   B》",
-    "url": "https://github.com/xi7ang/GameHub/commit/5c34cc31f3e5851a6f5d0ccea1b74a867815fc2b"
-  },
-  {
-    "hash": "a9c8066",
-    "date": "2026-11-26T00:12:49+08:00",
-    "message": "sync: 新增资源《火湖/SULFUR   Build.26756522    免安装中文版》",
-    "url": "https://github.com/xi7ang/GameHub/commit/a9c8066440184cac2e56ea99e00be46a999f6974"
-  },
-  {
-    "hash": "ed8b679",
-    "date": "2026-11-26T00:10:45+08:00",
-    "message": "sync: 新增资源《深海拓荒者/Oceaneers   Build.26529571   免安装中文》",
-    "url": "https://github.com/xi7ang/GameHub/commit/ed8b6793c575da7571deea9048156eec9fe67977"
   }
 ]
