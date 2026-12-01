@@ -90129,14 +90129,14 @@
   {
     "id": "strategy-202611-0003",
     "title": "米粒新世界 /Pibcremental     Build.26542648    免安装中文版",
-    "enTitle": "",
+    "enTitle": "Pibcremental",
     "category": "strategy",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/89aa04527eb6?pwd=BAnT",
     "pwd": "BAnT",
-    "size": "",
-    "sizeBytes": null,
+    "size": "206.8MB",
+    "sizeBytes": 216794236,
     "cover": "/covers/4573090.webp",
     "steamAppID": 4573090,
     "desc": "更新内容 查看所有更新 09/11/2026 1.1.02 hotfix 修复了教程中缩放过于生硬的问题 修复了教程显示无关的批量选择器导致用户困惑的问题 修复了与调酒学士成就相关的若干问题 添加了一个简单的工具提示，用于显示哪些果汁已被收集，哪些尚未被收集 修复了SNAFU清单消失过快的问题 为每个SNAFU清单部分添加了一个简单的工具提示 游戏介绍 人类消失后的世界安静又惬意，直到一群小小的米粒爬上巨树，它们个头虽小，却总有忙不完的事。把米粒安排到不同建筑中，它们便会立刻投入工作，为它们的文明发展收集树液、废料、丝线等各类资源。 文明的第一只生命，从轻轻一点开始。安排米粒进入不同树杈，采集树液、废料、丝线等材料，再把不断增长的资源投入生产、升级与扩建。随着设施逐渐完善，米粒会自己跑起来，让资源数字在你忙碌其他事的期间越滚越大。",
@@ -90144,39 +90144,162 @@
     "featured": false,
     "addedAt": "2026-11-30T07:05:48+08:00",
     "updatedAt": "2026-11-30T07:05:48+08:00",
-    "month": "202611"
+    "month": "202611",
+    "steam": {
+      "appId": 4573090,
+      "developer": "Arcane Cabinet",
+      "publisher": "GrabTheGames、 Gamersky Games",
+      "releaseDate": "2026 年 9 月 14 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "languages": "英语, 日语, 韩语, 简体中文, 繁体中文, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 捷克语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 俄语, 西班牙语 - 拉丁美洲, 土耳其语, 乌克兰语",
+      "summary": "人类已经消失，只剩忙忙碌碌的米粒！在增量放置点击的过程中壮大族群，采集资源、培育树干、制造设施、扩散分工，并应对各类随机事件，让文明在郁郁葱葱的树冠之间繁衍生息，把桌面变成小家伙们的游乐场。",
+      "description": "人类消失后的世界安静又惬意，直到一群小小的米粒爬上巨树，它们个头虽小，却总有忙不完的事。把米粒安排到不同建筑中，它们便会立刻投入工作，为它们的文明发展收集树液、废料、丝线等各类资源。\n文明的第一只生命，从轻轻一点开始。安排米粒进入不同树杈，采集树液、废料、丝线等材料，再把不断增长的资源投入生产、升级与扩建。随着设施逐渐完善，米粒会自己跑起来，让资源数字在你忙碌其他事的期间越滚越大。随着族群壮大，新的工作也会陆续出现，让原本挤在一起忙活的小家伙各自找到用武之地。\n拉近视角，可以看小家伙们沿着枝条来回穿梭，搬运材料、钻进工坊，又从另一头抱着成果跑出来。每一只米粒都有事可做，每一座设施都在悄悄运转，一整个迷你社会就在眼前热热闹闹地活了起来。\n米粒的世界，就生长在这棵树上。投入资源培育新的树干与枝丫，在刚刚冒出的嫩枝间建起工坊、仓库和各种奇妙设施，逐步解锁新的材料、功能与发展路线。\n原本空荡荡的枝头，会一点点挤满屋舍、管道和来回奔跑的小小身影。灯光沿着树冠接连亮起，设施之间彼此呼应，一座热闹温馨的迷你文明，便会这样在桌面上缓缓生根、向上生长。\n巨树上的生活从来不会按部就班。稀有事件可能随时突然出现，为米粒送来珍贵资源、临时增益，或者一些连它们自己也没弄明白的古怪惊喜。\n米粒们并不深究，围过去热闹一阵，抱走奖励，转头又各忙各的去了。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/849a6ea563bea62f4f1ebafb2df7f6f8d332ef68/ss_849a6ea563bea62f4f1ebafb2df7f6f8d332ef68.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/2857cc2b46e170346b3c7b824c12c4e16337d2c1/ss_2857cc2b46e170346b3c7b824c12c4e16337d2c1.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/efb9b41bfe19ade72496aee9c48821bc837794df/ss_efb9b41bfe19ade72496aee9c48821bc837794df.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/3d664c717ea2c0a2357a7ccc104993d2511a8286/ss_3d664c717ea2c0a2357a7ccc104993d2511a8286.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/babfb03f06483992c0e06cde0c5fc1d806ad5ecf/ss_babfb03f06483992c0e06cde0c5fc1d806ad5ecf.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/cd07102ee976cd5a2593f80b2ed016e9fa2fedaf/ss_cd07102ee976cd5a2593f80b2ed016e9fa2fedaf.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/35e833656e03c5c91582f7161a36667f1c8afdc8/ss_35e833656e03c5c91582f7161a36667f1c8afdc8.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/9d81ea1cb59c886333a9fad995dcbb75a605ba5c/ss_9d81ea1cb59c886333a9fad995dcbb75a605ba5c.1920x1080.jpg?t=1796047246",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573090/331ce1f49b75df52a94377bde7131463c74c4990/ss_331ce1f49b75df52a94377bde7131463c74c4990.1920x1080.jpg?t=1796047246"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 version 21H1 (64-bit) or newer",
+          "处理器: 2.7 GHz Dual Core",
+          "内存: 4 GB RAM",
+          "显卡: 512MB, OpenGL 3+",
+          "存储空间: 需要 250 MB 可用空间"
+        ],
+        "recommended": []
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 22,
+        "initial": 22,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 429,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 85
+      },
+      "storeUrl": "https://store.steampowered.com/app/4573090/",
+      "fetchedAt": "2026-12-01T12:29:18.121Z"
+    }
   },
   {
     "id": "simulation-202611-0021",
     "title": "超级大卖场模拟器/Megastore Simulator   v0.8.5   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Megastore Simulator",
     "category": "simulation",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/54a3b6397dac?pwd=iLRE",
     "pwd": "iLRE",
-    "size": "",
-    "sizeBytes": null,
-    "cover": "/covers/4511370.webp",
-    "steamAppID": 4511370,
+    "size": "3.1GB",
+    "sizeBytes": 3367099636,
+    "cover": "/covers/3819640.webp",
+    "steamAppID": 3819640,
     "desc": "更新内容 查看所有更新 性能与补货改进 📦 补货机和卸料机改进 5 to 7 最多可装箱的装货机和卸货器可装5至7个。 身高限制仍然适用,但工人现在可以同时携带更小的箱子。 25% 将卸货员的最大承载高度提高了25%。 改进的补货工作流程! 补货人员现在先丢弃空箱子 ,然后将剩余箱子退回仓库 ,减少不必要的步行,尤其是在大型仓库中。 🗑️ 新补货垃圾桶 增加了一个专用的补货垃圾桶 ,可在家具店购买。 这使您能够将补货处理区域与自身区域分开,从而使仓库更加有序。 Efficiency Tip: 效率提示:将补货垃圾桶放在仓库入口附近,以减少步行距离。 Important: first floor 重要提示:补货人员仅在一楼使用垃圾桶。 放置在二楼的垃圾箱将不予理会。 🛒 Product Purchase Window 彻底重新设计底层系统以提高性能,尤其是许多杂货许可证被解锁的情况下。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-11-30T07:09:25+08:00",
     "updatedAt": "2026-11-30T07:09:25+08:00",
-    "month": "202611"
+    "month": "202611",
+    "steam": {
+      "appId": 3819640,
+      "developer": "Yolo Games Studio",
+      "publisher": "Yolo Games Studio",
+      "releaseDate": "2026 年 2 月 2 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 简体中文, 葡萄牙语 - 巴西, 丹麦语, 印度尼西亚语, 荷兰语, 芬兰语, 繁体中文, 日语, 韩语, 西班牙语 - 拉丁美洲, 波兰语, 匈牙利语, 挪威语, 葡萄牙语 - 葡萄牙, 罗马尼亚语, 俄语, 土耳其语, 捷克语, 瑞典语\n具有完全音频支持的语言",
+      "summary": "《Megastore Simulator》是一款第一人称经营与商业大亨游戏。选择初始部门，打造庞大的双层巨型商店！解锁横跨11个部门的1000多种独特商品，从服装到肉类专柜应有尽有。雇佣员工，使用叉车和托盘搬运车管理仓储物流。",
+      "description": "打造你的超级大卖场\n从400美元起步，在肉铺、服装、玩具、烘焙、运动、食品或音乐部门中选择你的第一项业务。购买最初的货架与商品，开门营业，一步步做大！\n11大部门，探索1,000多种独特商品\n起始部门只是第一步！逐步解锁11个部门的1,000多种商品，涵盖食品、服装、电子产品、玩具、烘焙、海鲜、肉类、节庆商品等丰富品类。不断引入新商品、开设新部门，扩张你的大卖场！\n让每个货架都保持满货\n随时关注各个部门的货架，及时补货，别让任何一笔生意溜走。\n部门专属互动玩法\n部分部门拥有独特的亲手操作玩法！在烘焙区烤制新鲜食品，在肉铺切肉、绞肉，还能为顾客处理海鲜。\n一次多运几箱，少跑几趟\n告别一次只能搬一箱的麻烦！使用手推搬运车、托盘搬运车、叉车等设备一次运送多个箱子，减少往返次数，让补货更轻松、更高效。\n不断发展，持续扩张\n购买新的店铺区域，向任意方向扩建你的大卖场。\n解锁二楼营业空间\n开放二楼，为顾客提供更宽敞的购物空间。自由安排各个部门的位置，同时确保顾客能够顺利到达。\n招募并管理你的团队\n招募收银员、补货员、卸货员、面包师、海鲜柜台员工、屠夫等各类员工！查看求职申请，挑选优秀人才，安排班次，打造高效运转的团队。\n仓储与物流管理\n建设并管理一座拥有8个卡车装卸月台和冷藏设施的大型仓库。\n购置叉车、前移式叉车、托盘搬运车和托盘堆高车，轻松应对不断增长的库存。\n雇用卸货员和补货员接收货物、整理库存并保持货架充足。通过库存控制面板和仓库显示屏掌握不断扩大的物流运营！\n还有更多精彩内容\n利用广告和商品促销，吸引更多顾客光临大卖场。\n通过会说话、能对环境作出反应的NPC，让商店充满活力。\n设置退货柜台，提升顾客满意度。\n购买回收箱，把空纸箱变成现金。\n用各部门专属家具和装饰自由装扮你的大卖场：试衣间、丰富的墙面和地板样式、烘焙区的烤盘架，以及更多内容。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/6e4d1e76934e5f4d959d9a0591cc1fb70d882ad6/ss_6e4d1e76934e5f4d959d9a0591cc1fb70d882ad6.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/4938e2f8163d9b842f0181614e9638088fb14563/ss_4938e2f8163d9b842f0181614e9638088fb14563.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/c28791d6c6dd2b7a2e2f80d846532648f99277af/ss_c28791d6c6dd2b7a2e2f80d846532648f99277af.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/f1d99727f981cc30e3d76b406b32bb6578f2457a/ss_f1d99727f981cc30e3d76b406b32bb6578f2457a.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/4022352d6fd40e1330b5a98f94111e76c8e7e9cd/ss_4022352d6fd40e1330b5a98f94111e76c8e7e9cd.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/0dc5d9385518b5f84112e5191d387c8454d32701/ss_0dc5d9385518b5f84112e5191d387c8454d32701.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/f29e499c398b1e0dca9771d9d40d936511ad8b42/ss_f29e499c398b1e0dca9771d9d40d936511ad8b42.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/6ea9df077fe9f1c95d34c5358497cef68c4e7672/ss_6ea9df077fe9f1c95d34c5358497cef68c4e7672.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/166de8e9497d29801544aebfc6a1416b6a7cb8e8/ss_166de8e9497d29801544aebfc6a1416b6a7cb8e8.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/c803a093f46fafb1d09682d3df0bf31545739aba/ss_c803a093f46fafb1d09682d3df0bf31545739aba.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/dec9717c0f29409cfe940b156b4939cb8b2fa340/ss_dec9717c0f29409cfe940b156b4939cb8b2fa340.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/f925d16c2a1842ab6951dd01b312fc7e670d0e0f/ss_f925d16c2a1842ab6951dd01b312fc7e670d0e0f.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/eff43874c46deec2157ba33d2940d72f7c344285/ss_eff43874c46deec2157ba33d2940d72f7c344285.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/c2b1d2e87da9efba20738ccaa0b948c3f9896825/ss_c2b1d2e87da9efba20738ccaa0b948c3f9896825.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/a7ddcdcb31f1b4473428ba64103edd601948c21e/ss_a7ddcdcb31f1b4473428ba64103edd601948c21e.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/b95bbf4868f79e937e91ed66917906750756dd29/ss_b95bbf4868f79e937e91ed66917906750756dd29.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/d6b7bc40066789bf5a8238755e45c4160c2d5903/ss_d6b7bc40066789bf5a8238755e45c4160c2d5903.1920x1080.jpg?t=1792796518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819640/99a70b5a760aa44b290cb68d6d82b12ad584e2f5/ss_99a70b5a760aa44b290cb68d6d82b12ad584e2f5.1920x1080.jpg?t=1792796518"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows (64-bit) 10",
+          "处理器:  i5 3550 / RYZEN 5 2500X",
+          "内存: 4 GB RAM",
+          "显卡: NVIDIA GTX 1050ti",
+          "DirectX 版本: 11",
+          "存储空间: 需要 5 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows (64-bit) 10",
+          "处理器: i5 7600K / Ryzen 5 2600x",
+          "内存: 8 GB RAM",
+          "显卡:  NVIDIA GTX 1060 3GB",
+          "DirectX 版本: 11",
+          "存储空间: 需要 5 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 56,
+        "initial": 56,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 1232,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 94
+      },
+      "storeUrl": "https://store.steampowered.com/app/3819640/",
+      "fetchedAt": "2026-12-01T12:29:21.155Z"
+    }
   },
   {
     "id": "strategy-202612-0001",
     "title": "咒语旅团/ The Spell Brigade/ 单机+联机   v1.3.1.21703   免安装中文版",
-    "enTitle": "",
+    "enTitle": "The Spell Brigade",
     "category": "strategy",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/e4d38835921c?pwd=TCNc",
     "pwd": "TCNc",
-    "size": "",
-    "sizeBytes": null,
+    "size": "1.4GB",
+    "sizeBytes": 1449585132,
     "cover": "/covers/2904000.webp",
     "steamAppID": 2904000,
     "desc": "更新内容 查看所有更新 法术旅团：沉没的黑暗 – 补丁 1 ✅ 新增了延迟补偿机制，以改善玩家在遭遇卡顿时的整体体验。 ✅ 修复了一个问题：玩家首次进入沉没泥沼后，仪式遗址会泄漏到其他领域。 ✅ 在派对 HUD 中，第 3 和第 4 个法术现在在装备后会立即分别显示 2 级或 3 级。 ✅ 调整了附加到音量设置滑块上的音量曲线，以改善对音量的控制。 ✅ 改进了多个/重叠孢子萨满的音量等级。 游戏介绍 咒语旅团 是一款适合 1-4 名玩家的在线合作类幸存者游戏。与你的魔法师朋友组队，杀死成群的黑暗生物。完成以团队为基础的目标，解锁新的升级，创造超强的法术协同效果。在这个友军火力全开的子弹地狱中，朋友和敌人都是安全的！ 1-4 玩家合作 法术军团》将您喜爱的幸存者类游戏与疯狂的多人游戏相结合。一起对抗成千上万的怪兽。一起完成随机的团队目标并升级法术。共同生存！",
@@ -90184,6 +90307,62 @@
     "featured": false,
     "addedAt": "2026-12-01T07:07:04+08:00",
     "updatedAt": "2026-12-01T07:07:04+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 2904000,
+      "developer": "Bolt Blaster Games",
+      "publisher": "Bolt Blaster Games",
+      "releaseDate": "2026 年 4 月 29 日",
+      "genres": [
+        "动作",
+        "休闲",
+        "独立"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 荷兰语, 日语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 泰语, 繁体中文, 葡萄牙语 - 葡萄牙, 韩语, 乌克兰语",
+      "summary": "1-4人在线合作生存游戏。与魔法师朋友击败黑暗生物。完成团队目标，解锁升级，创造法术协同。有友军伤害的弹幕地狱中无人安全！快节奏Roguelite动作。",
+      "description": "《咒语旅团》是一款支持1-4名玩家在线合作的类幸存者游戏。与你的巫师朋友组队，消灭潮水般的黑暗生物。完成团队目标，解锁新升级，并创造超强的咒语协同效果。在这个友伤弹幕天堂中，敌我皆危！\n1-4人合作\n《咒语旅团》将你钟爱的类幸存者游戏玩法与经典的多人联机狂欢相结合。共同对抗成千上万的怪诞生物。共同完成随机的团队目标，并共同升级咒语。共同生存！\n友伤弹幕天堂\n挑战成群的怪物军团是件冒险的事，即使有朋友在身边也一样！团队作战好处多多，但也难免会互相掣肘。不过别担心！死亡有时也会给你带来意外的好处，并且复活可以让你和你的队友“炸”回战场！\n精通你的咒语\n为你的咒语注入不同种类的元素和强化，使其得到提升和增强。结合你的附魔、任务、卷轴以及队伍中的巫师数量，体验纯粹、无拘无束和无尽的可能搭配！\n加入我们的社交媒体\n如果你想要报告任何bug或提供反馈，想要了解开发团队的近况，或只是想要聊聊，请关注我们的B站账号、加入QQ群或加入我们的Discord！我们每周至少一次会在Discord上发布开发内容。你还在等什么？赶快加入吧！",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/7e2b8a8f40ca96ac2b758556db09b3d4ce1d4d71/ss_7e2b8a8f40ca96ac2b758556db09b3d4ce1d4d71.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/b30cf42fbc195eb23f0d5f4a8c8767229ba4a0cd/ss_b30cf42fbc195eb23f0d5f4a8c8767229ba4a0cd.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/379aef919283eefc43d60bf9f1a92f78432706ac/ss_379aef919283eefc43d60bf9f1a92f78432706ac.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/aee885f49f6ca44409dbd8d131731e2e5ec91f88/ss_aee885f49f6ca44409dbd8d131731e2e5ec91f88.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/6e106d104a5682d3665de1678fea40fa3ec912d4/ss_6e106d104a5682d3665de1678fea40fa3ec912d4.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/4df00394ffe6cf57140f19e02bfadb8d474ba576/ss_4df00394ffe6cf57140f19e02bfadb8d474ba576.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/fe79d1a9a01163a742eb23041861da1ed212b93d/ss_fe79d1a9a01163a742eb23041861da1ed212b93d.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/f82bffed02a78b1a9f390503e45c971d398b07dd/ss_f82bffed02a78b1a9f390503e45c971d398b07dd.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/c8101516339f53deea82ff01df9c2beefeffc913/ss_c8101516339f53deea82ff01df9c2beefeffc913.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/43335b350687fa18ecd7552a6b335377de93a92a/ss_43335b350687fa18ecd7552a6b335377de93a92a.1920x1080.jpg?t=1795623173",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/5bcd413b751fc827a9e51caa88db69cbd5b3cb22/ss_5bcd413b751fc827a9e51caa88db69cbd5b3cb22.1920x1080.jpg?t=1795623173"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 或更高版本",
+          "处理器: Intel i5-4590 或类似型号",
+          "内存: 8 GB RAM",
+          "显卡: Geforce GTX 1050 或类似型号",
+          "存储空间: 需要 6 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 22.5,
+        "initial": 50,
+        "discountPercent": 55
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 5532,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 87
+      },
+      "storeUrl": "https://store.steampowered.com/app/2904000/",
+      "fetchedAt": "2026-12-01T12:29:24.238Z"
+    }
   }
 ]
