@@ -1,5 +1,11 @@
 [
   {
+    "hash": "5fb9b26",
+    "date": "2026-12-02T18:04:10+08:00",
+    "message": "sync: 新增资源《不朽遗志/Valor Mortis      Build.26788083   》",
+    "url": "https://github.com/xi7ang/GameHub/commit/5fb9b26d01db5e2a58b32d591f003fb137e90f06"
+  },
+  {
     "hash": "4b2d8bc",
     "date": "2026-12-02T07:06:31+08:00",
     "message": "sync: 新增资源《我带过的最差一届/Worst Class Ever/单机+联机   v1.1.2》",
@@ -172,11 +178,5 @@
     "date": "2026-11-27T07:08:12+08:00",
     "message": "sync: 新增资源《红色沙漠：增强版-虚拟机版/ Crimson Desert    v2.05.0》",
     "url": "https://github.com/xi7ang/GameHub/commit/c1049e63e68d7ec99283d324cd2eac30f3257f06"
-  },
-  {
-    "hash": "95ae449",
-    "date": "2026-11-27T07:04:29+08:00",
-    "message": "sync: 新增资源《君王之塔/Sovereign Tower    v1.2.1   免安装中文版》",
-    "url": "https://github.com/xi7ang/GameHub/commit/95ae4492201a41a28ee9c686b632453889d5ba8d"
   }
 ]
