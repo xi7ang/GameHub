@@ -90484,5 +90484,84 @@
     "addedAt": "2026-12-02T21:43:49+08:00",
     "updatedAt": "2026-12-02T21:43:49+08:00",
     "month": "202612"
+  },
+  {
+    "id": "simulation-202612-0002",
+    "title": "度假咖啡厅模拟器/Vacation Cafe Simulator    v1.1.3    免安装中文版",
+    "enTitle": "Vacation Cafe Simulator",
+    "category": "simulation",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/cb6cf0023221?pwd=Dsh9",
+    "pwd": "Dsh9",
+    "size": "7GB",
+    "sizeBytes": 7519734378,
+    "cover": "/covers/3196440.webp",
+    "steamAppID": 3196440,
+    "desc": "更新内容 查看所有更新 🛠️ 1.1.3 版本现已上线！🛠️ ⚙️ 游戏玩法 – 修复了洗碗机中餐具的摆放位置。 🎨 视觉改进 – 为2级镀层站添加了自定义选项和悬停高亮显示。 – 修复了乡村风格厨房橱柜的高亮显示问题。 🖥️ 文本与用户界面 – 更正了食谱书中所有语言版本的罗勒青酱特罗菲面食配方：去除了牛奶，此前错误地将其列为面团配料。 – 在韩语、简体中文和繁体中文中澄清了可可意大利奶冻底料的名称，以将其与普通版本区分开来。 – 更正了简体中文和繁体中文中的帕尔马干酪和帕尔马干酪片的名称。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-02T22:55:06+08:00",
+    "updatedAt": "2026-12-02T22:55:06+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 3196440,
+      "developer": "Alice Games",
+      "publisher": "Alice Games",
+      "releaseDate": "2026 年 8 月 20 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 繁体中文, 葡萄牙语 - 巴西, 荷兰语, 挪威语, 波兰语, 葡萄牙语 - 葡萄牙, 瑞典语, 土耳其语",
+      "summary": "惬意的意式度假咖啡厅 🏖️ 没有时限・零压力 😌 烹制传统料理 🍝 随心打造升级装潢🏠 畅饮普罗赛克 🥂 放松经营梦想咖啡厅 ✨",
+      "description": "主要特色：\n烹饪正宗料理：通过趣味小游戏掌握披萨、意大利面、香烤面包等传统意式食谱\n发展您的餐厅：运用收益添购新设备、扩展菜单、提升店面装潢与氛围\n探索世界：造访酒庄农场等邻近场所，发掘新机会为咖啡馆增添独特风采\n沉浸式体验：融合经营策略、烹饪技艺与探索乐趣，打造梦幻美食王国\n展开风味之旅，让您的度假咖啡厅成为小镇最受欢迎的去处！\n扮演意式度假咖啡厅的主人，亲手打造极致用餐体验！在《度假咖啡厅模拟器》中，您将管理温馨餐厅、烹调美味意式佳肴，在纯正意大利风情中款待宾客。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/6aad28a597bd90ef77ab78ee0a346841fa41a7d5/ss_6aad28a597bd90ef77ab78ee0a346841fa41a7d5.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/9469e390b55d73da42af42f618d54a6f4e5d882a/ss_9469e390b55d73da42af42f618d54a6f4e5d882a.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/81b93569579167dae1643989066c330366b9eac1/ss_81b93569579167dae1643989066c330366b9eac1.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/4ed7b5aad9a642d6859e38ad7589065502b0b864/ss_4ed7b5aad9a642d6859e38ad7589065502b0b864.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/bf793e577cd73f0d4d0c9327ed1dff96dcfae1a3/ss_bf793e577cd73f0d4d0c9327ed1dff96dcfae1a3.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/4a5c8d6ece75fc827eecf37fe23c4fcc92d5aee3/ss_4a5c8d6ece75fc827eecf37fe23c4fcc92d5aee3.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/fef010997c98cabe4900b3ae32e2a62b24ca924d/ss_fef010997c98cabe4900b3ae32e2a62b24ca924d.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/a2874373f5c972fa7722925346772a8adfd1d379/ss_a2874373f5c972fa7722925346772a8adfd1d379.1920x1080.jpg?t=1790589409",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196440/46a6fce61e82069fe225493698ec0988c3a5fd98/ss_46a6fce61e82069fe225493698ec0988c3a5fd98.1920x1080.jpg?t=1790589409"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 64-bit",
+          "处理器: Intel Core i5-6600 / AMD Ryzen 3 1200",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 580 8 GB",
+          "DirectX 版本: 11",
+          "存储空间: 需要 10 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: Windows 11 64-bit",
+          "处理器: Intel Core i5-10400 / AMD Ryzen 5 3600",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 2060 / AMD Radeon RX 5600 XT",
+          "DirectX 版本: 11",
+          "存储空间: 需要 15 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 53.9,
+        "initial": 77,
+        "discountPercent": 30
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 1064,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 91
+      },
+      "storeUrl": "https://store.steampowered.com/app/3196440/",
+      "fetchedAt": "2026-12-02T14:55:11.496Z"
+    }
   }
 ]
