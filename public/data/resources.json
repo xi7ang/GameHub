@@ -91080,5 +91080,102 @@
       "storeUrl": "https://store.steampowered.com/app/4026480/",
       "fetchedAt": "2026-12-02T23:47:14.773Z"
     }
+  },
+  {
+    "id": "shooter-202612-0001",
+    "title": "夜勤人2：无尽宝库/ Moonlighter 2 The Endless Vault    v1.1.0.4    免安装中文版",
+    "enTitle": "Moonlighter 2: The Endless Vault",
+    "category": "shooter",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/bf04ef666d9f?pwd=ZnrW",
+    "pwd": "ZnrW",
+    "size": "4.2GB",
+    "sizeBytes": 4550231644,
+    "cover": "/covers/2350790.webp",
+    "steamAppID": 2350790,
+    "desc": "更新内容 查看所有更新 查看2026年9月10日更新更新的补丁说明： 1.0版本 – 热修复1 性能与图形 • 增加了在 DirectX 11 和 DirectX 12 之间选择的选项。许多坠机事件 有些玩家遇到的性能问题可能与此有关——如果你是 遇到不稳定或性能不佳的情况，试着在两者之间切换看看 哪种在你的系统上运行最好。 进度与任务 • 修正了武器精通任务的任务标记指向错误地点， 使得阿纳卡尔无法被找到。 • 修复了完成某个主线任务后可能发生的崩溃。 • 修复了在特雷斯纳遭受攻击时，玩家与Hazy Jane对话时失去输入的问题。 摩洛克。 • 修复了返回特雷斯纳时游戏卡顿的问题， 教程。 • 修正了巴比尔有时会被复制，这可能让火花几乎 如果巴比尔还没解锁，根本无法到达。 敌人 • 修复了千田在第二阶段不会被小工具射击造成中毒伤害。 • 修复了罗伯托中士在远距离被射击时没有反应的画面。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-03T07:58:38+08:00",
+    "updatedAt": "2026-12-03T07:58:38+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 2350790,
+      "developer": "Digital Sun",
+      "publisher": "11 bit studios",
+      "releaseDate": "2026 年 9 月 2 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "languages": "英语, 法语, 德语, 葡萄牙语 - 巴西, 俄语, 简体中文, 西班牙语 - 西班牙, 波兰语, 日语, 韩语\n具有完全音频支持的语言",
+      "summary": "体验这款融合 Roguelike 元素的动作角色扮演游戏，同时扮演冒险家与商人，尽享双重人生。踏入异彩纷呈的多维世界，迎战敌人、搜刮战利品、打理行囊，重振你的店铺，把利润化为装备，奔赴下一场冒险！",
+      "description": "这款人气 rogue-lite 动作角色扮演迎来续作，带你体验精明商人与无畏冒险家的双重人生。\n身无分文的威尔被困特雷斯纳村，只好再度开启店铺，同时踏上异次元冒险之旅。探索危机四伏的地下城，收集珍奇物品并进行贩售，将收益投入村镇的建设。\n令人欲罢不能的经典玩法循环重磅回归——体量更大，玩法更爽，还有更多闪闪发光的战利品等你来拿。\n异界探索不断升级，回报丰厚的险境正等待着你。收拾好你的行囊，熟练掌握各类武器、护甲套装与强力加成，玩转动态战斗系统。在变幻莫测的世界中规划路线，击败源源不断的敌人和强悍的首领，然后精心排布战利品，解锁独特的物品协同效果。\n背包管理是盈利增收的核心。探索越深入，回报越丰厚——风险也随之攀升。\n每次冒险归来，便是开店之时。精心布置店面，设定物品售价，洞察顾客需求，促成完美交易。\n解锁经营加成，把握特殊事件的商机，优化陈列布局，实现收益最大化。无论是破铜烂铁还是闪亮珍宝，每件商品的价值全由你定夺。\n挑战上古神器“无尽宝库”，经受它的极限考验。征服宝库层层递进的试炼，升级城镇，赢取越来越珍贵的奖励。邪恶的异界收藏家摩洛侵占了你心爱的村庄，这一切的试炼是否足以助你夺回故土？\n《夜勤人》3D 视觉效果惊艳大提升！探索鲜活多彩的场景，享受丝滑流畅、张力十足的战斗，以前所未有的方式，体验白天经营、夜晚寻宝的经典玩法循环。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/ba7b69dfd4fe79c9e6f2ee80a20185d514363f53/ss_ba7b69dfd4fe79c9e6f2ee80a20185d514363f53.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/4561866edc949e6abdee69c207f5301d744a2c80/ss_4561866edc949e6abdee69c207f5301d744a2c80.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/53d349c8df9e3103e09aa4e4c994bc621c3d464a/ss_53d349c8df9e3103e09aa4e4c994bc621c3d464a.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/1af7ac8e81eac7f18cc36d291d07fdc55e8becd8/ss_1af7ac8e81eac7f18cc36d291d07fdc55e8becd8.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/ss_bb3f3af6a864f81d459aebcb7c87caef3f0e0c17.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/ss_5e60f0c20e29aeed73190ac71b9bbd91c4aee508.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/e3522d89fd07d29c450677538392890b5a0cc68d/ss_e3522d89fd07d29c450677538392890b5a0cc68d.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/40be1fb7d0bd0fe02c4d579edc53df3b1f95b44e/ss_40be1fb7d0bd0fe02c4d579edc53df3b1f95b44e.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/ca20056d6908a8f36acfc8dc6d68faa96c38ed27/ss_ca20056d6908a8f36acfc8dc6d68faa96c38ed27.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/399d5e88153e007fcbd425bb7ef9fcfb499610a8/ss_399d5e88153e007fcbd425bb7ef9fcfb499610a8.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/dc1a7fcd13ae2f9d8296b85ef37861647c2a1f75/ss_dc1a7fcd13ae2f9d8296b85ef37861647c2a1f75.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/ee0246aa28d72234c771e06e35bf7d83637a4529/ss_ee0246aa28d72234c771e06e35bf7d83637a4529.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/7576bfbce03bd427cbfa919fb26c6e86e73a7e70/ss_7576bfbce03bd427cbfa919fb26c6e86e73a7e70.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/f235c23f3a742eb47385856a379e27c34e91257f/ss_f235c23f3a742eb47385856a379e27c34e91257f.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/cb5ccce41ab43cce7a666181242b45cabca781f3/ss_cb5ccce41ab43cce7a666181242b45cabca781f3.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/f99bc229c59fab72e6932dc9af8538e93d828cd9/ss_f99bc229c59fab72e6932dc9af8538e93d828cd9.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/2bf4190df0c607f3c9cb0edd1719537027b374d0/ss_2bf4190df0c607f3c9cb0edd1719537027b374d0.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/20751dce2bc4e8e7c181666337b766983a868600/ss_20751dce2bc4e8e7c181666337b766983a868600.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/e635a1f3bb6e6827d1a5642753a10f9c3962d616/ss_e635a1f3bb6e6827d1a5642753a10f9c3962d616.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/1617fe4f8720e42bc76a6d380892e446bd93e916/ss_1617fe4f8720e42bc76a6d380892e446bd93e916.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/32e13e1e68cf7b1348e9ca6186a87858c364ffdb/ss_32e13e1e68cf7b1348e9ca6186a87858c364ffdb.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/961aa7534f6739a1558e28a09030b8cf397ac5fc/ss_961aa7534f6739a1558e28a09030b8cf397ac5fc.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/aac8ccda1fa3a7339cc61671192e4db8a9d75e20/ss_aac8ccda1fa3a7339cc61671192e4db8a9d75e20.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/980503a8be83e9ba4f70f86c36e9e7b6698c0e43/ss_980503a8be83e9ba4f70f86c36e9e7b6698c0e43.1920x1080.jpg?t=1794238147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/f1418e30418f4a6051f0f101efd721500dd3f4cc/ss_f1418e30418f4a6051f0f101efd721500dd3f4cc.1920x1080.jpg?t=1794238147"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 64-bit",
+          "处理器: AMD Ryzen 7 2700 or Intel Core i5-10400F",
+          "内存: 12 GB RAM",
+          "显卡: AMD Radeon RX 5500 XT or NVidia GeForce GTX 1650 or Intel Arc A750",
+          "DirectX 版本: 11",
+          "存储空间: 需要 6 GB 可用空间",
+          "附注事项: SSD (Recommended), HDD (Supported). Ultrawide screen supported."
+        ],
+        "recommended": [
+          "操作系统: Windows 10 64-bit",
+          "处理器: AMD Ryzen 5 3600 or Intel Core i5-12500",
+          "内存: 16 GB RAM",
+          "显卡: AMD Radeon RX 5700 or NVidia GeForce RTX 3060 or Intel Arc A770",
+          "DirectX 版本: 12",
+          "存储空间: 需要 6 GB 可用空间",
+          "附注事项: SSD (Recommended). Ultrawide screen supported."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 99,
+        "initial": 99,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 1889,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 82
+      },
+      "storeUrl": "https://store.steampowered.com/app/2350790/",
+      "fetchedAt": "2026-12-02T23:58:43.577Z"
+    }
   }
 ]
