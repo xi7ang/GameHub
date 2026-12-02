@@ -1,5 +1,11 @@
 [
   {
+    "hash": "912ec74",
+    "date": "2026-12-02T18:13:40+08:00",
+    "message": "sync: 新增资源《血肉异生/Fleshborn   v1.0.1   免安装中文版》",
+    "url": "https://github.com/xi7ang/GameHub/commit/912ec74ca4864df2081ec2b9194343244929e7fc"
+  },
+  {
     "hash": "9bda9bd",
     "date": "2026-12-02T18:09:46+08:00",
     "message": "sync: 新增资源《我是妮玛吗？/Am I Nima   v1.0.4   免安装中文版》",
@@ -172,11 +178,5 @@
     "date": "2026-11-27T20:32:16+08:00",
     "message": "chore: 每日公告：发布【2026-11-27】游戏资源更新通知（3 条新资源）",
     "url": "https://github.com/xi7ang/GameHub/commit/7265d6fe21c40c60b601afe29c29789421b665d6"
-  },
-  {
-    "hash": "ad5167e",
-    "date": "2026-11-27T07:11:55+08:00",
-    "message": "sync: 新增资源《再来亿竿/One Last Cast   Build.26863455   免安》",
-    "url": "https://github.com/xi7ang/GameHub/commit/ad5167ed38cc9e5d72e3c22802af9ea4bc5c1488"
   }
 ]
