@@ -90563,5 +90563,87 @@
       "storeUrl": "https://store.steampowered.com/app/3196440/",
       "fetchedAt": "2026-12-02T14:55:11.496Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0001",
+    "title": "沙金工业 /Sandustry    Build.26751478    免安装中文版",
+    "enTitle": "Sandustry",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/737c0ed3de92?pwd=k7Re",
+    "pwd": "k7Re",
+    "size": "265.4MB",
+    "sizeBytes": 278314790,
+    "cover": "/covers/2764460.webp",
+    "steamAppID": 2764460,
+    "desc": "更新内容 查看所有更新 更新 #6 – 修复、调整与性能提升 对渲染和模拟引擎进行了大量优化。性能提升幅度不一，但部分工厂和布局应能显著改善。 修复了新神器谜题房间中的数个软锁死问题： 新增了重置按钮，并在新存档中限制了某些工具的使用。 重置按钮现在也会清除您创建的任何地形。 修复了在重新部署火箭时按下发射键导致的软锁问题。受影响的存档将自动恢复。 地图现在会在打开状态下跟随玩家移动。 磁铁现在可以穿透传感器生效。 传送门地图现在即使您尚未解锁地图也能打开。 幼苗不再能被清扫无人机抓取或移动。 修复了可能导致存在传感器报告错误状态的竞争条件。 修复了合成器无法转换在其内部手动移动的元素的问题。 修复了删除已选管道时发生的崩溃问题。 您无法再从爆炸中拾取火焰粒子。 当更改扩展容量等级时，抓取器大小界面现在能够正确更新。 真空罐的使用不再超出设定的额外罐等级限制。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-02T23:10:21+08:00",
+    "updatedAt": "2026-12-02T23:10:21+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 2764460,
+      "developer": "Lantto Games",
+      "publisher": "Hooded Horse",
+      "releaseDate": "2026 年 8 月 13 日",
+      "genres": [
+        "模拟",
+        "策略",
+        "抢先体验"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 捷克语, 匈牙利语, 日语, 韩语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文, 繁体中文, 土耳其语, 乌克兰语, 丹麦语, 荷兰语, 芬兰语, 挪威语, 葡萄牙语 - 葡萄牙, 西班牙语 - 拉丁美洲, 瑞典语",
+      "summary": "在这个可以任意重塑的无垠世界探索、开发，打造复杂自动化产业链。深入挖掘，揭开远古文明留下的奥秘。在这款工厂建造游戏中，每个像素都是待开采的宝藏。学会拥抱金沙，与之为伴吧。",
+      "description": "想了解《沙金工业》以及更多 Hooded Horse 策略类游戏信息与福利，QQ频道搜索:Hooded Horse 加入我们 或关注 bilibili 官方账号 @HoodedHorse。\n《沙金工业》是一款自动化工厂建造游戏，游戏中每一个像素都是可供开采、合成、加工或摧毁的资源。探索这片广袤且可任意重塑的开放世界，寻找远古文明遗留下来的强大文物。\n你来到一颗广袤而未曾开发的星球，这里生态多样、风景如画——是时候点燃工业文明的火焰了！从最朴素的沙里淘金起步，你将迅速建起一座规模不断扩张的工厂，解锁强大的新技术和产业链。 同时评估这颗星球进一步工业化的可行性。面对无数的可能性，你会专注于升级精炼工艺、优化不断扩张的工厂物流网络？ 还是善用星球上的野生异兽协助完成任务？又或是将寻找文物列为第一要务，耗费宝贵资源换取其中蕴藏的强大力量？对了，还有什么比火箭筒更高效的开采方式吗？以一条普通的传送带为起点，融入过滤器、无人机、管道、泵站以及无数精密部件，打造属于你的工业与自动化灯塔，让整个星球的资源为你所用。\n在《沙金工业》中，每粒沙、每片雪，从种子、孢子到冰晶，都是拥有独立物理属性的实体。无尽的化学、物理反应等你探索，将它们转化为你的工业优势，打造精确到像素的工厂，优化每一个流程，放任传送带与升降机交织成错综复杂的物流网，能运作一切好说——不过要小心，沙子非常粗糙，无孔不入……这将为你的工业帝国带来全新的挑战维度。《沙金工业》中的各种资源彼此之间以及与周围世界都发生反应，冰受热会融化成水，汇入水流，煮沸后蒸发上升（只有到空中才会凝结成雨落下）。沙子吸收周围的水分后，会变成湿沙，可从中筛出黄金；而种子浇水后会开花，再用火点燃这些花朵，即可获得重要资源。\n在星球深处，数不尽的奥秘正等你挖掘。发挥聪明才智，破解远古文明留下的重重挑战，解锁蕴藏着无尽知识与力量的秘密宝库。虽说用刚入手的火焰喷射器.来破冰再适合不过，但也许可以巧借现成的岩浆来开路。\n《沙金工业》从设计之初便为模组支持量身打造，无论是视觉调整、自制地图，还是全新建筑与生产流程，都可以无缝融入你的产业链。专用的模组工具可以轻松实现自定义游戏体验，你可以将创意分享给其他玩家，甚至彻底重塑整个游戏！\n随着深入探索各个星球，不断扩张工业实力，你面临的挑战也将与日俱增——但克服它们的手段同样层出不穷。在这个可以任意重塑的世界中，每一个像素都是可利用的资源，只有想不到，没有做不到。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/787cbcb26158344c254a2f362085555934c3db29/ss_787cbcb26158344c254a2f362085555934c3db29.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/803eb69d876248ef032dc9b063a3b6bbe664e333/ss_803eb69d876248ef032dc9b063a3b6bbe664e333.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/9c0dbea0095a02663a62b127bddf82dc51bc923f/ss_9c0dbea0095a02663a62b127bddf82dc51bc923f.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/1fb4b61561ca0580ac7f815bf73198a9069b9f32/ss_1fb4b61561ca0580ac7f815bf73198a9069b9f32.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/3de96147e911d224647fbd499680ac9e58d0b823/ss_3de96147e911d224647fbd499680ac9e58d0b823.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/d351854e491d7a3099549d9b8c36343a2c73ceef/ss_d351854e491d7a3099549d9b8c36343a2c73ceef.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/57ecd51365d1caccd9181053cc1e2c02fa9eab7d/ss_57ecd51365d1caccd9181053cc1e2c02fa9eab7d.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/af9d08060ed64060e1815dca2ff7f9d43a173c5f/ss_af9d08060ed64060e1815dca2ff7f9d43a173c5f.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/15118ae1f66dd84b1e248a4d870aa8ffdfa74e97/ss_15118ae1f66dd84b1e248a4d870aa8ffdfa74e97.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/962dce12ed8048d2013ab562bd7a2f25b09237e3/ss_962dce12ed8048d2013ab562bd7a2f25b09237e3.1920x1080.jpg?t=1795529333"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows® 10 (64-bit)",
+          "处理器: Intel® Core™ i5-4670K (quad-core) / AMD® FX-Series™ FX-8100 (quad-core)",
+          "内存: 4 GB RAM",
+          "显卡: NVIDIA® GeForce® GTX 550 Ti (1 GB) / AMD® Radeon™ HD 7750 (1 GB)",
+          "DirectX 版本: 11",
+          "存储空间: 需要 1 GB 可用空间",
+          "附注事项: 推荐配置固态硬盘（SSD）"
+        ],
+        "recommended": [
+          "操作系统: Windows® 10 (64-bit)",
+          "处理器: Intel® Core™ i5-9600K (hexa-core) / AMD® Ryzen™ 5 1600 (hexa-core)",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA® GeForce® GTX 960 (4 GB) / AMD Radeon RX 570 (4 GB)",
+          "DirectX 版本: 12",
+          "存储空间: 需要 1 GB 可用空间",
+          "附注事项: 推荐配置固态硬盘（SSD）"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 29.5,
+        "initial": 59,
+        "discountPercent": 50
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 3867,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 97
+      },
+      "storeUrl": "https://store.steampowered.com/app/2764460/",
+      "fetchedAt": "2026-12-02T15:10:26.737Z"
+    }
   }
 ]
