@@ -90424,5 +90424,25 @@
     "addedAt": "2026-12-02T18:09:43+08:00",
     "updatedAt": "2026-12-02T18:09:43+08:00",
     "month": "202612"
+  },
+  {
+    "id": "other-202612-0003",
+    "title": "血肉异生/Fleshborn   v1.0.1   免安装中文版",
+    "enTitle": "",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/174f1e2ae36c?pwd=kDDU",
+    "pwd": "kDDU",
+    "size": "",
+    "sizeBytes": null,
+    "cover": "/covers/4511370.webp",
+    "steamAppID": 4511370,
+    "desc": "A short incremental game where you must purge a derelict research facility overrun by creeping fleshy growths. Armed with your flamethrower , you’ll burn through spreading biohazards。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-02T18:13:37+08:00",
+    "updatedAt": "2026-12-02T18:13:37+08:00",
+    "month": "202612"
   }
 ]
