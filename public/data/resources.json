@@ -90384,5 +90384,25 @@
     "addedAt": "2026-12-02T07:06:28+08:00",
     "updatedAt": "2026-12-02T07:06:28+08:00",
     "month": "202612"
+  },
+  {
+    "id": "other-202612-0001",
+    "title": "不朽遗志/Valor Mortis      Build.26788083     免安装中文版",
+    "enTitle": "",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/fc44e1913d2c?pwd=NhS2",
+    "pwd": "NhS2",
+    "size": "",
+    "sizeBytes": null,
+    "cover": "/covers/5324770.webp",
+    "steamAppID": 5324770,
+    "desc": "更新内容 查看所有更新 万圣节更新——全新化妆品、精加工动画与修复 新内容 用于近战和远程武器的新型武器 强奸犯和萨佩尔袭击事件的新关键 生活质量 改进有助于缓解口吃并提升FPS。对于PC播放器,您可能需要重新创建遮阳器缓存。 修复了一个边缘情况,一些在与老板同时死亡的玩家可能错失了他们的成就/奖杯。 在主菜单上按下“继续”按钮时,这些按钮应立即解锁。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-02T18:04:06+08:00",
+    "updatedAt": "2026-12-02T18:04:06+08:00",
+    "month": "202612"
   }
 ]

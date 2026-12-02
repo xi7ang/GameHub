@@ -1,5 +1,11 @@
 [
   {
+    "hash": "4b2d8bc",
+    "date": "2026-12-02T07:06:31+08:00",
+    "message": "sync: 新增资源《我带过的最差一届/Worst Class Ever/单机+联机   v1.1.2》",
+    "url": "https://github.com/xi7ang/GameHub/commit/4b2d8bc92368cf90aee323330d1705e7dc18bbec"
+  },
+  {
     "hash": "5bd2005",
     "date": "2026-12-01T20:31:11+08:00",
     "message": "chore: 每日公告：发布【2026-12-01】游戏资源更新通知（1 条新资源）",
@@ -172,11 +178,5 @@
     "date": "2026-11-27T07:04:29+08:00",
     "message": "sync: 新增资源《君王之塔/Sovereign Tower    v1.2.1   免安装中文版》",
     "url": "https://github.com/xi7ang/GameHub/commit/95ae4492201a41a28ee9c686b632453889d5ba8d"
-  },
-  {
-    "hash": "e913263",
-    "date": "2026-11-26T20:31:45+08:00",
-    "message": "chore: 每日公告：发布【2026-11-26】游戏资源更新通知（5 条新资源）",
-    "url": "https://github.com/xi7ang/GameHub/commit/e913263e5aafe2920f69e279c184b6953ae2e1a3"
   }
 ]
