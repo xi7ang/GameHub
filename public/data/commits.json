@@ -1,27 +1,123 @@
 [
   {
-    "hash": "912ec74",
+    "hash": "365c622",
+    "date": "2026-12-03T20:31:25+08:00",
+    "message": "chore: 每日公告：发布【2026-12-03】游戏资源更新通知（10 条新资源）",
+    "url": "https://github.com/xi7ang/GameHub/commit/365c6229b3cc926382117ba15e2c5e52060a889f"
+  },
+  {
+    "hash": "898ad33",
+    "date": "2026-12-03T07:58:57+08:00",
+    "message": "sync: 新增资源《夜勤人2：无尽宝库/ Moonlighter 2 The Endless Vau》",
+    "url": "https://github.com/xi7ang/GameHub/commit/898ad33734a77a75d38d60e21fc1279034b895f3"
+  },
+  {
+    "hash": "b2c6b5e",
+    "date": "2026-12-03T07:47:27+08:00",
+    "message": "sync: 新增资源《咖啡馆经营模拟/Cafe Business Manager    Build.2》",
+    "url": "https://github.com/xi7ang/GameHub/commit/b2c6b5e98b71d599def38c12cb06b5b37eaad377"
+  },
+  {
+    "hash": "3011eb3",
+    "date": "2026-12-03T07:35:59+08:00",
+    "message": "sync: 新增资源《黑暗守护者/Defender of Darkness   Build.27036》",
+    "url": "https://github.com/xi7ang/GameHub/commit/3011eb3a3304e6de712818f312b63aef6dcf1af0"
+  },
+  {
+    "hash": "b68d5b6",
+    "date": "2026-12-03T07:01:19+08:00",
+    "message": "sync: 新增资源《血肉狂球/ROLLA   Build.26733527   免安装中文版》",
+    "url": "https://github.com/xi7ang/GameHub/commit/b68d5b65b382e892f9b0521da68a865f64eee713"
+  },
+  {
+    "hash": "2519d2f",
+    "date": "2026-12-02T23:46:01+08:00",
+    "message": "sync: 新增资源《巫智学院/Wizdom Academy  Build.27005813  免安装》",
+    "url": "https://github.com/xi7ang/GameHub/commit/2519d2f2d69ffd45dc03608a5c70a587e368e8c6"
+  },
+  {
+    "hash": "3fb1ccb",
+    "date": "2026-12-02T23:40:15+08:00",
+    "message": "sync: 新增资源《烈焰之刃/ Blades of Fire   v20261022  免安装中文版》",
+    "url": "https://github.com/xi7ang/GameHub/commit/3fb1ccb1696a1ecb659a7059be76892a6d1ab2ff"
+  },
+  {
+    "hash": "b4da701",
+    "date": "2026-12-02T23:25:08+08:00",
+    "message": "sync: 新增资源《鼠宝小镇/ Whiskerwood   v0.7.213.0   免安装中文版》",
+    "url": "https://github.com/xi7ang/GameHub/commit/b4da701fee32aa3950f355b61b68648e56d7aec7"
+  },
+  {
+    "hash": "c670a92",
+    "date": "2026-12-02T23:10:40+08:00",
+    "message": "sync: 新增资源《沙金工业 /Sandustry    Build.26751478    免安装》",
+    "url": "https://github.com/xi7ang/GameHub/commit/c670a92222a6f62997c9a1c6068108458d545c16"
+  },
+  {
+    "hash": "b184e78",
+    "date": "2026-12-02T22:55:26+08:00",
+    "message": "sync: 新增资源《度假咖啡厅模拟器/Vacation Cafe Simulator    v1.1》",
+    "url": "https://github.com/xi7ang/GameHub/commit/b184e787dbf00a539c95a33499f4f64bc00972fa"
+  },
+  {
+    "hash": "bfe543d",
+    "date": "2026-12-02T21:44:00+08:00",
+    "message": "sync: 新增资源《劫后公司/ After Inc.   v1.1.0.2   免安装中文版》",
+    "url": "https://github.com/xi7ang/GameHub/commit/bfe543dd5b3ed384ae5405198e1c7b2403242894"
+  },
+  {
+    "hash": "10487b6",
+    "date": "2026-12-02T20:31:43+08:00",
+    "message": "chore: 每日公告：发布【2026-12-02】游戏资源更新通知（5 条新资源）",
+    "url": "https://github.com/xi7ang/GameHub/commit/10487b6ba9d44009e9477855a3a46a17a7847c11"
+  },
+  {
+    "hash": "db73f9b",
+    "date": "2026-12-02T18:17:19+08:00",
+    "message": "sync: 新增资源《折纸物语：整理巨龙宝藏/Folded Fables Tidy Up The Dr》",
+    "url": "https://github.com/xi7ang/GameHub/commit/db73f9bbf1718da6e98abb8a23aa5e5c95dcd0a6"
+  },
+  {
+    "hash": "f80f5b1",
     "date": "2026-12-02T18:13:40+08:00",
     "message": "sync: 新增资源《血肉异生/Fleshborn   v1.0.1   免安装中文版》",
-    "url": "https://github.com/xi7ang/GameHub/commit/912ec74ca4864df2081ec2b9194343244929e7fc"
+    "url": "https://github.com/xi7ang/GameHub/commit/f80f5b164eea1b6310765fd6d6f6d5f54ae2bebd"
   },
   {
-    "hash": "9bda9bd",
+    "hash": "80eec57",
     "date": "2026-12-02T18:09:46+08:00",
     "message": "sync: 新增资源《我是妮玛吗？/Am I Nima   v1.0.4   免安装中文版》",
-    "url": "https://github.com/xi7ang/GameHub/commit/9bda9bd3b5819fa7caaba1ce48039289411b7123"
+    "url": "https://github.com/xi7ang/GameHub/commit/80eec575d3a432f701cadac1ba4b32ef1b86d3b8"
   },
   {
-    "hash": "5fb9b26",
+    "hash": "30120e7",
     "date": "2026-12-02T18:04:10+08:00",
     "message": "sync: 新增资源《不朽遗志/Valor Mortis      Build.26788083   》",
-    "url": "https://github.com/xi7ang/GameHub/commit/5fb9b26d01db5e2a58b32d591f003fb137e90f06"
+    "url": "https://github.com/xi7ang/GameHub/commit/30120e7df12c54af0b7d68e6e7f6f315a10b9df4"
   },
   {
-    "hash": "4b2d8bc",
+    "hash": "b32ff84",
     "date": "2026-12-02T07:06:31+08:00",
     "message": "sync: 新增资源《我带过的最差一届/Worst Class Ever/单机+联机   v1.1.2》",
-    "url": "https://github.com/xi7ang/GameHub/commit/4b2d8bc92368cf90aee323330d1705e7dc18bbec"
+    "url": "https://github.com/xi7ang/GameHub/commit/b32ff84f6c2c32e2c21480c7ae894ab74f4580f1"
+  },
+  {
+    "hash": "f0c2318",
+    "date": "2026-12-01T20:55:30+08:00",
+    "message": "data: 咒语旅团分类 strategy→action（用户12-01定）",
+    "url": "https://github.com/xi7ang/GameHub/commit/f0c2318df2d2fec263c1b22dc1ca4a95187bf780"
+  },
+  {
+    "hash": "f56f956",
+    "date": "2026-12-01T20:52:12+08:00",
+    "message": "data: 每日自动补齐新资源 Steam 资料",
+    "url": "https://github.com/xi7ang/GameHub/commit/f56f956e0542e6d8f766352ae37253b813de6731"
+  },
+  {
+    "hash": "3d80155",
+    "date": "2026-12-01T20:31:41+08:00",
+    "message": "covers: add official Steam cover (3819640 Megastore Simulator)",
+    "url": "https://github.com/xi7ang/GameHub/commit/3d80155d406756603b0e6e56231f7b08fdb27de3"
   },
   {
     "hash": "5bd2005",
@@ -82,101 +178,5 @@
     "date": "2026-11-29T22:44:02+08:00",
     "message": "data: 每日自动补齐新资源 Steam 资料",
     "url": "https://github.com/xi7ang/GameHub/commit/9f6ef094124fe5e42afd4f265e29c11dde5634a6"
-  },
-  {
-    "hash": "2c9409a",
-    "date": "2026-11-29T20:38:20+08:00",
-    "message": "covers: add official Steam covers (4829780, 1913120, 4990940, 4156500, 3318210, 3726370)",
-    "url": "https://github.com/xi7ang/GameHub/commit/2c9409ad2375b31a2bbd153338ad0348163abbcc"
-  },
-  {
-    "hash": "6c00b19",
-    "date": "2026-11-29T20:31:23+08:00",
-    "message": "chore: 每日公告：发布【2026-11-29】游戏资源更新通知（4 条新资源）",
-    "url": "https://github.com/xi7ang/GameHub/commit/6c00b19bbcc691b6762e5e66c985d5421c049dc9"
-  },
-  {
-    "hash": "7cf9e31",
-    "date": "2026-11-29T07:15:58+08:00",
-    "message": "sync: 新增资源《重金属死亡罐头/Heavy Metal Death Can   Build.25》",
-    "url": "https://github.com/xi7ang/GameHub/commit/7cf9e316bc388c02462501d5e0020e03aa8f91f1"
-  },
-  {
-    "hash": "9713a3b",
-    "date": "2026-11-29T07:12:18+08:00",
-    "message": "sync: 新增资源《破灭的御宅族/Doomed Otaku   Build.26889311   免》",
-    "url": "https://github.com/xi7ang/GameHub/commit/9713a3b110217193353ea0d57327b235de2d9fcb"
-  },
-  {
-    "hash": "b699298",
-    "date": "2026-11-29T07:08:44+08:00",
-    "message": "sync: 新增资源《酒店建筑师/Hotel Architect    v1.1.0.15     免》",
-    "url": "https://github.com/xi7ang/GameHub/commit/b6992989c219615730fafc63d3468de9ccaa7a61"
-  },
-  {
-    "hash": "47b9230",
-    "date": "2026-11-29T07:04:57+08:00",
-    "message": "sync: 新增资源《考古致富：挖出个博物馆/Big Dig   Build.26508359   免》",
-    "url": "https://github.com/xi7ang/GameHub/commit/47b9230ccf29ad07cb141dc1cdb6b95eec596592"
-  },
-  {
-    "hash": "5a31ebb",
-    "date": "2026-11-28T20:33:45+08:00",
-    "message": "chore: 每日公告：发布【2026-11-28】游戏资源更新通知（5 条新资源）",
-    "url": "https://github.com/xi7ang/GameHub/commit/5a31ebb2cb5b1f89241939f7cac0be46b14a524a"
-  },
-  {
-    "hash": "c3dae5c",
-    "date": "2026-11-28T07:21:00+08:00",
-    "message": "sync: 新增资源《重燃炉火：悠闲酒馆生活/Rekindled Cozy Tavern Life  》",
-    "url": "https://github.com/xi7ang/GameHub/commit/c3dae5c37d386f3990f39b821d6c1b6287de4ebd"
-  },
-  {
-    "hash": "341650a",
-    "date": "2026-11-28T07:15:52+08:00",
-    "message": "sync: 新增资源《一起开电脑店/PC Store Together   Build.2690919》",
-    "url": "https://github.com/xi7ang/GameHub/commit/341650a8ba128758480da169b13c5a6ed2ab7e10"
-  },
-  {
-    "hash": "5413b1b",
-    "date": "2026-11-28T07:12:27+08:00",
-    "message": "sync: 新增资源《钢铁之泪|金属之泪 /Tears of Metal / 单机+联机   v0.2》",
-    "url": "https://github.com/xi7ang/GameHub/commit/5413b1bb147e48b15f8766939dece4934e9053a7"
-  },
-  {
-    "hash": "7f6a84b",
-    "date": "2026-11-28T07:08:43+08:00",
-    "message": "sync: 新增资源《开拓物语/Frontier Tale   v2.1.6   免安装中文版》",
-    "url": "https://github.com/xi7ang/GameHub/commit/7f6a84bd03ae50e621c510a06d6d3d6ac41a8a70"
-  },
-  {
-    "hash": "7170d1b",
-    "date": "2026-11-28T07:05:07+08:00",
-    "message": "sync: 新增资源《尼瓦利斯之夜/ Nivalis Nights    v1.1.0045    免》",
-    "url": "https://github.com/xi7ang/GameHub/commit/7170d1b705dabdf0857eaf9d81b5941921977159"
-  },
-  {
-    "hash": "5e32466",
-    "date": "2026-11-27T21:12:07+08:00",
-    "message": "data: 分类修正 2 条（深海拓荒者 other→action，天坑追匪 visual-novel→adventure）",
-    "url": "https://github.com/xi7ang/GameHub/commit/5e3246656365661be619efa599188f351774e474"
-  },
-  {
-    "hash": "8a0798e",
-    "date": "2026-11-27T21:03:06+08:00",
-    "message": "data: 每日自动补齐新资源 Steam 资料",
-    "url": "https://github.com/xi7ang/GameHub/commit/8a0798ea3c5aa13365908d949ec8da5b2e50a924"
-  },
-  {
-    "hash": "aa48307",
-    "date": "2026-11-27T20:32:39+08:00",
-    "message": "covers: add official Steam covers 3052510, 2124120, 5457010, 3636770",
-    "url": "https://github.com/xi7ang/GameHub/commit/aa4830796cd614b00b839bb3e71071fc24a31b22"
-  },
-  {
-    "hash": "7265d6f",
-    "date": "2026-11-27T20:32:16+08:00",
-    "message": "chore: 每日公告：发布【2026-11-27】游戏资源更新通知（3 条新资源）",
-    "url": "https://github.com/xi7ang/GameHub/commit/7265d6fe21c40c60b601afe29c29789421b665d6"
   }
 ]
