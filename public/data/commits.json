@@ -1,5 +1,11 @@
 [
   {
+    "hash": "e052b24",
+    "date": "2026-12-04T06:07:01+08:00",
+    "message": "sync: 新增资源《远征：武士/Expeditions Samurai    Build.26945》",
+    "url": "https://github.com/xi7ang/GameHub/commit/e052b24b20d1504d22eca9a94d2fff20a4e618b0"
+  },
+  {
     "hash": "d97d510",
     "date": "2026-12-04T06:03:13+08:00",
     "message": "sync: 新增资源《重生2我独自逆袭/Re2 I Rise Alone   Build.268320》",
@@ -172,11 +178,5 @@
     "date": "2026-12-01T07:07:08+08:00",
     "message": "sync: 新增资源《咒语旅团/ The Spell Brigade/ 单机+联机   v1.3.1.》",
     "url": "https://github.com/xi7ang/GameHub/commit/980a23a8457a97a8edd3aafcb0d547a272567dc1"
-  },
-  {
-    "hash": "e901cff",
-    "date": "2026-11-30T20:34:55+08:00",
-    "message": "chore: 每日公告：发布【2026-11-30】游戏资源更新通知（2 条新资源）",
-    "url": "https://github.com/xi7ang/GameHub/commit/e901cffcdba85d699115349916cfb1d5378d538d"
   }
 ]
