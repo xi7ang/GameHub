@@ -1,5 +1,11 @@
 [
   {
+    "hash": "a40bcf4",
+    "date": "2026-12-04T06:19:42+08:00",
+    "message": "sync: 新增资源《超级收割/SuperReap   Build.27082597   免安装中文版》",
+    "url": "https://github.com/xi7ang/GameHub/commit/a40bcf417d556963522917a2bd8104e0c41d7941"
+  },
+  {
     "hash": "8a60077",
     "date": "2026-12-04T06:10:31+08:00",
     "message": "sync: 新增资源《51区：觉醒/AREA 51 The Awakening   Build.270》",
@@ -172,11 +178,5 @@
     "date": "2026-12-01T14:27:29+08:00",
     "message": "封面：杀戮尖塔2（Slay the Spire 2，AppID 2868840）官方头图",
     "url": "https://github.com/xi7ang/GameHub/commit/b0d507c35096b75903466effe95aa0a88dcca16e"
-  },
-  {
-    "hash": "fb40a25",
-    "date": "2026-12-01T08:01:17+08:00",
-    "message": "下架失效链接资源：黑夜刀锋：幸存者、地平线 西之绝境 完整版",
-    "url": "https://github.com/xi7ang/GameHub/commit/fb40a2583853af96574842230a819e74f2a008ac"
   }
 ]
