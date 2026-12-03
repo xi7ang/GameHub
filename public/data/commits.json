@@ -1,5 +1,11 @@
 [
   {
+    "hash": "8a60077",
+    "date": "2026-12-04T06:10:31+08:00",
+    "message": "sync: 新增资源《51区：觉醒/AREA 51 The Awakening   Build.270》",
+    "url": "https://github.com/xi7ang/GameHub/commit/8a60077c30953b3b9ce2ec7fdb2cf061bd71f282"
+  },
+  {
     "hash": "e052b24",
     "date": "2026-12-04T06:07:01+08:00",
     "message": "sync: 新增资源《远征：武士/Expeditions Samurai    Build.26945》",
@@ -172,11 +178,5 @@
     "date": "2026-12-01T08:01:17+08:00",
     "message": "下架失效链接资源：黑夜刀锋：幸存者、地平线 西之绝境 完整版",
     "url": "https://github.com/xi7ang/GameHub/commit/fb40a2583853af96574842230a819e74f2a008ac"
-  },
-  {
-    "hash": "980a23a",
-    "date": "2026-12-01T07:07:08+08:00",
-    "message": "sync: 新增资源《咒语旅团/ The Spell Brigade/ 单机+联机   v1.3.1.》",
-    "url": "https://github.com/xi7ang/GameHub/commit/980a23a8457a97a8edd3aafcb0d547a272567dc1"
   }
 ]
