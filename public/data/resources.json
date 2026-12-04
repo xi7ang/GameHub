@@ -91620,14 +91620,14 @@
   {
     "id": "visual-novel-202612-0001",
     "title": "重生2我独自逆袭/Re2 I Rise Alone   Build.26832099   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Re2 I Rise Alone",
     "category": "visual-novel",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/7586bc29fa9b?pwd=4frD",
     "pwd": "4frD",
-    "size": "",
-    "sizeBytes": null,
+    "size": "195.1GB",
+    "sizeBytes": 209450651478,
     "cover": "/covers/3816120.webp",
     "steamAppID": 3816120,
     "desc": "更新内容 查看所有更新 新版本更新 1.修复了已知的错误，包括部分屏幕冻结问题。 2.优化了第二阶段吸血鬼战斗体验。 3.优化了通过武力营救妹妹的最终QTE体验。 游戏介绍 《重生2我独自逆袭》 是一款融合了恋爱+养成+策略与影视互动的全新创新作品！你将扮演“自己”从底层小人物一路逆袭到上市公司CEO的华丽转变… 游戏特色 💖 10+可攻略女主 你可以选择专注一人，也可以尝试“全都要”——一切由你决定。 📽️ 多玩法 +多元素“爽点”全开 实拍战斗系统：拳拳到肉，痛感保真 喝酒撩妹系统：感情深不深，就看这一杯 1000+海量互动设计，每个内容都透支着工作人员的海量毛发 🎮 养成系统 × 自由探索 通过对话和事件提升力量、魅力、智力等能力值，不同属性影响剧情走向与结局。在城市地图中自由探索，解锁主线、支线甚至隐藏任务。",
@@ -91635,59 +91635,249 @@
     "featured": false,
     "addedAt": "2026-12-04T06:03:09+08:00",
     "updatedAt": "2026-12-04T06:03:09+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 3816120,
+      "developer": "Proudmate Entertainment",
+      "publisher": "Proudmate Entertainment、一相逢互动娱乐、Daymu Game",
+      "releaseDate": "2026 年 11 月 13 日",
+      "genres": [
+        "休闲",
+        "角色扮演",
+        "模拟",
+        "策略"
+      ],
+      "languages": "英语, 简体中文\n具有完全音频支持的语言",
+      "summary": "真人恋爱+SLG融合的全新互动影游作品：你将扮演底层小人物，亲历逆袭人生巅峰的爽文剧本 打斗、养成、喝酒撩妹，多重玩法一网打尽！100G爆炸多内容！颠覆你的爽感体验！",
+      "description": "《重生2我独自逆袭》 是一款融合了恋爱+养成+策略与影视互动的全新创新作品！你将扮演“自己”从底层小人物一路逆袭到上市公司CEO的华丽转变...\n游戏特色\n💖 10+可攻略女主\n你可以选择专注一人，也可以尝试“全都要”——一切由你决定。\n📽️ 多玩法 +多元素“爽点”全开\n实拍战斗系统：拳拳到肉，痛感保真\n喝酒撩妹系统：感情深不深，就看这一杯\n1000+海量互动设计，每个内容都透支着工作人员的海量毛发\n🎮 养成系统 × 自由探索\n通过对话和事件提升力量、魅力、智力等能力值，不同属性影响剧情走向与结局。在城市地图中自由探索，解锁主线、支线甚至隐藏任务。\n💰 赚钱与道具系统\n打工、投资、完成任务赚取金钱，购买道具和装备，提升自身实力，将决定你的最终结局。\n🎁 300+ 彩蛋致敬\n从影视、短视频到经典游戏，超过300个精心埋设的彩蛋，敬请期待\n逆袭之路，不止一种活法。\n是成为孤独的赢家，还是抱得美人归的情圣？\n由你选择..\n官方QQ1群：938160799\n官方QQ2群：1135969557\n官方QQ3群：1132631452\n官方QQ4群：1132675933\n官方QQ5群：1136139345\n官方QQ6群：1130207059\n官方QQ7群：867753600\n官方QQ8群：1050433212\n官方QQ9群：189838765\n官方QQ10群：1132921564\n官方QQ11群：1132972088\n官方QQ12群：561932232\n官方QQ13群：1134026639\n官方QQ14群：1134152524\n官方QQ15群：895461252\n官方QQ16群：941737810\n官方QQ17群：1101364515\n官方QQ18群：1121561044\n官方QQ19群：1134383852\n官方QQ20群：1134383775\n官方QQ21群：284174424\n官方QQ22群：694056148\n官方QQ23群：1137334627\n官方QQ24群：1080100075\n官方QQ25群：1042291519\n官方QQ26群：1105690275\n官方QQ27群：2154087124\n官方QQ28群：909443547\n官方QQ29群：798495570\n官方QQ30群：1135951422\nB站：重生2我独自逆袭\n抖音：重生2我独自逆袭\n小黑盒：重生2我独自逆袭",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/076865524fe416d7c872071f0765b4d77da33c27/ss_076865524fe416d7c872071f0765b4d77da33c27.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/20efa9a67fa5cf579df762667cdab19d1a115586/ss_20efa9a67fa5cf579df762667cdab19d1a115586.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/3f80f021537fa6cbbe59c22d1737f0bb36fc2cfd/ss_3f80f021537fa6cbbe59c22d1737f0bb36fc2cfd.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/626c989212b0cad6f2433874cd0765545d3888b2/ss_626c989212b0cad6f2433874cd0765545d3888b2.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/dca7b6481f28fc33e0259b8d4d8954aed42e6004/ss_dca7b6481f28fc33e0259b8d4d8954aed42e6004.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/caa462efb7f350abeb2e461096112780ea93dc4e/ss_caa462efb7f350abeb2e461096112780ea93dc4e.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/b1bf641c26c31bad8d74ee16b60f27fac41bcd7c/ss_b1bf641c26c31bad8d74ee16b60f27fac41bcd7c.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/c10b2e19a4b2cadf6cc4a3b66f59bf72b22e74ae/ss_c10b2e19a4b2cadf6cc4a3b66f59bf72b22e74ae.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/40fd0697cc4c7143f7683c26480261d11dde674d/ss_40fd0697cc4c7143f7683c26480261d11dde674d.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/0fc0ba5109d34be555d37877ac4d498fb4d869a0/ss_0fc0ba5109d34be555d37877ac4d498fb4d869a0.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/1823b7d25a4c9d9155c449a9a868928c407254d0/ss_1823b7d25a4c9d9155c449a9a868928c407254d0.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/57361e9d8169382486b61a63f4f2e358d5bbce47/ss_57361e9d8169382486b61a63f4f2e358d5bbce47.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/5a12a74180df3bf53415bab374a83151809b9347/ss_5a12a74180df3bf53415bab374a83151809b9347.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/1b23f55b6ef240f6adbf84b29905fcc5763a9e0f/ss_1b23f55b6ef240f6adbf84b29905fcc5763a9e0f.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/ee02ff5cdd37b7f0441a4b00e1ee61d7a91102ef/ss_ee02ff5cdd37b7f0441a4b00e1ee61d7a91102ef.1920x1080.jpg?t=1796228873",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3816120/b31879129ffcbadaa1a0d2c9b4a889fe6025db42/ss_b31879129ffcbadaa1a0d2c9b4a889fe6025db42.1920x1080.jpg?t=1796228873"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10/Windows 11",
+          "处理器: Intel Core i5-1155G7 and above processors",
+          "内存: 8 GB RAM",
+          "显卡: 集成显卡",
+          "DirectX 版本: 11",
+          "存储空间: 需要 110 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: Windows 10/Windows 11",
+          "处理器: Intel Core i5-12400 or higher processors",
+          "内存: 16 GB RAM",
+          "显卡: 独立显卡",
+          "DirectX 版本: 11",
+          "存储空间: 需要 110 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 58,
+        "initial": 58,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 2666,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 95
+      },
+      "storeUrl": "https://store.steampowered.com/app/3816120/",
+      "fetchedAt": "2026-12-04T12:30:17.829Z"
+    }
   },
   {
     "id": "rpg-202612-0001",
     "title": "远征：武士/Expeditions Samurai    Build.26945812   免安装英文版",
-    "enTitle": "",
+    "enTitle": "Expeditions: Samurai",
     "category": "rpg",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/adf6d639dc5c?pwd=7dJI",
     "pwd": "7dJI",
-    "size": "",
-    "sizeBytes": null,
-    "cover": "/covers/4511370.webp",
-    "steamAppID": 4511370,
+    "size": "6.8GB",
+    "sizeBytes": 7282500465,
+    "cover": "/covers/2212910.webp",
+    "steamAppID": 2212910,
     "desc": "更新内容 查看所有更新 补丁 0.7.0.1 修复了在“让我们的船员葬于大海”任务中，如果您选择将阵亡的船员海葬，则德·阿尔巴特罗斯号甲板会缺失的问题。现在该场景中的甲板显示正常。 修复了在“他们绝不容忍”任务期间，医师鹤会出现在大阪街头，导致玩家可以锁定并击杀她的错误。她现在不再在此任务期间生成，与其他所有平民一样。 游戏介绍 《Expeditions: Samurai》是一款宏大的角色扮演游戏，背景设定于真实历史事件中的现实世界，拥有错综复杂、分支丰富的剧情，以及众多鲜活的角色。每一个关头，你都将面临各种生死攸关的抉择，考验你的决心。 打造理想中的角色，穿越历史，走出属于你自己的路。哪怕是最微小的决定，也可能对你自己、你的队伍成员，甚至整个日本民众，产生深远的影响。 1600年，航海家威廉·亚当斯抵达日本。他很快将成为第一位被授予“武士”头衔的欧洲人。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-04T06:06:58+08:00",
     "updatedAt": "2026-12-04T06:06:58+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 2212910,
+      "developer": "Campfire Cabal",
+      "publisher": "THQ Nordic",
+      "releaseDate": "2026 年 8 月 7 日",
+      "genres": [
+        "角色扮演",
+        "策略",
+        "抢先体验"
+      ],
+      "languages": "英语\n具有完全音频支持的语言",
+      "summary": "升起的旭日映照着又一场内战，你乘着一艘破旧的荷兰商船，登上了日本的土地。临危受命的你要指挥一支背景复杂的队伍，利用潜行、外交或暴力手段，在战国时代日本各政治势力间周旋——在这款团队制RPG游戏中，每一次选择都至关重要。",
+      "description": "《Expeditions: Samurai》是一款宏大的角色扮演游戏，背景设定于真实历史事件中的现实世界，拥有错综复杂、分支丰富的剧情，以及众多鲜活的角色。每一个关头，你都将面临各种生死攸关的抉择，考验你的决心。\n打造理想中的角色，穿越历史，走出属于你自己的路。哪怕是最微小的决定，也可能对你自己、你的队伍成员，甚至整个日本民众，产生深远的影响。\n1600年，航海家威廉·亚当斯抵达日本。他很快将成为第一位被授予“武士”头衔的欧洲人。\n而在《Expeditions: Samurai》中，威廉·亚当斯从未离开英格兰；你将抢先一步，乘坐荷兰护卫舰“信天翁号”，驶向日本。\n作为一名新当选的背景复杂的私掠队的首领，你在抵达日本不久便被卷入一场即将迎来终局的内战。你和你的手下在封建时代日本的政治、阴谋与权斗之间周旋，你们将引起各路强大军阀的注意，这些军阀的争斗足以左右整个国家的未来。\n每一位小队成员都有属于自己的故事等待你去发掘——前提是你赢得他们的信任。与每位伙伴培养关系，你们可以成为真挚的朋友、一生的劲敌，甚至收获一段新的爱情。\n敌众我寡，但火力绝不逊色。在快节奏、高自由度的回合制战斗系统中，移动、攻击、打断，皆可同时进行，让你尽情按自己的方式迎战敌人。\n利用潜行和巧妙的小工具，戏弄你的对手。分兵遣将、实时部署队员位置，设下致命伏击。活用形形色色的武器与技能来占据上风——从海盗的看家装备，到经典的日式兵器。亲手打造各种物品道具，多多尝试不同的装备搭配，才能在形形色色的凶险敌人面前生存下来。\n你将在《Expeditions》系列游戏中首次体验到能够随时加入/退出的合作模式。与好友一起感受《Expeditions: Samurai》那紧张刺激的战斗与深度分支的剧情。可在单人模式中扮演自己控制的弗林船长，或邀请朋友一起以双胞胎的身份共同冒险。\n在合作模式中，若两人同时与角色对话，则可争夺关键决策的控制权，或者较量谁更能赢得同伴的青睐。协同实施偷袭，或发动精妙的战术配合：扔出鞭炮来吸引注意力，从而让伙伴得以从哨兵眼皮底下溜过，或者上演一次完美的双人同步潜行击杀。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212910/f2be02fef5104cbe13e44e61030b09721cee8be6/ss_f2be02fef5104cbe13e44e61030b09721cee8be6.1920x1080.jpg?t=1795618224",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212910/cf454047a8eb6795a81b164883679057e344d5b7/ss_cf454047a8eb6795a81b164883679057e344d5b7.1920x1080.jpg?t=1795618224",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212910/b72875b8631f95694ac2229683f6b798147e2816/ss_b72875b8631f95694ac2229683f6b798147e2816.1920x1080.jpg?t=1795618224",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212910/710940dc0f96717b4c96fdca5f1dd67ef84115c2/ss_710940dc0f96717b4c96fdca5f1dd67ef84115c2.1920x1080.jpg?t=1795618224",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212910/da12ffe1fddc29571113c3a48022a68cd0ab573e/ss_da12ffe1fddc29571113c3a48022a68cd0ab573e.1920x1080.jpg?t=1795618224",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212910/917b8b5a57cbd1b60acddc2922fad18812e2a621/ss_917b8b5a57cbd1b60acddc2922fad18812e2a621.1920x1080.jpg?t=1795618224",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212910/0e9c69cc907fe83295ed0c97afe73c5babc34a0e/ss_0e9c69cc907fe83295ed0c97afe73c5babc34a0e.1920x1080.jpg?t=1795618224"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10/11",
+          "处理器: i5-8600K / Ryzen 5 2600X",
+          "内存: 12 GB RAM",
+          "显卡: GTX 1070 8GB / RX Vega 56",
+          "DirectX 版本: 11",
+          "存储空间: 需要 15 GB 可用空间",
+          "声卡: DirectX compatible"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10/11",
+          "处理器: i5-12400 / Ryzen 5 5600",
+          "内存: 16 GB RAM",
+          "显卡: RX 6700 / RTX 2060 Super",
+          "DirectX 版本: 12",
+          "存储空间: 需要 15 GB 可用空间",
+          "声卡: DirectX compatible"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 148,
+        "initial": 148,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Mixed",
+        "totalReviews": 317,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 58
+      },
+      "storeUrl": "https://store.steampowered.com/app/2212910/",
+      "fetchedAt": "2026-12-04T12:30:20.222Z"
+    }
   },
   {
     "id": "horror-202612-0001",
     "title": "51区：觉醒/AREA 51 The Awakening   Build.27075117   免安装中文版",
-    "enTitle": "",
+    "enTitle": "AREA 51: The Awakening",
     "category": "horror",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/1918f812f848?pwd=QOAc",
     "pwd": "QOAc",
-    "size": "",
-    "sizeBytes": null,
-    "cover": "/covers/2509780.webp",
-    "steamAppID": 2509780,
+    "size": "2.8GB",
+    "sizeBytes": 3046517029,
+    "cover": "/covers/5224540.webp",
+    "steamAppID": 5224540,
     "desc": "一款黑暗科幻独立恐怖游戏。主角克里斯想要找到失踪的父亲，他是一位在51区工作的科学家。他和朋友们计划潜入51区寻找父亲。然而，那里隐藏着无数秘密和恐怖，等待着他们…… 完成任务即可探索各个地点。游戏中还有谜题、笔记等等等你发现。 游戏特色： 三种结局 谜题 逼真的音效 精心设计的场景（城市、51区、地堡、洞穴、实验室） 丰富的互动方式（打破围栏、匍匐穿过狭窄空间、推动物体） 故事剧情 这是一款以真实地点为背景的氛围恐怖游戏。拉斯维加斯和51区正等待着你的探索。探索环境，收集故事碎片，解开极具挑战性的谜题，并运用跑酷元素克服重重障碍，深入揭开谜团的核心。每一次发现都让你离真相——以及隐藏在51区之下的恐怖——更近一步。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-04T06:10:27+08:00",
     "updatedAt": "2026-12-04T06:10:27+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5224540,
+      "developer": "Fireplay Studio",
+      "publisher": "Fireplay Studio",
+      "releaseDate": "2026 年 12 月 1 日",
+      "genres": [
+        "独立"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 简体中文, 俄语",
+      "summary": "一款黑暗科幻独立恐怖游戏。主角克里斯想要找到失踪的父亲，他是一位在51区工作的科学家。他和朋友们计划潜入51区寻找父亲。然而，那里隐藏着无数秘密和恐怖，等待着他们……",
+      "description": "一款黑暗科幻独立恐怖游戏。主角克里斯想要找到失踪的父亲，他是一位在51区工作的科学家。他和朋友们计划潜入51区寻找父亲。然而，那里隐藏着无数秘密和恐怖，等待着他们……\n完成任务即可探索各个地点。游戏中还有谜题、笔记等等等你发现。\n游戏特色：\n三种结局\n谜题\n逼真的音效\n精心设计的场景（城市、51区、地堡、洞穴、实验室）\n丰富的互动方式（打破围栏、匍匐穿过狭窄空间、推动物体）\n故事剧情\n这是一款以真实地点为背景的氛围恐怖游戏。拉斯维加斯和51区正等待着你的探索。探索环境，收集故事碎片，解开极具挑战性的谜题，并运用跑酷元素克服重重障碍，深入揭开谜团的核心。每一次发现都让你离真相——以及隐藏在51区之下的恐怖——更近一步。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/aa58bab1095f420b2e9dec77b16e4d18dfc5ffd7/ss_aa58bab1095f420b2e9dec77b16e4d18dfc5ffd7.1920x1080.jpg?t=1796142939",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/a7882b9b5c55bd4e40be12d73e0e76685bf28cd8/ss_a7882b9b5c55bd4e40be12d73e0e76685bf28cd8.1920x1080.jpg?t=1796142939",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/432aa5c9c698f7270dce20f4a45a9be54fb8505a/ss_432aa5c9c698f7270dce20f4a45a9be54fb8505a.1920x1080.jpg?t=1796142939",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/f036000720f17172717d7f1c2a945c26bc338e4f/ss_f036000720f17172717d7f1c2a945c26bc338e4f.1920x1080.jpg?t=1796142939",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/d8464e31a48155174bf91c8d5f4e4241c37d7c36/ss_d8464e31a48155174bf91c8d5f4e4241c37d7c36.1920x1080.jpg?t=1796142939",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/7cefb7ddc8fad753d20d9fc0851e54b5625382c3/ss_7cefb7ddc8fad753d20d9fc0851e54b5625382c3.1920x1080.jpg?t=1796142939",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/18e94c38512f4004928efb708ef70d40a0052055/ss_18e94c38512f4004928efb708ef70d40a0052055.1920x1080.jpg?t=1796142939",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224540/2784d6546520893e3689cf7e069d13d34442c4a4/ss_2784d6546520893e3689cf7e069d13d34442c4a4.1920x1080.jpg?t=1796142939"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 (64-bit)",
+          "处理器: Intel Core i5-8400 / AMD Ryzen 3 3300X",
+          "内存: 8 MB RAM",
+          "显卡: NVIDIA GTX 1060 (6GB) / AMD Radeon RX 580 (8GB)",
+          "DirectX 版本: 12",
+          "存储空间: 需要 5 GB 可用空间",
+          "声卡: DirectX-compatible sound card",
+          "支持 VR: VR and Controller is not supported",
+          "附注事项: To immerse yourself in the horror atmosphere, headphones with surround sound are recommended."
+        ],
+        "recommended": [
+          "操作系统: Windows 10/11 (64-bit)",
+          "处理器: Intel Core i7-9700K / AMD Ryzen 5 5600X",
+          "内存: 10 MB RAM",
+          "显卡: NVIDIA RTX 3060 Ti / AMD Radeon RX 6700 XT",
+          "DirectX 版本: 12",
+          "存储空间: 需要 10 GB 可用空间",
+          "声卡: DirectX-compatible sound card",
+          "支持 VR: VR and Controller is not supported",
+          "附注事项: To immerse yourself in the horror atmosphere, headphones with surround sound are recommended."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 15.4,
+        "initial": 22,
+        "discountPercent": 30
+      },
+      "rating": {
+        "scoreDesc": "Mixed",
+        "totalReviews": 12,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 58
+      },
+      "storeUrl": "https://store.steampowered.com/app/5224540/",
+      "fetchedAt": "2026-12-04T12:30:22.610Z"
+    }
   },
   {
     "id": "card-202612-0001",
     "title": "超级收割/SuperReap   Build.27082597   免安装中文版",
-    "enTitle": "",
-    "category": "card",
+    "enTitle": "SuperReap",
+    "category": "casual",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/1e327988154c?pwd=e3b4",
     "pwd": "e3b4",
-    "size": "",
-    "sizeBytes": null,
+    "size": "218.3MB",
+    "sizeBytes": 228942377,
     "cover": "/covers/4714820.webp",
     "steamAppID": 4714820,
     "desc": "《超级收割》 是一款超爽的“真”割草增量游戏，超解压的割草手感，收割成片疯长的植物，从一把破旧镰刀变成势不可挡的收割机器。游戏拥有 🌾 爽快收割多种作物 🌳 庞大的技能树，助力超级收割 🎴 惊喜不断的天赋抽卡与卡牌构筑 🐔 整理荒废的小院，种植并收获作物 🦊 结识不同的动物朋友，解锁大量工具与道具 🎨 温暖复古的像素美术 超爽！",
@@ -91695,27 +91885,153 @@
     "featured": false,
     "addedAt": "2026-12-04T06:19:38+08:00",
     "updatedAt": "2026-12-04T06:19:38+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4714820,
+      "developer": "ZoomGames Studio",
+      "publisher": "ZoomGames Studio",
+      "releaseDate": "2026 年 12 月 1 日",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "languages": "英语, 简体中文, 俄语, 日语, 韩语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 乌克兰语, 波兰语, 繁体中文, 荷兰语\n具有完全音频支持的语言",
+      "summary": "《超级收割》是一款轻松解压的主动增量割草游戏：挥动镰刀收割疯长的作物，出售资源换取金币，解锁技能、天赋、装备与全新的收割方式，将破旧农场逐步建设成高效运转的收割乐园。",
+      "description": "《超级收割》是一款超爽的“真”割草增量游戏，超解压的割草手感，收割成片疯长的植物，从一把破旧镰刀变成势不可挡的收割机器。游戏拥有\n🌾 爽快收割多种作物\n🌳 庞大的技能树，助力超级收割\n🎴 惊喜不断的天赋抽卡与卡牌构筑\n🐔 整理荒废的小院，种植并收获作物\n🦊 结识不同的动物朋友，解锁大量工具与道具\n🎨 温暖复古的像素美术\n超爽！超解压的收割作物\n经典的三选一抽卡体系，强大的天赋会让割草能力倍升\n生长的“真”技能树，提升作物数量，解锁作物种类，增加工具属性，以及解锁新武器、新道具、新朋友\n多种作物货币系统，哪怕初级作物也在整个货币系统中可以利用起来，换成金币购买武器和道具\n农场小院，可以种植作物，哪怕休息的时候依然可以获取作物",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/c138e2140020cf81504e1df87cd8eacf4953ee49/ss_c138e2140020cf81504e1df87cd8eacf4953ee49.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/6544b30a53d045de031c363b598b946a4c1ed647/ss_6544b30a53d045de031c363b598b946a4c1ed647.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/62139dcc1ed9bdc78ab4e20127a84cc91ab85d81/ss_62139dcc1ed9bdc78ab4e20127a84cc91ab85d81.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/14bb683a4ad1b64d3a51ed84bb9f35eb914ad256/ss_14bb683a4ad1b64d3a51ed84bb9f35eb914ad256.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/42f0bf744fc485db87f5704e7e557e8128206df5/ss_42f0bf744fc485db87f5704e7e557e8128206df5.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/385de6345abed484c53dfca8ff95ad464d9f4c7b/ss_385de6345abed484c53dfca8ff95ad464d9f4c7b.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/7757aebb3aab5dd7ebaceffc04d5411be1f21c1c/ss_7757aebb3aab5dd7ebaceffc04d5411be1f21c1c.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/c670800e347dbffd050ff0e01bb6b666682319d0/ss_c670800e347dbffd050ff0e01bb6b666682319d0.1920x1080.jpg?t=1796176968",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714820/e5e70a33e1b084258ebd04c4cd6d404809e89fc2/ss_e5e70a33e1b084258ebd04c4cd6d404809e89fc2.1920x1080.jpg?t=1796176968"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10",
+          "处理器: Intel Core i3-6100 / AMD FX-6300",
+          "内存: 4 GB RAM",
+          "显卡: NVIDIA GTX 750 Ti / AMD Radeon HD 7850",
+          "DirectX 版本: 11",
+          "存储空间: 需要 1  GB 可用空间",
+          "声卡: DirectX compatible sound card",
+          "附注事项: 64-bit processor and operating system required"
+        ],
+        "recommended": [
+          "操作系统: Windows 10/11 64-bit",
+          "处理器: Intel Core i5-8400 / AMD Ryzen 3 1200",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GTX 1050 / AMD Radeon RX 560",
+          "DirectX 版本: 11",
+          "存储空间: 需要 1 GB 可用空间",
+          "声卡: DirectX compatible sound card",
+          "附注事项: 64-bit processor and operating system required"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 17.6,
+        "initial": 22,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 59,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 84
+      },
+      "storeUrl": "https://store.steampowered.com/app/4714820/",
+      "fetchedAt": "2026-12-04T12:30:24.919Z"
+    }
   },
   {
     "id": "simulation-202612-0003",
     "title": "废品回收模拟器/SCRAPSCRAP   Build.27073457   免安装中文版",
-    "enTitle": "",
+    "enTitle": "SCRAPSCRAP",
     "category": "simulation",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/6bb4fcf723b3?pwd=T5JB",
     "pwd": "T5JB",
-    "size": "",
-    "sizeBytes": null,
-    "cover": "/covers/2105980.webp",
-    "steamAppID": 2105980,
+    "size": "1.6GB",
+    "sizeBytes": 1684445838,
+    "cover": "/covers/5279840.webp",
+    "steamAppID": 5279840,
     "desc": "人类很久以前就离开了地球，只留下堆积如山的垃圾。一台孤独的机器人被唤醒，只为一个任务：把这一切清理干净。 粉碎垃圾 烧毁的汽车、生锈的坦克、老旧的炉灶、报废的电脑、再也开不了机的电视。一切都遵循真实物理，一切都能被摧毁。 建造你的垃圾塔 把废料送进压制机，压成垃圾方块，再堆叠到能量压制机上。每一个方块都会让你的垃圾塔长高，并为你带来升级材料。塔越高，脚下的世界就越干净。 升级一切 从携带容量、拆解力度，到释放纯粹动能的冲击波、操控废料场重型磁铁，再到组建一整支拆解机器人大军。SCRAPSCRAP 中有超过 100 项升级等你发现和解锁。 单人或与好友同玩 可以单人游玩，也可以邀请最多两位好友，在线合作一起清理地球。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-04T06:23:03+08:00",
     "updatedAt": "2026-12-04T06:23:03+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5279840,
+      "developer": "Maison Bap",
+      "publisher": "Maison Bap",
+      "releaseDate": "2026 年 12 月 1 日",
+      "genres": [
+        "模拟"
+      ],
+      "languages": "英语, 法语, 西班牙语 - 西班牙, 葡萄牙语 - 巴西, 德语, 日语, 韩语, 简体中文, 俄语",
+      "summary": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
+      "description": "人类很久以前就离开了地球，只留下堆积如山的垃圾。一台孤独的机器人被唤醒，只为一个任务：把这一切清理干净。\n粉碎垃圾\n烧毁的汽车、生锈的坦克、老旧的炉灶、报废的电脑、再也开不了机的电视。一切都遵循真实物理，一切都能被摧毁。\n建造你的垃圾塔\n把废料送进压制机，压成垃圾方块，再堆叠到能量压制机上。每一个方块都会让你的垃圾塔长高，并为你带来升级材料。塔越高，脚下的世界就越干净。\n升级一切\n从携带容量、拆解力度，到释放纯粹动能的冲击波、操控废料场重型磁铁，再到组建一整支拆解机器人大军。SCRAPSCRAP 中有超过 100 项升级等你发现和解锁。\n单人或与好友同玩\n可以单人游玩，也可以邀请最多两位好友，在线合作一起清理地球。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/1ce0876f1db376812b8c9cfa469ddd85474a77f3/ss_1ce0876f1db376812b8c9cfa469ddd85474a77f3.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a4604e87f209176e8dedf5023dda85afe6254203/ss_a4604e87f209176e8dedf5023dda85afe6254203.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/64ec5a3e424ecee539b353b65be3254f3eba7a65/ss_64ec5a3e424ecee539b353b65be3254f3eba7a65.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/13877760ac23af89b0ba591a576bf407a0a8fa40/ss_13877760ac23af89b0ba591a576bf407a0a8fa40.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/b03d7b4e83969201e1d65310f6a87ade75b35c1e/ss_b03d7b4e83969201e1d65310f6a87ade75b35c1e.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/4f60b565a28aa05fea77e827d61bf6b02be15f28/ss_4f60b565a28aa05fea77e827d61bf6b02be15f28.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/d61ee477662492a4fc1fb4511319cb76a3055915/ss_d61ee477662492a4fc1fb4511319cb76a3055915.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/37cfde7aa67f39df03f32d8bfb766043f5b07e4d/ss_37cfde7aa67f39df03f32d8bfb766043f5b07e4d.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/38b01052107ef91c4b64cb38b0852f7b120434a8/ss_38b01052107ef91c4b64cb38b0852f7b120434a8.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/cb38eca0223278f4f726f24d293da7be622fbb37/ss_cb38eca0223278f4f726f24d293da7be622fbb37.1920x1080.jpg?t=1796264987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/9be984c67dc9ae6c9550317c35fc78066751b52f/ss_9be984c67dc9ae6c9550317c35fc78066751b52f.1920x1080.jpg?t=1796264987"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64 位",
+          "处理器: 6 核 / 12 线程 CPU, Intel Core i5-10400 或 AMD Ryzen 5 3600",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1660 或 AMD Radeon RX 5600 XT (6 GB VRAM)",
+          "DirectX 版本: 11",
+          "存储空间: 需要 4 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10/11 64 位",
+          "处理器: 8 核 / 16 线程 CPU, Intel Core i7-12700 或 AMD Ryzen 7 5800X",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 3060 或 AMD Radeon RX 6700 XT (8 GB VRAM)",
+          "DirectX 版本: 11",
+          "存储空间: 需要 4 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 22.4,
+        "initial": 28,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 1427,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 97
+      },
+      "storeUrl": "https://store.steampowered.com/app/5279840/",
+      "fetchedAt": "2026-12-04T12:30:27.292Z"
+    }
   },
   {
     "id": "other-202612-0006",
@@ -91883,7 +92199,7 @@
   {
     "id": "simulation-202612-0005",
     "title": "生物厨房/Creature Kitchen    Build.27009439     免安装英文版",
-    "enTitle": "",
+    "enTitle": "Creature Kitchen",
     "category": "simulation",
     "tags": [],
     "platform": "quark",
@@ -91891,20 +92207,80 @@
     "pwd": "j1re",
     "size": "777.8MB",
     "sizeBytes": 815607949,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/3097300.webp",
+    "steamAppID": 3097300,
     "desc": "更新内容 查看所有更新 小型更新/补丁说明发布于 7月5日周日 版本 1.1.3 更新 修复了导致Sass Foot有时无法进入院子的bug。 调整了初始老鼠区启动画面的音量。 游戏介绍 空荡荡的房间里传来嘎吱作响的脚步声……树林深处传来阵阵低语…… 快来体验这款微恐又治愈的烹饪模拟游戏，和林中生物打成一片，为它们准备最爱的零食，看可爱的小动物们大快朵颐吧！充满未知的诡异大宅等你搜刮，茂密幽深的森林任你探索，还有许多张嗷嗷待哺的小嘴等你去喂饱。别犹豫了，扭开收音机放点小曲儿，找个舒服的姿势坐好，魔法时刻已然降临。 结识新朋友 寻找并喂食各种体型和样貌的神秘生物。 有些小家伙会直接从你手里把食物叼走！而有些则需要一点小小的“鼓励”…… 化身美食大师 切菜、搅拌、煎炸一气呵成，利用各类食材钻研独家食谱。 发挥创意，满足每只小动物的独特口味。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-03T23:22:32+08:00",
     "updatedAt": "2026-12-03T23:22:32+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 3097300,
+      "developer": "The Rat Zone",
+      "publisher": "The Rat Zone",
+      "releaseDate": "2026 年 2 月 6 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文\n具有完全音频支持的语言",
+      "summary": "在这款微恐又治愈的烹饪模拟游戏中，和林中生物打成一片，为它们准备最爱的零食，看可爱的小动物们大快朵颐吧！诡异宅邸等你搜刮，神秘森林任你探索，魔法时刻才刚刚拉开帷幕。",
+      "description": "空荡荡的房间里传来嘎吱作响的脚步声……树林深处传来阵阵低语……\n快来体验这款微恐又治愈的烹饪模拟游戏，和林中生物打成一片，为它们准备最爱的零食，看可爱的小动物们大快朵颐吧！充满未知的诡异大宅等你搜刮，茂密幽深的森林任你探索，还有许多张嗷嗷待哺的小嘴等你去喂饱。别犹豫了，扭开收音机放点小曲儿，找个舒服的姿势坐好，魔法时刻已然降临。\n结识新朋友\n寻找并喂食各种体型和样貌的神秘生物。有些小家伙会直接从你手里把食物叼走！而有些则需要一点小小的“鼓励”……\n化身美食大师\n切菜、搅拌、煎炸一气呵成，利用各类食材钻研独家食谱。发挥创意，满足每只小动物的独特口味。\n四处转转\n动身探索一栋神祕宅邸及其周围的树林，揭开其中隐藏的秘密。搜刮每一个犄角旮旯，寻找食材与配方来不断精进你的厨艺。\n看镜头，茄子！\n为你的动物朋友们拍下萌照。填满整本相册，留下美好的回忆。\n重回千禧年代\n《午夜怪奇食堂》是一款体量精致但氛围感拉满的游戏。伴随着诚意满满的原创配乐，彻底沉浸在原汁原味的2000年代复古画面中吧。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/239ccaf955fa9ba9e9ecb34dfe8d1a9168e5f5e7/ss_239ccaf955fa9ba9e9ecb34dfe8d1a9168e5f5e7.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/701002f3dce1c0eb4f4f9561172579f7ae6792ea/ss_701002f3dce1c0eb4f4f9561172579f7ae6792ea.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/192fee8f8bc74e00971fb2d148810a65783c6d23/ss_192fee8f8bc74e00971fb2d148810a65783c6d23.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/5a62a198dcd9d65edd149d2bffe899856f0ea506/ss_5a62a198dcd9d65edd149d2bffe899856f0ea506.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/e6496563c1cc632f8956eda04e2408b4d2d79011/ss_e6496563c1cc632f8956eda04e2408b4d2d79011.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/1cb6024d78c7a30d56eb7971c39499859a763406/ss_1cb6024d78c7a30d56eb7971c39499859a763406.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/30a8112a8c55c90bba5efdd80679b4bf06b8dff4/ss_30a8112a8c55c90bba5efdd80679b4bf06b8dff4.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/92a042999c317ab192fdac0d109153d7284c2b04/ss_92a042999c317ab192fdac0d109153d7284c2b04.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/3a8c7ca370972aa02bc367c6af3ad561d0276b96/ss_3a8c7ca370972aa02bc367c6af3ad561d0276b96.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/ca363ecd64f5a515276b560a0f6aa9e517fc3c6e/ss_ca363ecd64f5a515276b560a0f6aa9e517fc3c6e.1920x1080.jpg?t=1795230365"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10/11",
+          "处理器: Intel Core i7-4790",
+          "内存: 3 GB RAM",
+          "显卡: Nvidia GTX 960",
+          "存储空间: 需要 1 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10/11",
+          "处理器: Intel Core i7-7700",
+          "内存: 4 GB RAM",
+          "显卡: Nvidia GTX 1060",
+          "存储空间: 需要 1 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 33,
+        "initial": 33,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 8780,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 99
+      },
+      "storeUrl": "https://store.steampowered.com/app/3097300/",
+      "fetchedAt": "2026-12-04T12:30:29.709Z"
+    }
   },
   {
     "id": "rhythm-202612-0002",
     "title": "书柜里的小世界/Book Nook   Build.27058625   免安装中文版",
     "enTitle": "Book Nook",
-    "category": "rhythm",
+    "category": "casual",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/855e3e8f6189?pwd=NZ50",
@@ -91984,7 +92360,7 @@
   {
     "id": "sports-202612-0001",
     "title": "杀戮推土机模拟器/KILLDOZER SIMULATOR   Build.27082234   免安装中文版",
-    "enTitle": "",
+    "enTitle": "KILLDOZER SIMULATOR",
     "category": "sports",
     "tags": [],
     "platform": "quark",
@@ -91992,13 +92368,80 @@
     "pwd": "2ga3",
     "size": "181MB",
     "sizeBytes": 189788661,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/2849750.webp",
+    "steamAppID": 2849750,
     "desc": "每局都是一座新小镇，外加一份列着待拆建筑的宿怨清单。把它们夷平，小镇就会倾尽全力反击。 墙体分为木框架、砖砌和钢结构，会一段一段地崩裂。打掉支撑，屋顶也会跟着塌下来。 每座小镇都不一样 送货卡车、往来的自行车、洒水器，还有院子里的比特犬。而在住宅和沿街商铺之间，还有些更奇特的地方：猛兽之家、猿类保护区、小丑学院、电视转播礼拜的巨型教会、城市体育场，还有县看守所。随便砸开哪里，看看里面会冒出什么。 小镇就是你的军火库 加油站、丙烷罐和停在路边的汽车都会起火爆炸。让建筑塌在自家的燃气管道上，等火势蔓延到储罐，再把警察引过去。 发生枪击 每夷平一个目标，威胁就会升高。先来的是持枪的邻居，接着是警车、把枪伸出车窗紧追不舍的州警、带着破门炸药的特警，头顶还有警用直升机。 武装你的 Killdozer 在车库里选好炮塔枪械，从初始的突击步枪到激光炮或火箭发射器。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-03T23:40:54+08:00",
     "updatedAt": "2026-12-03T23:40:54+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 2849750,
+      "developer": "wildgoose",
+      "publisher": "wildgoose",
+      "releaseDate": "2026 年 12 月 1 日",
+      "genres": [
+        "动作",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 保加利亚语, 捷克语, 丹麦语, 荷兰语, 芬兰语, 希腊语, 匈牙利语, 印度尼西亚语, 日语, 韩语, 挪威语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 罗马尼亚语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 瑞典语, 泰语, 繁体中文, 土耳其语, 乌克兰语, 越南语",
+      "summary": "一款俯视角破坏类 Roguelite 游戏。推倒宿怨清单上的每一栋建筑，让热闹的小镇反噬自身：加油站和丙烷罐会炸飞赶来阻止你的义警、警察和士兵。局与局之间，用新的装甲、枪械和挂载打造并改装你的 Killdozer。",
+      "description": "每局都是一座新小镇，外加一份列着待拆建筑的宿怨清单。把它们夷平，小镇就会倾尽全力反击。\n墙体分为木框架、砖砌和钢结构，会一段一段地崩裂。打掉支撑，屋顶也会跟着塌下来。\n每座小镇都不一样\n送货卡车、往来的自行车、洒水器，还有院子里的比特犬。而在住宅和沿街商铺之间，还有些更奇特的地方：猛兽之家、猿类保护区、小丑学院、电视转播礼拜的巨型教会、城市体育场，还有县看守所。随便砸开哪里，看看里面会冒出什么。\n小镇就是你的军火库\n加油站、丙烷罐和停在路边的汽车都会起火爆炸。让建筑塌在自家的燃气管道上，等火势蔓延到储罐，再把警察引过去。\n发生枪击\n每夷平一个目标，威胁就会升高。先来的是持枪的邻居，接着是警车、把枪伸出车窗紧追不舍的州警、带着破门炸药的特警，头顶还有警用直升机。\n武装你的 Killdozer\n在车库里选好炮塔枪械，从初始的突击步枪到激光炮或火箭发射器。再把挂载装满：侧面激光炮塔、尾部喷火器、步哨枪、毒气、倾泻集束弹和地雷的迫击炮，还有用来对付身后追兵的布雷器。随着这一局推进，升级时的卡牌会让这一切越来越强。\n戒严\n继续推下去，日落时军队就会出动：先是武装越野车和步兵班，然后是装甲运兵车、朝你所在街道开炮的坦克，头顶还有运输直升机。\n危险临近\n到了夜里，就轮到武装直升机、低空扫射和轰炸。每次打击前，地面都会标出范围：要么躲开，要么硬扛。切换到热成像瞄具，所有发热的东西都会亮成白色。\n变强再来\n无论输赢，每局都能拿到零件。在车库里把零件花在装甲、引擎、履带、推铲等升级上。还能购买新枪械和挂载，接任务赚取额外报酬。\n每天都有新挑战\n每日挑战让所有人面对同一座小镇、同一个变数，并设有专属排行榜。快速开局每个月都有全新的排行榜，之前各月的榜单也可以回看。\n沙盒\n没有排行榜，也没有时间限制：规则由你来定。威胁等级可以从“宁静小镇”选到“背水一战”，还能设定时段、街上的热闹程度，以及有多少比特犬在外游荡。从武器架上随意挑选枪械和挂载，想跟谁打就把谁叫来，再开慢动作，看着一切分崩离析。\n游戏特色\n每局都是新小镇，威胁从“宁静小镇”一路攀升到“背水一战”\n暗藏惊喜的特殊目标，从猛兽之家到小丑学院\n建筑倒塌、火焰和爆炸的物理模拟\n从突击步枪到激光炮的炮塔枪械，从射击孔到地雷迫击炮的挂载\n车库：无论输赢，每局都能拿到零件\n每日挑战、快速开局月度排行榜、沙盒和训练场\n随着威胁攀升，白天转入黑夜\n带回放的 Steam 排行榜，精彩集锦可导出为视频\nSteam 成就和 Steam 云存档\n完全支持控制器，原生 Linux 版本",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/a5fc90997d9a175f9368ef65c22b62942d7f70de/ss_a5fc90997d9a175f9368ef65c22b62942d7f70de.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/ddcfa3eb41c4f1f4c54fa8a1de3aa657d2f7e4d1/ss_ddcfa3eb41c4f1f4c54fa8a1de3aa657d2f7e4d1.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/271329bd0ad5b945e70a5c199c5f8a649c017de3/ss_271329bd0ad5b945e70a5c199c5f8a649c017de3.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/ccd77edeeab522059ed38bb9a55b8808137172b2/ss_ccd77edeeab522059ed38bb9a55b8808137172b2.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/e915f81d1f73f041abc2f29a155c7dce0ce5cc7e/ss_e915f81d1f73f041abc2f29a155c7dce0ce5cc7e.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/6f70fcce6567a4f0666c0d2eafd8fc67626d3787/ss_6f70fcce6567a4f0666c0d2eafd8fc67626d3787.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/2d7212366dec1948c582a0f0574696886be3bece/ss_2d7212366dec1948c582a0f0574696886be3bece.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/f4ae00eb4602c13a5a90606cfe32aa21cdd9d231/ss_f4ae00eb4602c13a5a90606cfe32aa21cdd9d231.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/1b3d26d0e877caaea597878d7845b2b474a2be8a/ss_1b3d26d0e877caaea597878d7845b2b474a2be8a.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/d8bd939d06788c4f20ad694397a15e300b9b06e8/ss_d8bd939d06788c4f20ad694397a15e300b9b06e8.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/a74a52eedb180987daa18010245949358deacade/ss_a74a52eedb180987daa18010245949358deacade.1920x1080.jpg?t=1796145890",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/bae66e99988a6175a60d97f35e8435e4cfaa66c3/ss_bae66e99988a6175a60d97f35e8435e4cfaa66c3.1920x1080.jpg?t=1796145890"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows",
+          "处理器: AMD Ryzen 5",
+          "内存: 4 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1650",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 1 GB 可用空间",
+          "声卡: 集成声卡",
+          "附注事项: On integrated graphics, set Render resolution to Reduced in SETTINGS > GRAPHICS."
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 / 11 64-bit",
+          "处理器: 6-core 3.0 GHz (AMD Ryzen 5 5600H / Intel Core i5-10400 or better)",
+          "内存: 8 GB RAM",
+          "显卡: 2 GB dedicated graphics with OpenGL 3.3 (AMD Radeon RX 6500M / NVIDIA GeForce GTX 1650 or better)",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 1 GB 可用空间",
+          "声卡: Any",
+          "附注事项: Full controller support (Xbox and PlayStation)"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 28.8,
+        "initial": 32,
+        "discountPercent": 10
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 426,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 98
+      },
+      "storeUrl": "https://store.steampowered.com/app/2849750/",
+      "fetchedAt": "2026-12-04T12:30:32.110Z"
+    }
   }
 ]
