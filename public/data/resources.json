@@ -92934,5 +92934,75 @@
       "storeUrl": "https://store.steampowered.com/app/2842800/",
       "fetchedAt": "2026-12-05T22:57:53.036Z"
     }
+  },
+  {
+    "id": "casual-202612-0001",
+    "title": "关于喂养黑洞的游戏/A Game About Feeding A Black Hole    v1.8  免安装中文版",
+    "enTitle": "A Game About Feeding A Black Hole",
+    "category": "casual",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/813dcb744d8d?pwd=tKhY",
+    "pwd": "tKhY",
+    "size": "223.5MB",
+    "sizeBytes": 234354048,
+    "cover": "/covers/3694480.webp",
+    "steamAppID": 3694480,
+    "desc": "更新内容 查看所有更新 全新游戏模式 – 补丁 1.8.0 让你的宠物海龟在这个可爱的模式中捕捉大量小行星，以此庆祝我们的新游戏《继续钓鱼》！ 完成该模式大约需要 10-15 分钟 新增了一个用于通关此模式的新成就 新增了一种名为“海龟”的新机制，它会追逐你的光标并捕捉鱼类 新增了7项升级和图标以支持此新模式 新增了一个按钮，用于隐藏我们其他游戏的推广横幅 在设置界面中新增了一个选项，也可用于隐藏推广横幅 游戏介绍 一个简短的放置游戏，通过摧毁小行星、行星和恒星来为黑洞提供物质。 摧毁小行星、行星和恒星 游玩额外游戏模式 使用深色模式 购买升级 系统需求 最低配置: 操作系统 *: Windows 7 or newer 处理器: 2.5Ghz or better 内存: 2 GB RAM 存储空间: 需要 500 MB 可用空间",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-05T23:09:23+08:00",
+    "updatedAt": "2026-12-05T23:09:23+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 3694480,
+      "developer": "Aarimous、Thornity",
+      "publisher": "Aarimous and Thornity",
+      "releaseDate": "2025 年 12 月 15 日",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "languages": "英语, 法语, 德语, 意大利语, 日语, 韩语, 简体中文, 捷克语, 印度尼西亚语, 波兰语, 俄语, 泰语, 土耳其语, 越南语, 加泰罗尼亚语, 西班牙语 - 西班牙, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 西班牙语 - 拉丁美洲",
+      "summary": "一个简短的放置游戏，通过摧毁小行星、行星和恒星来为黑洞提供物质。",
+      "description": "一个简短的放置游戏，通过摧毁小行星、行星和恒星来为黑洞提供物质。\n摧毁小行星、行星和恒星\n游玩额外游戏模式\n使用深色模式\n购买升级",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/2e650712f557e05e222fa2489a61a4459bf6e6a2/ss_2e650712f557e05e222fa2489a61a4459bf6e6a2.1920x1080.jpg?t=1787881131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/fce9e26cda2615abdca8617d2d203c7a98da5098/ss_fce9e26cda2615abdca8617d2d203c7a98da5098.1920x1080.jpg?t=1787881131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/8694bc93ba0ff05cdc8d4a78e4af78470d554dac/ss_8694bc93ba0ff05cdc8d4a78e4af78470d554dac.1920x1080.jpg?t=1787881131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/b3d9d5db9b470f57c497410a5bf343e25fe66fa3/ss_b3d9d5db9b470f57c497410a5bf343e25fe66fa3.1920x1080.jpg?t=1787881131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/1f40d8724725083e149348e3f8a7094068eb8118/ss_1f40d8724725083e149348e3f8a7094068eb8118.1920x1080.jpg?t=1787881131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/d69db06f0daf2349d66c7296b5279c9b093a185e/ss_d69db06f0daf2349d66c7296b5279c9b093a185e.1920x1080.jpg?t=1787881131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/b9a2817df53c9d12c2f8e7cce9a5ed94cdf43504/ss_b9a2817df53c9d12c2f8e7cce9a5ed94cdf43504.1920x1080.jpg?t=1787881131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/ab97c1c9715c0a4245523d36b080ae2e6a9e87c2/ss_ab97c1c9715c0a4245523d36b080ae2e6a9e87c2.1920x1080.jpg?t=1787881131"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统 *: Windows 7 or newer",
+          "处理器: 2.5Ghz or better",
+          "内存: 2 GB RAM",
+          "存储空间: 需要 500 MB 可用空间"
+        ],
+        "recommended": [
+          "内存: 4 GB RAM"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 29,
+        "initial": 29,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 2276,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 87
+      },
+      "storeUrl": "https://store.steampowered.com/app/3694480/",
+      "fetchedAt": "2026-12-05T23:09:28.412Z"
+    }
   }
 ]
