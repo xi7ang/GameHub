@@ -92700,7 +92700,7 @@
   {
     "id": "shooter-202612-0002",
     "title": "一砖一瓦：重建小镇 /Brick by Brick Tidy Up the Small Town!     v1.7.1     免安装中文版",
-    "enTitle": "",
+    "enTitle": "Brick by Brick: Tidy Up the Small Town!",
     "category": "shooter",
     "tags": [],
     "platform": "quark",
@@ -92708,33 +92708,150 @@
     "pwd": "OS6U",
     "size": "3.2GB",
     "sizeBytes": 3398131345,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/5228920.webp",
+    "steamAppID": 5228920,
     "desc": "更新内容 查看所有更新 Hotfix 1.7.1 多人游戏 – 修复了一个问题：在不同的战役世界中接受好友的Steam邀请时，会将您送回自己的世界而不是加入。例如，如果您在城镇而您的好友在城堡主持，游戏会加载城堡，失败后又返回到城镇。 – 现在您可以接受来自任何世界的邀请。游戏会切换到主持人的世界并自动加入大厅。 稳定性 – 改进了会话仍在启动时游戏关闭的方式。 游戏介绍 18,490块砖。一座等待重建的小镇。 一座小镇正等着你来重建。在这款轻松的第一人称整理游戏中，收集、分类并摆放18,490块砖，既可单人游玩，也可最多5人联机合作。把散落的砖块变成一栋栋建筑，看着小镇在你的努力下重焕生机。 收集、分类、建造 按形状和颜色找到你需要的砖块。参照每栋建筑的图纸，把砖块放到正确的位置。看着墙壁越砌越高，砖堆越来越小。 解锁技能 解锁实用技能，让工作更轻松。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-04T23:36:39+08:00",
     "updatedAt": "2026-12-04T23:36:39+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5228920,
+      "developer": "PaperPixel Games",
+      "publisher": "PaperPixel Games",
+      "releaseDate": "2026 年 10 月 15 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 保加利亚语, 捷克语, 丹麦语, 荷兰语, 芬兰语, 希腊语, 匈牙利语, 印度尼西亚语, 日语, 韩语, 马来语, 挪威语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 罗马尼亚语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 瑞典语, 泰语, 繁体中文, 土耳其语, 乌克兰语, 越南语",
+      "summary": "Brick By Brick是一款轻松的整理游戏，可单人游玩，也可最多5人合作。收集、分类并摆放18,490块砖，重建一座迷人的小镇。解锁实用技能，看着散落的砖堆变成完整的建筑。一砖一瓦，慢慢搭建！",
+      "description": "18,490块砖。一座等待重建的小镇。\n一座小镇正等着你来重建。在这款轻松的第一人称整理游戏中，收集、分类并摆放18,490块砖，既可单人游玩，也可最多5人联机合作。把散落的砖块变成一栋栋建筑，看着小镇在你的努力下重焕生机。\n收集、分类、建造\n按形状和颜色找到你需要的砖块。参照每栋建筑的图纸，把砖块放到正确的位置。看着墙壁越砌越高，砖堆越来越小。\n解锁技能\n解锁实用技能，让工作更轻松。用磁铁收集砖块，用手推车搬运，再用脚手架够到更高的地方。少花时间搬运，多花时间建造。\n见证小镇的变化\n把一堆堆砖块变成温馨的小镇。走在街道上，欣赏自己完成的建筑。每建好一栋，小镇就多一处值得欣赏的风景。\n一砖一瓦慢慢建，一起动手更开心。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/647170e6eba8aa058034468d13a344736e4b262e/ss_647170e6eba8aa058034468d13a344736e4b262e.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/671e01b19c508b66209bb892bea0d05701c786ec/ss_671e01b19c508b66209bb892bea0d05701c786ec.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/10caf68824bb83de79b1283b260ea73a5fb6889f/ss_10caf68824bb83de79b1283b260ea73a5fb6889f.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/223fa2f52a70e721f0d724025abd18e67366d90f/ss_223fa2f52a70e721f0d724025abd18e67366d90f.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/20c4e69dc5218f510770a89b441a789e810eb431/ss_20c4e69dc5218f510770a89b441a789e810eb431.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/5e4d0c73a9d6229dab0f3643f14e81348001b355/ss_5e4d0c73a9d6229dab0f3643f14e81348001b355.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/ae0f6763e8edbfcf64bb245e344ffcea1c388d54/ss_ae0f6763e8edbfcf64bb245e344ffcea1c388d54.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/75bf2a8c11a78f20e2596369447ed7f479a6112e/ss_75bf2a8c11a78f20e2596369447ed7f479a6112e.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/c0da1f03bf15b5b01162a4a76674b96df7697514/ss_c0da1f03bf15b5b01162a4a76674b96df7697514.1920x1080.jpg?t=1796400799",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/142f7c4e942a6bb4a1be08597078e33112b60864/ss_142f7c4e942a6bb4a1be08597078e33112b60864.1920x1080.jpg?t=1796400799"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: 64位 Windows 10",
+          "处理器:  Intel Core i7-4790k / AMD Ryzen 5 1500X",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 980 Ti 6GB / AMD Radeon RX 6500XT",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: 64-bit Windows 11",
+          "处理器: Intel Core i7-8700 / AMD Ryzen 5 3600",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 20.46,
+        "initial": 33,
+        "discountPercent": 38
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 1962,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 90
+      },
+      "storeUrl": "https://store.steampowered.com/app/5228920/",
+      "fetchedAt": "2026-12-05T12:28:16.960Z"
+    }
   },
   {
     "id": "horror-202612-0002",
     "title": "直播列车/Stream Train/单机+联机   v1.0.6   c   免安装中文版",
-    "enTitle": "",
-    "category": "horror",
+    "enTitle": "Stream Train",
+    "category": "adventure",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/323926361b1f?pwd=7BLY",
     "pwd": "7BLY",
     "size": "459.3MB",
     "sizeBytes": 481628427,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/4071650.webp",
+    "steamAppID": 4071650,
     "desc": "合作恐怖冒险游戏，最多支持 6 人游玩！ 要么一炮走红，要么困死在恐怖谷中！在第一人称合作恐怖游戏《Stream Train》中，这场直播就是你活下去的关键。最多支持 6 名玩家组队游戏，一起拍摄神秘生物、接受危险挑战、恶搞好友，时刻活跃直播气氛。观众的打赏可用来购买所需燃料和装备，让列车向山谷深处继续前进。 活跃直播气氛 无论镜头里发生什么，观众都会做出反应并提出要求，还会怂恿你们不断作死。挑衅神秘生物、调查废弃建筑、挑战鲁莽特技——直播内容越精彩，获得的打赏就越多。 看看恐怖谷里潜伏着什么 离开安全的游客中心，沿着铁路深入恐怖谷。探索废弃地点，寻找实用装备，在这一路上直面神秘生物、幽灵和其他诡异怪物。并非所有东西一打照面就会立即发动攻击，不过如果你决定招惹某些家伙，千万记得打开摄像机——观众们一定爱看。 让列车继续前进 把打赏收益花在刀刃上。储备燃料和装备，驾驶蒸汽列车开往下一站。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-04T23:43:38+08:00",
     "updatedAt": "2026-12-04T23:43:38+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4071650,
+      "developer": "Half Past Yellow",
+      "publisher": "Half Past Yellow",
+      "releaseDate": "2026 年 10 月 16 日",
+      "genres": [
+        "冒险"
+      ],
+      "languages": "英语, 日语, 葡萄牙语 - 巴西, 俄语, 简体中文, 土耳其语",
+      "summary": "在这款最多支持 6 人在线合作的恐怖游戏中，直播自己在废弃铁路上的惊悚之旅。通过拍摄诡异怪物、表演危险特技以及恶搞好友来活跃直播气氛。使用弹幕打赏购买燃料和装备。你们能否活着离开恐怖谷？",
+      "description": "合作恐怖冒险游戏，最多支持 6 人游玩！\n要么一炮走红，要么困死在恐怖谷中！在第一人称合作恐怖游戏《Stream Train》中，这场直播就是你活下去的关键。最多支持 6 名玩家组队游戏，一起拍摄神秘生物、接受危险挑战、恶搞好友，时刻活跃直播气氛。观众的打赏可用来购买所需燃料和装备，让列车向山谷深处继续前进。\n活跃直播气氛\n无论镜头里发生什么，观众都会做出反应并提出要求，还会怂恿你们不断作死。挑衅神秘生物、调查废弃建筑、挑战鲁莽特技——直播内容越精彩，获得的打赏就越多。\n看看恐怖谷里潜伏着什么\n离开安全的游客中心，沿着铁路深入恐怖谷。探索废弃地点，寻找实用装备，在这一路上直面神秘生物、幽灵和其他诡异怪物。并非所有东西一打照面就会立即发动攻击，不过如果你决定招惹某些家伙，千万记得打开摄像机——观众们一定爱看。\n让列车继续前进\n把打赏收益花在刀刃上。储备燃料和装备，驾驶蒸汽列车开往下一站。每前进一站，你就离逃出恐怖谷更近一步。但是，走得越远，旅程就越危险。\n如果在某处逗留太久，很有可能引来绝对不想遇到的东西。观众就爱看死里逃生的刺激场面，务必在彻底玩脱之前回到列车上！\n每次出发，都有新的遭遇\n每次穿越恐怖谷的旅程都不尽相同。铁路沿线有许多探索点，在每次游玩时都会重新排列组合，彻底打乱你的团队会在旅途中遇到的地点、生物、物品和遭遇。虽然路线的某些地方会似曾相识，但你永远不会知道下一站究竟会有什么在等着你。\n坚持到山谷尽头，与队友们一起逃离。如果所有人都倒地，那么这局游戏就会结束，你们只能回到游客中心重新开始。\n游戏特色\n最多 6 人在线合作\n互动式直播弹幕系统\n不重样的随机化旅程\n列车驾驶\n自定义角色\n由物理引擎驱动的动作\n神秘生物与超自然遭遇",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/e968f6dfcbac1c25e27512c8cd481609752bca54/ss_e968f6dfcbac1c25e27512c8cd481609752bca54.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/b75b91c75fb0e7975bdce5c1639dba7da3b231ca/ss_b75b91c75fb0e7975bdce5c1639dba7da3b231ca.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/5908731ee68babd3a03c51027b47216d49523f13/ss_5908731ee68babd3a03c51027b47216d49523f13.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/d62e9727e1890e2ac1575c5a06c0bcb556a87c8d/ss_d62e9727e1890e2ac1575c5a06c0bcb556a87c8d.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/c8312c2e0b5709885a9e108a40846febbf45334a/ss_c8312c2e0b5709885a9e108a40846febbf45334a.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/52a925a17e8910330c6fdb98ebe12e10e226c0e9/ss_52a925a17e8910330c6fdb98ebe12e10e226c0e9.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/c19496db0b368e6a5d07108a3169c3f94c409a50/ss_c19496db0b368e6a5d07108a3169c3f94c409a50.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/a6e26a765b4d18471339a0c16ccbf1f759444402/ss_a6e26a765b4d18471339a0c16ccbf1f759444402.1920x1080.jpg?t=1796391203",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/c9b0fdc6ba1aa97f672fdb1768c71a06ab57c165/ss_c9b0fdc6ba1aa97f672fdb1768c71a06ab57c165.1920x1080.jpg?t=1796391203"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 or later",
+          "处理器: Intel Core i5 @ 2.5 GHz or equivalent",
+          "内存: 4 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1060 or equivalent",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: Windows 10 or later",
+          "处理器: Intel Core i5 @ 3.0 GHz or equivalent",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 2060 or equivalent",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 19.49,
+        "initial": 29.99,
+        "discountPercent": 35
+      },
+      "rating": {
+        "scoreDesc": "Mostly Positive",
+        "totalReviews": 169,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 75
+      },
+      "storeUrl": "https://store.steampowered.com/app/4071650/",
+      "fetchedAt": "2026-12-05T12:28:19.792Z"
+    }
   }
 ]
