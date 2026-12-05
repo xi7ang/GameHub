@@ -93004,5 +93004,96 @@
       "storeUrl": "https://store.steampowered.com/app/3694480/",
       "fetchedAt": "2026-12-05T23:09:28.412Z"
     }
+  },
+  {
+    "id": "shooter-202612-0003",
+    "title": "阈限空间|阈限异境 /LIMINOID  v0.8.7   免安装中文版",
+    "enTitle": "LIMINOID",
+    "category": "shooter",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/4ee746bb343e?pwd=j56P",
+    "pwd": "j56P",
+    "size": "2.8GB",
+    "sizeBytes": 3039071050,
+    "cover": "/covers/4927530.webp",
+    "steamAppID": 4927530,
+    "desc": "《LIMINOID》是一款以梦境般的临界空间为背景的沉浸式第一人称探索游戏。在那些本不该存在的超现实景观与迷宫结构中探索、欣赏并不断前进。 穿梭于无尽的迷宫式建筑群与广阔空间之中，这里充斥着诡异的水域以及既超现实又似曾相识的建筑。没有实体存在，唯有纯粹的临界感、怀旧之情以及迷失的恐惧。 倒带功能。由于视角采用“发现录像”形式，只要磁带未录满，你随时可以尽可能地倒带回溯。 游泳机制。你可以在任何深水池中自由跳跃、游泳和潜水。该机制还支持轻松出水，意味着无需梯子即可自行爬出水面。 支持 VHS 模式，且无任何多余特效。额外的后期处理特效可单独配置。 界面简洁，带来沉浸式且真实的体验。 动态玩家移动系统搭配沉浸式摄像头。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-05T23:20:56+08:00",
+    "updatedAt": "2026-12-05T23:20:56+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 4927530,
+      "developer": "Digital Star Games",
+      "publisher": "Digital Star Games",
+      "releaseDate": "2026 年 11 月 4 日",
+      "genres": [
+        "冒险",
+        "独立",
+        "抢先体验"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 葡萄牙语 - 巴西, 俄语, 简体中文, 繁体中文",
+      "summary": "《LIMINOID》是一款以梦境般的临界空间为背景的沉浸式第一人称探索游戏。在那些本不该存在的超现实景观与迷宫结构中探索、欣赏并不断前进。",
+      "description": "《LIMINOID》是一款以梦境般的临界空间为背景的沉浸式第一人称探索游戏。在那些本不该存在的超现实景观与迷宫结构中探索、欣赏并不断前进。\n穿梭于无尽的迷宫式建筑群与广阔空间之中，这里充斥着诡异的水域以及既超现实又似曾相识的建筑。没有实体存在，唯有纯粹的临界感、怀旧之情以及迷失的恐惧。\n倒带功能。由于视角采用“发现录像”形式，只要磁带未录满，你随时可以尽可能地倒带回溯。\n游泳机制。你可以在任何深水池中自由跳跃、游泳和潜水。该机制还支持轻松出水，意味着无需梯子即可自行爬出水面。\n支持 VHS 模式，且无任何多余特效。额外的后期处理特效可单独配置。\n界面简洁，带来沉浸式且真实的体验。\n动态玩家移动系统搭配沉浸式摄像头。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/ca215e7670cd50f7e724be449ef1961e94a30a3b/ss_ca215e7670cd50f7e724be449ef1961e94a30a3b.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/53fabda3802694a26996bb5f449fd9d7066d1c84/ss_53fabda3802694a26996bb5f449fd9d7066d1c84.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/090ae1be15203c78d8887f42bc5b174962b83d5b/ss_090ae1be15203c78d8887f42bc5b174962b83d5b.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/75e9539560ef1f297c133c85ab0618f403979fc5/ss_75e9539560ef1f297c133c85ab0618f403979fc5.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/ee09e73ded07461fc24e7e880300ed2810709b43/ss_ee09e73ded07461fc24e7e880300ed2810709b43.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/e791e7625afdd8af5de1922188c4b30addfc7a59/ss_e791e7625afdd8af5de1922188c4b30addfc7a59.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/fe78f6152a06eeb7839418836e814dc947963133/ss_fe78f6152a06eeb7839418836e814dc947963133.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/57a6169795133146c7feb2baaa2d691dc59a1bea/ss_57a6169795133146c7feb2baaa2d691dc59a1bea.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/b16b1c8c62022a8c3ef4e471232ffe560283a4b1/ss_b16b1c8c62022a8c3ef4e471232ffe560283a4b1.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/0fad5b832dec4fd5c5bf98af3046c0243c0766a7/ss_0fad5b832dec4fd5c5bf98af3046c0243c0766a7.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/b02a69aed81d7aef56785bb5ca785d3cb8579030/ss_b02a69aed81d7aef56785bb5ca785d3cb8579030.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/82403e7f4e37275d5b0c27dd7ac8e10d37d7dba2/ss_82403e7f4e37275d5b0c27dd7ac8e10d37d7dba2.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/5dcc6dab76e1bcfc48f4d7bf84a6c5b0781ce7d7/ss_5dcc6dab76e1bcfc48f4d7bf84a6c5b0781ce7d7.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/21d58abcad058c3af4ad8a83bcf0e9ba625f15e1/ss_21d58abcad058c3af4ad8a83bcf0e9ba625f15e1.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/d888f6f0dfc19ecf3fc25953bfa1f7ff2b39b898/ss_d888f6f0dfc19ecf3fc25953bfa1f7ff2b39b898.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/8954167dce874ab37dba84c7723d37c4600411d5/ss_8954167dce874ab37dba84c7723d37c4600411d5.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/fe47715ba252de5566d9f28d6127c3baa96d24b3/ss_fe47715ba252de5566d9f28d6127c3baa96d24b3.1920x1080.jpg?t=1795800735",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927530/c31fbf24158656f4cb6bceac135a784187c6523e/ss_c31fbf24158656f4cb6bceac135a784187c6523e.1920x1080.jpg?t=1795800735"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10/11",
+          "处理器: AMD Ryzen 5 1600 或者 Intel Core i5-8400",
+          "内存: 6 GB RAM",
+          "显卡: AMD Radeon RX 580 或者 Nvidia GTX 1060",
+          "DirectX 版本: 12",
+          "存储空间: 需要 5 GB 可用空间",
+          "附注事项: 《LIMINOID》需要光线追踪功能才能正确呈现光照效果。即使在不支持光线追踪的显卡上，游戏仍可运行，但某些区域的光照效果可能会渲染不正确。"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10/11",
+          "处理器: AMD Ryzen 5 3600 或者 Intel Core i5-10400",
+          "内存: 8 GB RAM",
+          "显卡: AMD Radeon RX 6600 或者 Nvidia GeForce RTX 3060",
+          "DirectX 版本: 12",
+          "存储空间: 需要 5 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 26,
+        "initial": 26,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 30,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 93
+      },
+      "storeUrl": "https://store.steampowered.com/app/4927530/",
+      "fetchedAt": "2026-12-05T23:21:02.430Z"
+    }
   }
 ]
