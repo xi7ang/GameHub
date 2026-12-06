@@ -93009,7 +93009,7 @@
     "id": "shooter-202612-0003",
     "title": "阈限空间|阈限异境 /LIMINOID  v0.8.7   免安装中文版",
     "enTitle": "LIMINOID",
-    "category": "shooter",
+    "category": "adventure",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/4ee746bb343e?pwd=j56P",
@@ -93099,22 +93099,81 @@
   {
     "id": "casual-202612-0002",
     "title": "元戎/YuanRong   v2026112822   免安装中文版",
-    "enTitle": "",
-    "category": "casual",
+    "enTitle": "YuanRong",
+    "category": "strategy",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/cae31134b5d3?pwd=pZVX",
     "pwd": "pZVX",
-    "size": "0MB",
-    "sizeBytes": 0,
-    "cover": "",
-    "steamAppID": null,
+    "size": "3.9GB",
+    "sizeBytes": 4143213716,
+    "cover": "/covers/4801600.webp",
+    "steamAppID": 4801600,
     "desc": "更新内容 查看所有更新 YuanRong — 更新 2026.11.28（第 2 部分） 修复 击败诺斯人后的战后结果循环（社区报告）： 在击败第9支或后续的诺斯远征军后，点击“确认结果”不再循环返回结果界面（这些诺斯军队不提供声望，而残留的声望数据曾导致卡顿）。现在，“未完成的战斗结果”提示以右下角通知的形式显示，不再阻止您返回战役地图。 已解散同伴的遗留肖像（社区报告）： 已解散的同伴不再列于进度屏幕的角色栏中，修复了遗留肖像以及点击时重复弹出的“上传本地肖像”提示框问题。 伏击与野战部署溢出： 当部队数量超过默认部署区域时，地形生成前会自动借用中央空地（不会缩小外部伏击环），解决了旧存档中大型编队的历史统帅伏击无法启动的问题。 调整 历史指挥官敌方编队： 调整了生成规则，整体使用更少的编队，每个编队至少包含6名部队，且总战力不超过原定目标。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-05T23:33:36+08:00",
     "updatedAt": "2026-12-05T23:33:36+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4801600,
+      "developer": "FY Developer ",
+      "publisher": "FY Publisher",
+      "releaseDate": "2026 年 11 月 23 日",
+      "genres": [
+        "独立",
+        "策略",
+        "抢先体验"
+      ],
+      "languages": "英语, 简体中文, 法语, 德语, 西班牙语 - 西班牙, 俄语, 繁体中文, 韩语, 日语\n具有完全音频支持的语言",
+      "summary": "元戎十乘，以先启行。——《诗经》 2D 回合制战术策略。四大文化出身，随机生成大陆，招募并培养每一个士兵，编入你的指挥链，在六边格战场上以寡敌众。",
+      "description": "「元戎十乘，以先启行。」——《诗经·小雅·六月》\n《元戎》是一款 2D 回合制战术角色扮演游戏。择一方文化，率一旅之众，行于随机生成的大陆；访城邑，受委托，募兵整军，遇敌则列阵于六边格战场。\n山川有异，兵源有别，战场有势，胜负亦有余波。玩家所行之路、所用之兵、所成之军，皆由一场场行军与战斗累积而成。\n山川随局而变\n每次开局，大陆皆依种子生成。海岸、山脉、湖泊、山口、区域与聚落各有新貌，行军路线亦随地势而变。\n玩家可于大地图上赶路、侦察、追敌、访城。近道或临险地，迂行则耗时日与粮秣；先察山川，再定行止。\n四方异俗，各有兵法\n中原、草原、西方、沙漠四种文化，各有兵种、编制模板与用兵之法。中原重阵列互保，草原尚骑射驰突，西方凭盾列与重装破阵，沙漠则善护卫、远射与火攻。\n文化并非一层外观。聚落所募之兵、可用编制、敌军构成及战术倾向，皆因其所出而异。\n城邑各有所司\n聚落是行旅休整之所。入城可访酒馆、市场、招募处与告示板，购置所需，延揽人手，承接当地委托。\n各城文化、规模、兵源库存、市场货品与可用委托不尽相同。声望渐著之后，可承领主之命，见到更高阶的市场货品，也更有资格延揽出身不凡的幕僚\n临敌之地，亦非一式\n大地图上与敌接战后，系统会依交战地点与种子生成六边格战术地图。平原、林地、沼泽、丘陵与荒地各具形势，高低差与障碍分布亦随战场而变。\n登高利于远射，仰攻多受掣肘；狭处难以展开，通路又可争夺。同一支编制，易地而战，布阵亦当随之而易。\n兵出其乡，募非无尽\n各聚落所产兵种、招募价格与库存皆有差别。中原之城不售草原骑手，边地小邑也未必常有精兵可募。\n新募兵员可补入现有编制，亦可暂置预备池。战损不会自行补齐，库存亦会耗尽；缺何兵、往何处补、是否为此改道，皆须自决。\n一战既终，得失俱存\n战后军报会列明战功金币、声望、阵亡、伤员与战场缴获。所得归入队伍，所失亦不会因胜利而抹去；残缺的编制，仍须回城补员。\n声望并非虚名。它决定可承之委托、可招之幕僚、市场可见之货品与可用编制；声望等级提升后，军官位、士官位及可上阵单位之数亦会逐步扩充。\n众兵有伍，诸将有序\n编制系统统合将领、士官、兵员与预备队。总指挥居上，军官列于指挥链，士官主具体岗位，兵员填入编制槽位，余者留作预备。\n军官不亲领某一编制，而以指挥链统筹诸部。缺将、缺士官或兵员不足，都会影响部队组织与可用状态；随着声望晋级，指挥层级与可部署规模亦渐次展开。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/74667ef9d2ed4606d9b7500eeb799c8f11dd1c8a/ss_74667ef9d2ed4606d9b7500eeb799c8f11dd1c8a.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/c1af48a43db451cf005e7ad79299b44bd4f937bd/ss_c1af48a43db451cf005e7ad79299b44bd4f937bd.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/3d9bb2b9b8ee68d2e5e8784d6302f61e589bda75/ss_3d9bb2b9b8ee68d2e5e8784d6302f61e589bda75.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/5be91764079eec053fc5ecf9a61af99d35559c20/ss_5be91764079eec053fc5ecf9a61af99d35559c20.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/52b70afff50e7c987a009cd4216c4b007dcede5d/ss_52b70afff50e7c987a009cd4216c4b007dcede5d.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/15447926ec5ab5be9dfbe63e7178c1360dd03d13/ss_15447926ec5ab5be9dfbe63e7178c1360dd03d13.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/c5a49537fa592d0a07aced7f46f49779217db7f6/ss_c5a49537fa592d0a07aced7f46f49779217db7f6.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/17a9f0194c58f3ea91c3923db13235fec714daad/ss_17a9f0194c58f3ea91c3923db13235fec714daad.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/ee5ff1f3bca8a220a47928d55e7f7ab798a249d6/ss_ee5ff1f3bca8a220a47928d55e7f7ab798a249d6.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/35c1f72e63eb60af931135ee1b41e1a69e5e063a/ss_35c1f72e63eb60af931135ee1b41e1a69e5e063a.1920x1080.jpg?t=1796156041",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801600/719853839d92dd55bd625217316aa15a2738bdf6/ss_719853839d92dd55bd625217316aa15a2738bdf6.1920x1080.jpg?t=1796156041"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10",
+          "处理器: Intel Core i5-4460 或 AMD FX-8350",
+          "内存: 4 GB RAM",
+          "显卡: NVIDIA GeForce GTX 750 Ti 或 AMD Radeon R7 260X",
+          "DirectX 版本: 11",
+          "存储空间: 需要 8 GB 可用空间",
+          "声卡: 兼容 DirectX 的声卡",
+          "附注事项: 建议使用键盘和鼠标。"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 59.49,
+        "initial": 69.99,
+        "discountPercent": 15
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 70,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 87
+      },
+      "storeUrl": "https://store.steampowered.com/app/4801600/",
+      "fetchedAt": "2026-12-06T12:28:19.386Z"
+    }
   },
   {
     "id": "casual-202612-0003",
