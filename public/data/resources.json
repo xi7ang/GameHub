@@ -93462,5 +93462,89 @@
       "storeUrl": "https://store.steampowered.com/app/5069820/",
       "fetchedAt": "2026-12-06T23:19:32.721Z"
     }
+  },
+  {
+    "id": "sandbox-202612-0002",
+    "title": "土方工程模拟器/Dirt Town    Build.27140130    免安装中文版",
+    "enTitle": "Dirt Town",
+    "category": "sandbox",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/5e546e028e5b?pwd=3Jce",
+    "pwd": "3Jce",
+    "size": "299.1MB",
+    "sizeBytes": 313585560,
+    "cover": "/covers/5275590.webp",
+    "steamAppID": 5275590,
+    "desc": "在《土方工程模拟器》里，你驾驶重型机械搬运泥土。砍倒树木、挪开岩石、拖运碎石、挖掘沟渠，用这些方式修出道路。挖掘资源，还能为越野摩托车建一条赛道！这是一个支持多人游戏的沙盒——完成任务、采集资源来赚钱，购买更好的机械，向 territory 更深处进发。 革命性的模拟 整个工地就是一个模拟器，你所做的一切都会永久保留在你的存档里。你从未在游戏中感受过这样的泥土。模拟内容包括：可以在地图任意位置犁地、挖掘、堆料，材料层层叠加；沙子与黏土在各方面都截然不同；一切皆可破坏，只是有些东西格外坚硬；湿度会影响抓地力与泥土移动；水会流动，雨水会形成小溪与水坑；岩石和树木会与泥土、车辆真实互动。 玩法 首发地图以采矿与资源开采为核心，配有许多精彩的支线任务。在荒野中找到自己的路，为运输车开道，找到资源源头，开始往外运送。购买新车辆与传送带让作业更轻松。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-06T23:26:05+08:00",
+    "updatedAt": "2026-12-06T23:26:05+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5275590,
+      "developer": "Skyturns",
+      "publisher": "Skyturns",
+      "releaseDate": "2026 年 12 月 4 日",
+      "genres": [
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 保加利亚语, 捷克语, 荷兰语, 希腊语, 匈牙利语, 印度尼西亚语, 日语, 韩语, 马来语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 罗马尼亚语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 繁体中文, 土耳其语, 乌克兰语, 越南语",
+      "summary": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+      "description": "In Dirt Town you drive heavy machinery and move dirt. Create roads by felling trees, moving rocks, hauling gravel, digging ditches. Dig for resources and build a race track for the dirt bike!\nIts a sandbox with multiplayer -- earn money by completing missions and harvesting resources, buy better machines -- and reach even further into the territory.\nRevolutionary simulation\nThe whole site is one simulation. Everything you do, stays forever (in your save). You have not felt dirt like this in a game before. The simulation includes:\nBeing able to plow, dig and stack material anywhere on the map, always\nDifferent materials, layered on each other. Sand is very different from clay in every way\nEverything is destructible, some are just very hard\nMoisture that affects grip and dirt movement\nWater that flows and rain creating creeks and puddles\nRocks and trees interacting with the dirt and vehicles in realistic ways\nGameplay\nWe launch with a first map focused on mining and extracting resources, with lots of cool side missions. Find your way through the wilderness, break a road for the hauler, find the sources, and start shipping it out. Buy new vehicles and conveyors to make it easier.\nDo side missions to spice things up:\nBuild a dirt bike track and race it with your friends\nJump the truck down a huge cliff\nCrush gravel to improve your roads\nBuy a compactor for even easier transport\nDrain a swamp to find even more resources\nSelection of cool features\nAuto leveling system with slopes and curves. Set sticks, auto level with the dozer\nChains for towing -- multiplayer awesomeness\nGet out on foot and climb -- both terrain and machines\nDrill into rocks to hook them\nCrush trees and brush\nAttachments with real hooking system\nSystem support\nYou need a decent computer to always have 60+ fps -- see the system requirements\nWe support most peripherals from gamepads to joysticks and wheels\nWhere we are going\nWe launch with a mining focused map, and are aiming to do a major update for snow shortly after.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/ea8d90875e071cce7a8cb9aecc3ad343924eba1e/ss_ea8d90875e071cce7a8cb9aecc3ad343924eba1e.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/b024ae05a0c97c59edcd7ab866552c28237b9cae/ss_b024ae05a0c97c59edcd7ab866552c28237b9cae.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/5872a89d9d96c01bf375470d0238cebe22790425/ss_5872a89d9d96c01bf375470d0238cebe22790425.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/e6ca218a3791cebfe18c5ae9b46f61767b7997cf/ss_e6ca218a3791cebfe18c5ae9b46f61767b7997cf.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4264ab7cf47c36bb135b3ee52b113b5bbf5eb59d/ss_4264ab7cf47c36bb135b3ee52b113b5bbf5eb59d.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/44cb59e63a77a6c718c23cc8ffed34b0e3e18d9e/ss_44cb59e63a77a6c718c23cc8ffed34b0e3e18d9e.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/86717f5024b90071c43b40fcd1cfb780d82d7f13/ss_86717f5024b90071c43b40fcd1cfb780d82d7f13.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4ada02bfca3988c064f332ba072070f20c45b375/ss_4ada02bfca3988c064f332ba072070f20c45b375.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/fe5a3f0e50de92f7cf77f6ab7a99958013b2e03d/ss_fe5a3f0e50de92f7cf77f6ab7a99958013b2e03d.1920x1080.jpg?t=1796392453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/8b42069d3935371c93dbfca1cc8e2c715ea23773/ss_8b42069d3935371c93dbfca1cc8e2c715ea23773.1920x1080.jpg?t=1796392453"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit, version 1809 or later",
+          "处理器: 6-core 64-bit CPU with AVX2, 3.5 GHz or faster",
+          "内存: 16 GB RAM",
+          "显卡: DirectX 12 GPU with Shader Model 6.2: NVIDIA RTX 3060, AMD RX 6600, or newer",
+          "DirectX 版本: 12",
+          "存储空间: 需要 500 MB 可用空间",
+          "附注事项: Gamepad optional. Online play needs an internet connection. Early Access build: performance is still being optimised."
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit, version 1809 or later",
+          "处理器: 8-core 64-bit CPU with AVX2, 4 GHz or faster",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA RTX 4070, AMD RX 7800 XT, or newer",
+          "DirectX 版本: 12",
+          "存储空间: 需要 500 MB 可用空间",
+          "附注事项: Gamepad optional. Online play needs an internet connection. Early Access build: performance is still being optimised."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 69.6,
+        "initial": 87,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 1124,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 95
+      },
+      "storeUrl": "https://store.steampowered.com/app/5275590/",
+      "fetchedAt": "2026-12-06T23:26:10.125Z"
+    }
   }
 ]
