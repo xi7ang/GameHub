@@ -93546,5 +93546,25 @@
       "storeUrl": "https://store.steampowered.com/app/5275590/",
       "fetchedAt": "2026-12-06T23:26:10.125Z"
     }
+  },
+  {
+    "id": "rpg-202612-0002",
+    "title": "魔物狂潮/Horde of Distraction   Build.27157345   免安装中文版",
+    "enTitle": "",
+    "category": "rpg",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/9314d3c15c10?pwd=bibH",
+    "pwd": "bibH",
+    "size": "620.6MB",
+    "sizeBytes": 650769545,
+    "cover": "",
+    "steamAppID": null,
+    "desc": "Horde of Distraction 是一款受经典 RPG 启发的放置类成长游戏。与怪物战斗，收集稀有装备，推进庞大的技能树，击败强大的首领！ 净化各个区域！ 我们将 Horde of Distraction 的玩法设计得轻松又解压。只需将鼠标悬停在怪物或环境物体上，它们就会自动受到伤害！ 技能树！ 使用金币在庞大的技能树中升级你的属性。属性越强，你就能击败越强大的怪物！ 角色装备！ 怪物会掉落装备物品。装备属性取决于稀有度，从垃圾到传奇应有尽有！装备越好，你能走得越远！ 挑战首领！ 每个新区域都有一名独特的首领守护。想要击败他们，你需要强力的装备和升级后的技能！",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-06T23:38:48+08:00",
+    "updatedAt": "2026-12-06T23:38:48+08:00",
+    "month": "202612"
   }
 ]
