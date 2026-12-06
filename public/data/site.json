@@ -7,8 +7,46 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-05-68",
+    "version": "2026-12-06-69",
     "items": [
+      {
+        "date": "2026-12-06",
+        "tag": "更新",
+        "title": "【2026-12-06】游戏资源更新通知",
+        "games": [
+          {
+            "title": "尸姬之梦/ Dream of Corpse Lady   v1.351  全DLC   免安装中文版",
+            "description": "卡牌策略构筑，操控傀儡与亡魂，把来犯者统统变成尸姬的收藏品。",
+            "url": "https://pan.devmini.space/resource.html?id=ppskww",
+            "cover": "/covers/2842800.webp"
+          },
+          {
+            "title": "关于喂养黑洞的游戏/A Game About Feeding A Black Hole    v1.8  免安装中文版",
+            "description": "轻松放置玩法，摧毁小行星、行星和恒星，为黑洞不断投喂物质。",
+            "url": "https://pan.devmini.space/resource.html?id=h4hm56",
+            "cover": "/covers/3694480.webp"
+          },
+          {
+            "title": "阈限空间|阈限异境 /LIMINOID  v0.8.7   免安装中文版",
+            "description": "沉浸式第一人称临界空间探索，在梦境般的迷宫与诡异水域中不断前进。",
+            "url": "https://pan.devmini.space/resource.html?id=96bry3",
+            "cover": "/covers/4927530.webp"
+          },
+          {
+            "title": "元戎/YuanRong   v2026112822   免安装中文版",
+            "description": "带有战役、编队与历史指挥官系统的策略冒险，最新版本修复多项战斗与部署问题。",
+            "url": "https://pan.devmini.space/resource.html?id=gui0g7",
+            "cover": ""
+          },
+          {
+            "title": "归墟行：人界篇/Guixu Cultivation Mortal Realm   v0.15.1   免安装中文版",
+            "description": "硬核单机修仙沙盒，修行、炼丹、结交因果，甚至还能把家业传给下一代。",
+            "url": "https://pan.devmini.space/resource.html?id=gkier8",
+            "cover": "/covers/5264930.webp"
+          }
+        ],
+        "content": "📢 新资源到站！今晚这波新货已补齐，看看有没有你的菜~\n\n🎮《尸姬之梦/ Dream of Corpse Lady   v1.351  全DLC   免安装中文版》（卡牌）\n卡牌策略构筑，操控傀儡与亡魂，把来犯者统统变成尸姬的收藏品。\n详情链接 https://pan.devmini.space/resource.html?id=ppskww（12-05 上新）\n\n🎮《关于喂养黑洞的游戏/A Game About Feeding A Black Hole    v1.8  免安装中文版》（休闲）\n轻松放置玩法，摧毁小行星、行星和恒星，为黑洞不断投喂物质。\n详情链接 https://pan.devmini.space/resource.html?id=h4hm56（12-05 上新）\n\n🎮《阈限空间|阈限异境 /LIMINOID  v0.8.7   免安装中文版》（射击）\n沉浸式第一人称临界空间探索，在梦境般的迷宫与诡异水域中不断前进。\n详情链接 https://pan.devmini.space/resource.html?id=96bry3（12-05 上新）\n\n🎮《元戎/YuanRong   v2026112822   免安装中文版》（休闲）\n带有战役、编队与历史指挥官系统的策略冒险，最新版本修复多项战斗与部署问题。\n详情链接 https://pan.devmini.space/resource.html?id=gui0g7（12-05 上新）\n\n🎮《归墟行：人界篇/Guixu Cultivation Mortal Realm   v0.15.1   免安装中文版》（休闲）\n硬核单机修仙沙盒，修行、炼丹、结交因果，甚至还能把家业传给下一代。\n详情链接 https://pan.devmini.space/resource.html?id=gkier8（12-05 上新）\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-05",
         "tag": "更新",
@@ -1060,7 +1098,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-04T23:43:38+08:00"
+    "watermark": "2026-12-05T23:41:30+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
