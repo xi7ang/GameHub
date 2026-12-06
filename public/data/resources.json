@@ -93354,5 +93354,25 @@
       "storeUrl": "https://store.steampowered.com/app/5152560/",
       "fetchedAt": "2026-12-06T23:01:40.715Z"
     }
+  },
+  {
+    "id": "other-202612-0007",
+    "title": "查无此人/No Such Person   Build.27135468   免安装中文版",
+    "enTitle": "",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/6d75db9000cd?pwd=KVNm",
+    "pwd": "KVNm",
+    "size": "397.6MB",
+    "sizeBytes": 416948211,
+    "cover": "",
+    "steamAppID": null,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-06T23:13:25+08:00",
+    "updatedAt": "2026-12-06T23:13:25+08:00",
+    "month": "202612"
   }
 ]
