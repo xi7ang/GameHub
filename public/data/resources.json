@@ -93566,5 +93566,82 @@
     "addedAt": "2026-12-06T23:38:48+08:00",
     "updatedAt": "2026-12-06T23:38:48+08:00",
     "month": "202612"
+  },
+  {
+    "id": "other-202612-0008",
+    "title": "行走勇者/Walk Hero   Build.27152321   免安装中文版",
+    "enTitle": "Walk Hero",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/9387042ad9b1?pwd=YmC2",
+    "pwd": "YmC2",
+    "size": "143.9MB",
+    "sizeBytes": 150930483,
+    "cover": "/covers/1970220.webp",
+    "steamAppID": 1970220,
+    "desc": "Keep moving. Slay enemies. Collect loot. Grow stronger. Return to camp and rebuild it. Then head out once again. This unusual blend of genres lets you focus entirely on choosing equipment, upgrades, and the direction of your build. The hero never stops moving forward — it is simply his way of life. Collect loot, choose your weapons, improve your hero。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-07T02:13:46+08:00",
+    "updatedAt": "2026-12-07T02:13:46+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 1970220,
+      "developer": "TERNOX",
+      "publisher": "TERNOX",
+      "releaseDate": "2026 年 12 月 2 日",
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "languages": "英语, 乌克兰语, 韩语, 德语, 葡萄牙语 - 巴西, 简体中文",
+      "summary": "Go forward. Kill enemies. Collect loot. Get stronger. And again. An unusual mix of genres will allow you to focus solely on the choice of equipment and upgrades.",
+      "description": "Keep moving. Slay enemies. Collect loot. Grow stronger. Return to camp and rebuild it. Then head out once again.\nThis unusual blend of genres lets you focus entirely on choosing equipment, upgrades, and the direction of your build.\nThe hero never stops moving forward — it is simply his way of life. Collect loot, choose your weapons, improve your hero, and shape a powerful build.\nAll you need to do is collect loot and decide how your character develops.\nChoose Items for Your Build\nBuild Your Town Between Runs\nYour town makes you stronger in battle. Unlock new buildings and heroes, and add variety to each expedition with different gameplay modifiers.\nCombine Status Effects\nSet enemies on fire, make them bleed, or poison them. Combine different effects to create unique and powerful builds.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/3c409722c03d6e3643dbe1a22f87ab141dd34faf/ss_3c409722c03d6e3643dbe1a22f87ab141dd34faf.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/d609a998bd05e80c25159cd309ca71435d8001d5/ss_d609a998bd05e80c25159cd309ca71435d8001d5.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/7b14cddade6193ee76b53c18029969790c61a958/ss_7b14cddade6193ee76b53c18029969790c61a958.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/5ff11538c6ef5a53062958f5a90463af7b4d1573/ss_5ff11538c6ef5a53062958f5a90463af7b4d1573.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/ceab5f479a21d6f719513e7548102ae9b6d8111f/ss_ceab5f479a21d6f719513e7548102ae9b6d8111f.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/5d44a235e42546b073c6c24eeabdc8df8eaae7da/ss_5d44a235e42546b073c6c24eeabdc8df8eaae7da.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/b8a924b8eda9be2f21262b220b71489315a33f9c/ss_b8a924b8eda9be2f21262b220b71489315a33f9c.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/62dca292e5a8cb8506a2c0098a5766c6cdd6f3ad/ss_62dca292e5a8cb8506a2c0098a5766c6cdd6f3ad.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/5165d534cd3348d129d33e2c060eb16214148919/ss_5165d534cd3348d129d33e2c060eb16214148919.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/bfab4a6a95c51ca1ea49b7618974e8852a7247e9/ss_bfab4a6a95c51ca1ea49b7618974e8852a7247e9.1920x1080.jpg?t=1796380756",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/80ee666ce5c53716c3d1fdde00b32510e46941c6/ss_80ee666ce5c53716c3d1fdde00b32510e46941c6.1920x1080.jpg?t=1796380756"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows Vista, 7, 8, 10",
+          "处理器: Pentium 4 or higher, 2GHz",
+          "内存: 2 GB RAM",
+          "存储空间: 需要 50 MB 可用空间",
+          "声卡: Any",
+          "附注事项: Potat"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 27.2,
+        "initial": 32,
+        "discountPercent": 15
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 93,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 90
+      },
+      "storeUrl": "https://store.steampowered.com/app/1970220/",
+      "fetchedAt": "2026-12-07T02:13:50.731Z"
+    }
   }
 ]
