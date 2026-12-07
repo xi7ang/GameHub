@@ -93978,5 +93978,76 @@
       "storeUrl": "https://store.steampowered.com/app/3989790/",
       "fetchedAt": "2026-12-07T02:22:16.470Z"
     }
+  },
+  {
+    "id": "adventure-202612-0001",
+    "title": "羊羊的小冒险/Sheepy A Short Adventure   v2.5   免安装中文版",
+    "enTitle": "Sheepy: A Short Adventure",
+    "category": "adventure",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/a8e1efa7f1da?pwd=Pt49",
+    "pwd": "Pt49",
+    "size": "322.3MB",
+    "sizeBytes": 337905110,
+    "cover": "/covers/1568400.webp",
+    "steamAppID": 1568400,
+    "desc": "Help Sheepy, an abandoned plushy brought to life, as he explores a forgotten and broken world. Sheepy: A Short Adventure is the first short game from MrSuicideSheep. An Original Soundtrack Weaved into the world is an incredible original soundtrack created by Seeking Blue artists Yoe Mase。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-07T03:16:14+08:00",
+    "updatedAt": "2026-12-07T03:16:14+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 1568400,
+      "developer": "MrSuicideSheep",
+      "publisher": "MrSuicideSheep",
+      "releaseDate": "2024 年 2 月 6 日",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "免费开玩"
+      ],
+      "languages": "英语",
+      "summary": "A Short Handcrafted Pixel Art Platformer that follows Sheepy, an abandoned plushy brought to life. Sheepy: A Short Adventure is the first short game from MrSuicideSheep.",
+      "description": "Help Sheepy, an abandoned plushy brought to life, as he explores a forgotten and broken world. Sheepy: A Short Adventure is the first short game from MrSuicideSheep.\nAn Original Soundtrack\nWeaved into the world is an incredible original soundtrack created by Seeking Blue artists Yoe Mase, Hahlweg and Tal Richards (formerly of Echos).\nMailing List\nJoin the Mailing List and be the first to learn about the future of Sheepy, limited edition merch and more.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568400/ss_6d5e6ca4ce922f636375663a8282dd46f5f6945e.1920x1080.jpg?t=1790792963",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568400/ss_94ff3a786dae9ced8c14c2c4559754b9ef1cd1d4.1920x1080.jpg?t=1790792963",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568400/ss_f4dd654669813cd1e1db0426b053313609cd33ba.1920x1080.jpg?t=1790792963",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568400/ss_a6a0e3e87b56ffe5f45b7f7950c2f99070fcc096.1920x1080.jpg?t=1790792963",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568400/ss_7ac0cbc514c068d51d5a5c814391c6feb9219859.1920x1080.jpg?t=1790792963",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568400/ss_ff11cb6510814a46e6b06cdcda786ab1e35103e3.1920x1080.jpg?t=1790792963"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 or newer",
+          "处理器: Intel Core i3 M380",
+          "内存: 2 GB RAM",
+          "显卡: Intel HD 4000",
+          "存储空间: 需要 500 MB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": true,
+        "currency": "",
+        "final": 0,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 12274,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 98
+      },
+      "storeUrl": "https://store.steampowered.com/app/1568400/",
+      "fetchedAt": "2026-12-07T03:16:18.678Z"
+    }
   }
 ]
