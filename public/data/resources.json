@@ -93893,5 +93893,90 @@
       "storeUrl": "https://store.steampowered.com/app/3934180/",
       "fetchedAt": "2026-12-07T02:20:41.257Z"
     }
+  },
+  {
+    "id": "other-202612-0010",
+    "title": "极限山地自行车/Cranked   Build.27079553   免安装中文版",
+    "enTitle": "Cranked",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/36f85dcf5dad?pwd=nxI0",
+    "pwd": "nxI0",
+    "size": "3GB",
+    "sizeBytes": 3175966411,
+    "cover": "/covers/3989790.webp",
+    "steamAppID": 3989790,
+    "desc": "Cranked is the dream project of a small team of riders and developers, including members of the original crew behind Mad Skills Motocross and Mad Skills BMX. It’s a downhill mountain bike game built to capture what it really feels like to ride—the speed, the flow。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-07T02:22:11+08:00",
+    "updatedAt": "2026-12-07T02:22:11+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 3989790,
+      "developer": "Session Syndicate",
+      "publisher": "Session Syndicate",
+      "releaseDate": "2026 年 12 月 1 日",
+      "genres": [
+        "动作",
+        "独立",
+        "竞速",
+        "模拟",
+        "体育",
+        "抢先体验"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 捷克语, 西班牙语 - 拉丁美洲, 波兰语",
+      "summary": "Explore, race, and freeride in Cranked and experience the raw thrill of downhill mountain biking. It’s fast, responsive, and grounded -- we're chasing what it really feels like to ride. Easy to pick up, impossible to put down, and packed with virtually endless skill depth.",
+      "description": "Cranked is the dream project of a small team of riders and developers, including members of the original crew behind Mad Skills Motocross and Mad Skills BMX. It’s a downhill mountain bike game built to capture what it really feels like to ride—the speed, the flow, and the satisfaction of control—paired with the obsessive pursuit of the perfect run.\nWhat Makes Cranked Different\nFun-First Design\nEvery choice is guided by a single question: does it make the game more fun? We're going back to old-school game design where our priority is the player experience. No microtransactions. No exploitative hooks.  Just pure MTB fun.\nResponsive Control\nThe “free-whip” system gives you full command of bike handling and style, with no canned animations getting in the way. Cranked has a heavy focus on technical riding, line choice, and capturing the essence of real-world trails.\nGlobal Racing Competition\nPush yourself against players worldwide on constantly updated leaderboards, with instant restarts that fuel mastery and the hunt for that perfect run.\nOpen-Mountain Freedom\nExplore a vast landscape of trails, hidden paths, shortcuts, and easter eggs at your own pace.\nModding as a Pillar\nModding isn’t an extra feature; it’s a non-negotiable pillar of Cranked’s design.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/8b52ad089ab6550157e29e59e7e6557f39809a04/ss_8b52ad089ab6550157e29e59e7e6557f39809a04.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/1d568ee39d64419b3d8b671bbb59921a403bcde8/ss_1d568ee39d64419b3d8b671bbb59921a403bcde8.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b60302a20d97ca43013685765cba68765eabe2e4/ss_b60302a20d97ca43013685765cba68765eabe2e4.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/f04febc5e4160b7e9c92690c2f7f33a0be751e30/ss_f04febc5e4160b7e9c92690c2f7f33a0be751e30.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/11fa9f5a8d15c264a04dd5cd8cad241a0ffd9448/ss_11fa9f5a8d15c264a04dd5cd8cad241a0ffd9448.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/1f9661272ba667acd5c6dfdca6442fb11362d147/ss_1f9661272ba667acd5c6dfdca6442fb11362d147.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/83320bd7ffaa6fb603010932bc550a3c9e7f6116/ss_83320bd7ffaa6fb603010932bc550a3c9e7f6116.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b00458ba364787e492d794623ec46a42d695fa89/ss_b00458ba364787e492d794623ec46a42d695fa89.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/f6314f167ba75d8fa7ed88323ad8c239706f46da/ss_f6314f167ba75d8fa7ed88323ad8c239706f46da.1920x1080.jpg?t=1796335687",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/48e5ab1718cf79fabe111bb27b8144e0a42bf9db/ss_48e5ab1718cf79fabe111bb27b8144e0a42bf9db.1920x1080.jpg?t=1796335687"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit",
+          "处理器: Intel Core i5-10400 / AMD Ryzen 5 3600 (6 cores)",
+          "内存: 16 GB RAM",
+          "显卡: GeForce GTX 1660 Super / RTX 2060 / Radeon RX 5600 XT / Intel Arc A580",
+          "DirectX 版本: 11",
+          "存储空间: 需要 8 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11 64-bit",
+          "处理器: Intel Core i5-13400 / AMD Ryzen 5 7600 (8+ cores)",
+          "内存: 32 GB RAM",
+          "显卡: GeForce RTX 3060 12 GB / RTX 4060 / Radeon RX 6650 XT / Intel Arc B580",
+          "DirectX 版本: 11",
+          "存储空间: 需要 8 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 91.8,
+        "initial": 108,
+        "discountPercent": 15
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 63,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 88
+      },
+      "storeUrl": "https://store.steampowered.com/app/3989790/",
+      "fetchedAt": "2026-12-07T02:22:16.470Z"
+    }
   }
 ]
