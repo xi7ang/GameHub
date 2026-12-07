@@ -7,8 +7,106 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-06-69",
+    "version": "2026-12-07-70",
     "items": [
+      {
+        "date": "2026-12-07",
+        "tag": "更新",
+        "title": "【2026-12-07】游戏资源更新通知",
+        "games": [
+          {
+            "title": "千万亿根胡萝卜/Quadrillion Carrots   Build.27120184   免安装中文版",
+            "description": "🥕 在这款第一人称增量游戏中收获多到离谱的胡萝卜！从徒手采收开始，解锁工具、购买机器人。探索广阔的胡萝卜田，抓住曼德拉草，把手工劳作变成自动化采收。🤖",
+            "url": "https://pan.devmini.space/resource.html?id=qo93sh",
+            "cover": "/covers/5152560.webp"
+          },
+          {
+            "title": "查无此人/No Such Person   Build.27135468   免安装中文版",
+            "description": "一款以清末民初的上海为时代背景的社会派推理游戏。你在一台历史悬案核查终端前接手这项任务：为墙中无名遗骸重建家族谱系。翻阅泛黄的婚书、讣告与老照片，看清旧秩序崩塌之际每个人的选择与挣扎。",
+            "url": "https://pan.devmini.space/resource.html?id=h97zuh",
+            "cover": "/covers/4922070.webp"
+          },
+          {
+            "title": "京门之下/Under the Jade Gate   Build.27117797   免安装中文版",
+            "description": "兴安盛世，锦绣蒙尘。冤错如织，步步皆局。 《京门之下》是一款古风探案类的沉浸式互动影游。玩家将化身刑房书吏谢宁，与操盘设局的凶手斗智斗勇，同身份各异的角色相遇相知。多重探查玩法并行，剧情岔路纵横，每一次抉择皆有可能扭转事态走向，解锁相异的人物归宿与案件终局。 你是初赴栾阳任职的刑房女书吏谢宁，上任首日便卷入县令南湖溺亡疑案。连环剖腹凶案接踵而至，厉鬼索命传闻甚嚣尘上。 市井烟火敛真相，公堂之内藏杀机。关键线索，藏于微末；生死存亡，伏于瞬息。是相信证据，还是遵从内心？",
+            "url": "https://pan.devmini.space/resource.html?id=ak9sey",
+            "cover": "/covers/5069820.webp"
+          },
+          {
+            "title": "土方工程模拟器/Dirt Town    Build.27140130    免安装中文版",
+            "description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+            "url": "https://pan.devmini.space/resource.html?id=l6f27b",
+            "cover": "/covers/5275590.webp"
+          },
+          {
+            "title": "魔物狂潮/Horde of Distraction   Build.27157345   免安装中文版",
+            "description": "一款受经典 RPG 启发的放置类成长游戏。与怪物战斗，收集稀有装备，推进庞大的技能树，击败强大的首领",
+            "url": "https://pan.devmini.space/resource.html?id=rckxbn",
+            "cover": "/covers/4167640.webp"
+          },
+          {
+            "title": "行走勇者/Walk Hero   Build.27152321   免安装中文版",
+            "description": "Go forward. Kill enemies. Collect loot. Get stronger. And again. An unusual mix of genres will allow you to focus solely on the choice of equipment and upgrades.",
+            "url": "https://pan.devmini.space/resource.html?id=jr4f38",
+            "cover": "/covers/1970220.webp"
+          },
+          {
+            "title": "我和美女锁在办公室了/Locked in love The Office   v1.0.4   免安装中文版",
+            "description": "你的选择决定命运的互动式密室逃脱游戏。 就在“黄金周”长假前夕，你因不明原因与美女们一起被困在公司。收集线索，与她们合作，逃离这里吧！",
+            "url": "https://pan.devmini.space/resource.html?id=nlruiz",
+            "cover": "/covers/4507410.webp"
+          },
+          {
+            "title": "极限竞速：地平线6 / Forza Horizon 6/ 单机+联机   v498.592   全DLC 最新614辆车存档-有风籁    免安装中文版",
+            "description": "驾驶超过 550 辆真实存在的赛车，探索日本的绝美风光，在 极限竞速：地平线 有史以来最宏大的冒险中成为竞速传奇。",
+            "url": "https://pan.devmini.space/resource.html?id=kr8pn9",
+            "cover": "/covers/2483190.webp"
+          },
+          {
+            "title": "公牛梅莫历险记/Don Memo   Build.26961616   免安装中文版",
+            "description": "Don Memo is a brave bull who embarks on one final journey across Costa Rica to rescue his granddaughter and confront Pisuicas. Fight against legends and shadows of the past in this 2D pixel platformer, while carrying the legacy of a family destined to protect the world from evil.",
+            "url": "https://pan.devmini.space/resource.html?id=k140s7",
+            "cover": "/covers/3934180.webp"
+          },
+          {
+            "title": "极限山地自行车/Cranked   Build.27079553   免安装中文版",
+            "description": "Explore, race, and freeride in Cranked and experience the raw thrill of downhill mountain biking. It’s fast, responsive, and grounded -- we're chasing what it really feels like to ride. Easy to pick up, impossible to put down, and packed with virtually endless skill depth.",
+            "url": "https://pan.devmini.space/resource.html?id=ipthzp",
+            "cover": "/covers/3989790.webp"
+          },
+          {
+            "title": "羊羊的小冒险/Sheepy A Short Adventure   v2.5   免安装中文版",
+            "description": "A Short Handcrafted Pixel Art Platformer that follows Sheepy, an abandoned plushy brought to life. Sheepy: A Short Adventure is the first short game from MrSuicideSheep.",
+            "url": "https://pan.devmini.space/resource.html?id=gm3n1p",
+            "cover": "/covers/1568400.webp"
+          },
+          {
+            "title": "时间旅者：重生曙光/ Cronos: The New Dawn  v2.0.0.0 全DLC  免安装中文版",
+            "description": "全新生存恐怖体验，尽在《时间旅者：重生曙光》在残酷的未来废土世界求生，对抗梦魇般的融合怪物，穿梭时空收割灵魂，同时探寻那场让人类毁灭的末日灾变起源。",
+            "url": "https://pan.devmini.space/resource.html?id=ez42sh",
+            "cover": "/covers/2101960.webp"
+          },
+          {
+            "title": "冲就完事模拟器2 / PowerWash Simulator 2 / 单机+联机    v1.4.0.41   免安装中文版",
+            "description": "《冲就完事模拟器》强势回归，带来崭新地点、登峰“皂”极的清洁设备和亮点四射的特色玩法。无论是独自工作还是与小伙伴共事，都能轻松将脏污环境变得清爽宜人。想获得满足感？洒洒水啦！",
+            "url": "https://pan.devmini.space/resource.html?id=qe9i3i",
+            "cover": "/covers/2968420.webp"
+          },
+          {
+            "title": "悠哉钓鱼/ Fish to Dish Idle Sushi   v3.05.82  免安装中文版",
+            "description": "欢迎来到《悠哉钓鱼》！这是一款轻松愉快的放置挂机钓鱼游戏，可以位于底端或屏幕上的任意一个角落，让你在繁忙的生活中也能享受悠闲的海钓时光。",
+            "url": "https://pan.devmini.space/resource.html?id=gait29",
+            "cover": "/covers/3399960.webp"
+          },
+          {
+            "title": "动物迷城/Back to the Dawn   v2.0.0.35   免安装中文版",
+            "description": "你将扮演狐狸记者托马斯，在严酷的监狱中生存、探索和逃脱。努力收集证据，洗清冤屈。结交个性十足的囚犯，在多方博弈中找出生机。卧底警察黑豹鲍勃现已登场，快来体验这场精彩的CRPG冒险吧！",
+            "url": "https://pan.devmini.space/resource.html?id=p0bhmn",
+            "cover": "/covers/1735700.webp"
+          }
+        ],
+        "content": "📢 新资源到站！这波 15 款新货已经排队，看看有没有你的菜~\n\n🎮《千万亿根胡萝卜/Quadrillion Carrots   Build.27120184   免安装中文版》（模拟）\n🥕 在这款第一人称增量游戏中收获多到离谱的胡萝卜！从徒手采收开始，解锁工具、购买机器人。探索广阔的胡萝卜田，抓住曼德拉草，把手工劳作变成自动化采收。🤖\n详情链接 https://pan.devmini.space/resource.html?id=qo93sh（12-06 上新）\n\n🎮《查无此人/No Such Person   Build.27135468   免安装中文版》（冒险）\n一款以清末民初的上海为时代背景的社会派推理游戏。你在一台历史悬案核查终端前接手这项任务：为墙中无名遗骸重建家族谱系。翻阅泛黄的婚书、讣告与老照片，看清旧秩序崩塌之际每个人的选择与挣扎。\n详情链接 https://pan.devmini.space/resource.html?id=h97zuh（12-06 上新）\n\n🎮《京门之下/Under the Jade Gate   Build.27117797   免安装中文版》（射击）\n兴安盛世，锦绣蒙尘。冤错如织，步步皆局。 《京门之下》是一款古风探案类的沉浸式互动影游。玩家将化身刑房书吏谢宁，与操盘设局的凶手斗智斗勇，同身份各异的角色相遇相知。多重探查玩法并行，剧情岔路纵横，每一次抉择皆有可能扭转事态走向，解锁相异的人物归宿与案件终局。 你是初赴栾阳任职的刑房女书吏谢宁，上任首日便卷入县令南湖溺亡疑案。连环剖腹凶案接踵而至，厉鬼索命传闻甚嚣尘上。 市井烟火敛真相，公堂之内藏杀机。关键线索，藏于微末；生死存亡，伏于瞬息。是相信证据，还是遵从内心？\n详情链接 https://pan.devmini.space/resource.html?id=ak9sey（12-06 上新）\n\n🎮《土方工程模拟器/Dirt Town    Build.27140130    免安装中文版》（模拟）\nUse incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players\n详情链接 https://pan.devmini.space/resource.html?id=l6f27b（12-06 上新）\n\n🎮《魔物狂潮/Horde of Distraction   Build.27157345   免安装中文版》（休闲）\n一款受经典 RPG 启发的放置类成长游戏。与怪物战斗，收集稀有装备，推进庞大的技能树，击败强大的首领\n详情链接 https://pan.devmini.space/resource.html?id=rckxbn（12-06 上新）\n\n🎮《行走勇者/Walk Hero   Build.27152321   免安装中文版》（其他）\nGo forward. Kill enemies. Collect loot. Get stronger. And again. An unusual mix of genres will allow you to focus solely on the choice of equipment and upgrades.\n详情链接 https://pan.devmini.space/resource.html?id=jr4f38（12-06 上新）\n\n🎮《我和美女锁在办公室了/Locked in love The Office   v1.0.4   免安装中文版》（解谜）\n你的选择决定命运的互动式密室逃脱游戏。 就在“黄金周”长假前夕，你因不明原因与美女们一起被困在公司。收集线索，与她们合作，逃离这里吧！\n详情链接 https://pan.devmini.space/resource.html?id=nlruiz（12-06 上新）\n\n🎮《极限竞速：地平线6 / Forza Horizon 6/ 单机+联机   v498.592   全DLC 最新614辆车存档-有风籁    免安装中文版》（竞速）\n驾驶超过 550 辆真实存在的赛车，探索日本的绝美风光，在 极限竞速：地平线 有史以来最宏大的冒险中成为竞速传奇。\n详情链接 https://pan.devmini.space/resource.html?id=kr8pn9（12-06 上新）\n\n🎮《公牛梅莫历险记/Don Memo   Build.26961616   免安装中文版》（冒险）\nDon Memo is a brave bull who embarks on one final journey across Costa Rica to rescue his granddaughter and confront Pisuicas. Fight against legends and shadows of the past in this 2D pixel platformer, while carrying the legacy of a family destined to protect the world from evil.\n详情链接 https://pan.devmini.space/resource.html?id=k140s7（12-06 上新）\n\n🎮《极限山地自行车/Cranked   Build.27079553   免安装中文版》（其他）\nExplore, race, and freeride in Cranked and experience the raw thrill of downhill mountain biking. It’s fast, responsive, and grounded -- we're chasing what it really feels like to ride. Easy to pick up, impossible to put down, and packed with virtually endless skill depth.\n详情链接 https://pan.devmini.space/resource.html?id=ipthzp（12-06 上新）\n\n🎮《羊羊的小冒险/Sheepy A Short Adventure   v2.5   免安装中文版》（冒险）\nA Short Handcrafted Pixel Art Platformer that follows Sheepy, an abandoned plushy brought to life. Sheepy: A Short Adventure is the first short game from MrSuicideSheep.\n详情链接 https://pan.devmini.space/resource.html?id=gm3n1p（12-06 上新）\n\n🎮《时间旅者：重生曙光/ Cronos: The New Dawn  v2.0.0.0 全DLC  免安装中文版》（动作）\n全新生存恐怖体验，尽在《时间旅者：重生曙光》在残酷的未来废土世界求生，对抗梦魇般的融合怪物，穿梭时空收割灵魂，同时探寻那场让人类毁灭的末日灾变起源。\n详情链接 https://pan.devmini.space/resource.html?id=ez42sh（12-06 上新）\n\n🎮《冲就完事模拟器2 / PowerWash Simulator 2 / 单机+联机    v1.4.0.41   免安装中文版》（模拟）\n《冲就完事模拟器》强势回归，带来崭新地点、登峰“皂”极的清洁设备和亮点四射的特色玩法。无论是独自工作还是与小伙伴共事，都能轻松将脏污环境变得清爽宜人。想获得满足感？洒洒水啦！\n详情链接 https://pan.devmini.space/resource.html?id=qe9i3i（12-06 上新）\n\n🎮《悠哉钓鱼/ Fish to Dish Idle Sushi   v3.05.82  免安装中文版》（休闲）\n欢迎来到《悠哉钓鱼》！这是一款轻松愉快的放置挂机钓鱼游戏，可以位于底端或屏幕上的任意一个角落，让你在繁忙的生活中也能享受悠闲的海钓时光。\n详情链接 https://pan.devmini.space/resource.html?id=gait29（12-06 上新）\n\n🎮《动物迷城/Back to the Dawn   v2.0.0.35   免安装中文版》（模拟）\n你将扮演狐狸记者托马斯，在严酷的监狱中生存、探索和逃脱。努力收集证据，洗清冤屈。结交个性十足的囚犯，在多方博弈中找出生机。卧底警察黑豹鲍勃现已登场，快来体验这场精彩的CRPG冒险吧！\n详情链接 https://pan.devmini.space/resource.html?id=p0bhmn（12-06 上新）\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-06",
         "tag": "更新",
@@ -1098,7 +1196,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-05T23:41:30+08:00"
+    "watermark": "2026-12-07T03:22:52+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
