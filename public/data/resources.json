@@ -93358,22 +93358,77 @@
   {
     "id": "other-202612-0007",
     "title": "查无此人/No Such Person   Build.27135468   免安装中文版",
-    "enTitle": "",
-    "category": "other",
+    "enTitle": "No Such Person",
+    "category": "adventure",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/6d75db9000cd?pwd=KVNm",
     "pwd": "KVNm",
     "size": "397.6MB",
     "sizeBytes": 416948211,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/4922070.webp",
+    "steamAppID": 4922070,
     "desc": "",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-06T23:13:25+08:00",
     "updatedAt": "2026-12-06T23:13:25+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4922070,
+      "developer": "CopyCat.Studio",
+      "publisher": "CopyCat.Studio",
+      "releaseDate": "2026 年 12 月 3 日",
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "languages": "简体中文\n具有完全音频支持的语言",
+      "summary": "一款以清末民初的上海为时代背景的社会派推理游戏。你在一台历史悬案核查终端前接手这项任务：为墙中无名遗骸重建家族谱系。翻阅泛黄的婚书、讣告与老照片，看清旧秩序崩塌之际每个人的选择与挣扎。",
+      "description": "上海盛公馆翻修时，工人在二楼承重墙的夹层里凿出一具无名遗骸。\n现场没有留下足以证明身份的遗物，现存户籍、讣闻与迁葬档案里也查无此人。故人早已不在，这桩尘封近百年的旧案被移交至历史悬案核查科——摆在你面前的，只有一台归档终端，以及一张摄于 1891 年的盛氏内眷合影。在旧照里辨认面孔，补全家族谱系\n从清末内宅合影、民国百日宴留影到旧报刊画页，盛氏三代四十余人的面孔散落在跨越半个世纪的影像里。你需要从人群中认出他们，在族谱上逐一核定相片、姓名与生卒年份。每理清一脉亲眷，终端便会调出更多封存卷宗，将调查引向更深处的家宅往事。在字里行间检索、摘录与互证\n纸面上的记录未必坦诚，也鲜少完整。同一个人，在家书里唤作乳名，在堂录里记成花名，到了银楼派货单上或许只剩一个模糊的称谓。在终端里输入人名、商号或地名调阅旧档，遇到存疑之处随时划词检索，或将关键段落摘录至分屏笔记，在往来书信与账册的细微出入间拼出实情。翻看旧物、街市图与秘密电波\n线索并不只留在纸面上。随着调查从深宅内院延伸向风雨飘摇的南方街市，你还需要亲手翻转长命银锁与飞行护目镜查看细处痕迹，在梧州、柳州的旧街市图上循着门牌追查落脚之处，或是在发报台前敲出点划暗号，译出当年未能明言的密电。\n调查始于墙中的一具无名白骨，最终显影的，却是一幅跨越清末与民国的时代群像。\n深宅里的主母与偏房、被抹去名字的使女、戏台上的名角、银行与船行的职员，还有在乱世里奔赴南方的青年——当旧式宗族的体面摇摇欲坠、家国变局接踵而至，有人为守住门第选择缄默，有人在夹缝里求生，也有人隐去真名，在暗夜里押上性命。你最终拼回的不只是一张族谱，更是时代翻覆之际，这四十余人各自走过的一生。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/310d506a1b2148ae4ea91d64295b7a14c05e36c7/ss_310d506a1b2148ae4ea91d64295b7a14c05e36c7.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/66acea3b7f1154c594323e53d9486a309ce6a3d1/ss_66acea3b7f1154c594323e53d9486a309ce6a3d1.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/369ab8abd87e76a69fc995b2002b578219de7488/ss_369ab8abd87e76a69fc995b2002b578219de7488.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/9c67760f3fd768b0ad1fa6fa4a90def9b9a4a5b3/ss_9c67760f3fd768b0ad1fa6fa4a90def9b9a4a5b3.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/6f4d96a377e72aadefe1e06721dc3291dfffcfe7/ss_6f4d96a377e72aadefe1e06721dc3291dfffcfe7.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/4bc874d10474ffb2155c709cc84184101286302f/ss_4bc874d10474ffb2155c709cc84184101286302f.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/f7ccaad298f0431309926f39cb5c4f12dd17d715/ss_f7ccaad298f0431309926f39cb5c4f12dd17d715.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/d20968a7aff15ade126c82796a4972deca9a7f04/ss_d20968a7aff15ade126c82796a4972deca9a7f04.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/abb94eb52000ce33d40b55a4ae74b874dc6e5292/ss_abb94eb52000ce33d40b55a4ae74b874dc6e5292.1920x1080.jpg?t=1796348861",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/3fb38539b758d69ce35d8e7da2777fc64a9db725/ss_3fb38539b758d69ce35d8e7da2777fc64a9db725.1920x1080.jpg?t=1796348861"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64 位",
+          "处理器: Intel Core i3-6100 或同等性能处理器",
+          "内存: 4 GB RAM",
+          "显卡: Intel HD Graphics 4000 或同等性能显卡",
+          "存储空间: 需要 1 GB 可用空间",
+          "附注事项: 需要鼠标和键盘；建议使用 1920×1080 分辨率。"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 23.4,
+        "initial": 26,
+        "discountPercent": 10
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 635,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 94
+      },
+      "storeUrl": "https://store.steampowered.com/app/4922070/",
+      "fetchedAt": "2026-12-07T10:29:09.155Z"
+    }
   },
   {
     "id": "shooter-202612-0004",
@@ -93467,7 +93522,7 @@
     "id": "sandbox-202612-0002",
     "title": "土方工程模拟器/Dirt Town    Build.27140130    免安装中文版",
     "enTitle": "Dirt Town",
-    "category": "sandbox",
+    "category": "simulation",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/5e546e028e5b?pwd=3Jce",
@@ -93550,22 +93605,81 @@
   {
     "id": "rpg-202612-0002",
     "title": "魔物狂潮/Horde of Distraction   Build.27157345   免安装中文版",
-    "enTitle": "",
-    "category": "rpg",
+    "enTitle": "Horde of Distraction",
+    "category": "casual",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/9314d3c15c10?pwd=bibH",
     "pwd": "bibH",
     "size": "620.6MB",
     "sizeBytes": 650769545,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/4167640.webp",
+    "steamAppID": 4167640,
     "desc": "Horde of Distraction 是一款受经典 RPG 启发的放置类成长游戏。与怪物战斗，收集稀有装备，推进庞大的技能树，击败强大的首领！ 净化各个区域！ 我们将 Horde of Distraction 的玩法设计得轻松又解压。只需将鼠标悬停在怪物或环境物体上，它们就会自动受到伤害！ 技能树！ 使用金币在庞大的技能树中升级你的属性。属性越强，你就能击败越强大的怪物！ 角色装备！ 怪物会掉落装备物品。装备属性取决于稀有度，从垃圾到传奇应有尽有！装备越好，你能走得越远！ 挑战首领！ 每个新区域都有一名独特的首领守护。想要击败他们，你需要强力的装备和升级后的技能！",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-06T23:38:48+08:00",
     "updatedAt": "2026-12-06T23:38:48+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4167640,
+      "developer": "Static Feed",
+      "publisher": "Static Feed",
+      "releaseDate": "2026 年 12 月 4 日",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 俄语, 越南语, 印度尼西亚语, 繁体中文, 简体中文, 韩语, 波兰语, 葡萄牙语 - 巴西, 泰语, 土耳其语, 捷克语, 日语",
+      "summary": "一款受经典 RPG 启发的放置类成长游戏。与怪物战斗，收集稀有装备，推进庞大的技能树，击败强大的首领",
+      "description": "Horde of Distraction 是一款受经典 RPG 启发的放置类成长游戏。与怪物战斗，收集稀有装备，推进庞大的技能树，击败强大的首领！\n净化各个区域！\n我们将 Horde of Distraction 的玩法设计得轻松又解压。只需将鼠标悬停在怪物或环境物体上，它们就会自动受到伤害！\n技能树！\n使用金币在庞大的技能树中升级你的属性。属性越强，你就能击败越强大的怪物！\n角色装备！\n怪物会掉落装备物品。装备属性取决于稀有度，从垃圾到传奇应有尽有！装备越好，你能走得越远！\n挑战首领！\n每个新区域都有一名独特的首领守护。想要击败他们，你需要强力的装备和升级后的技能！",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/c3b1d904d5c09db278f633cf0451c7fd4932c758/ss_c3b1d904d5c09db278f633cf0451c7fd4932c758.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/430c7e3a78e284e52d9bf51191f8395e9455be0a/ss_430c7e3a78e284e52d9bf51191f8395e9455be0a.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/02990544d24db3ae2c34c68c456e2f963f776f7c/ss_02990544d24db3ae2c34c68c456e2f963f776f7c.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/e266639febcaa155e9dea2a53faca53dbfb2a464/ss_e266639febcaa155e9dea2a53faca53dbfb2a464.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/a09de651044a67c0ad428dd77eeb62ba9aeeb4ef/ss_a09de651044a67c0ad428dd77eeb62ba9aeeb4ef.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/c8050461ebd0051d18217e5772e7bea6e0b11ae6/ss_c8050461ebd0051d18217e5772e7bea6e0b11ae6.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/4db70434799b50ebfde2cf1ac262fce036aa6bf0/ss_4db70434799b50ebfde2cf1ac262fce036aa6bf0.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/1d59e2ef181e96a08fdf91ef25d5e341680b941b/ss_1d59e2ef181e96a08fdf91ef25d5e341680b941b.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/fefe4b21e48bc26359a5dac2e6ae489fb4bdf254/ss_fefe4b21e48bc26359a5dac2e6ae489fb4bdf254.1920x1080.jpg?t=1796586291",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/a8eda4cf43e9ee1e6d3d89d91a8332cac220c5c5/ss_a8eda4cf43e9ee1e6d3d89d91a8332cac220c5c5.1920x1080.jpg?t=1796586291"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 or newer",
+          "处理器: 4 Cores / 2.5 GHz+",
+          "内存: 4000 MB RAM",
+          "显卡: Intel Iris Xe / Nvidia GTX 970 / AMD",
+          "存储空间: 需要 4000 MB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 or newer",
+          "处理器: 4 Cores / 3.5 GHz+",
+          "内存: 8000 MB RAM",
+          "显卡: Nvidia GTX 1070 / AMD RX 570",
+          "存储空间: 需要 4000 MB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 16.98,
+        "initial": 28.3,
+        "discountPercent": 40
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 206,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 80
+      },
+      "storeUrl": "https://store.steampowered.com/app/4167640/",
+      "fetchedAt": "2026-12-07T10:29:11.829Z"
+    }
   },
   {
     "id": "other-202612-0008",
@@ -93816,7 +93930,7 @@
     "id": "other-202612-0009",
     "title": "公牛梅莫历险记/Don Memo   Build.26961616   免安装中文版",
     "enTitle": "Don Memo",
-    "category": "other",
+    "category": "adventure",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/f4612ff8afc1?pwd=Avqd",
@@ -94054,7 +94168,7 @@
     "id": "horror-202612-0003",
     "title": "时间旅者：重生曙光/ Cronos: The New Dawn  v2.0.0.0 全DLC  免安装中文版",
     "enTitle": "Cronos: The New Dawn",
-    "category": "horror",
+    "category": "action",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/3273515b9e65?pwd=cUbK",
