@@ -7,8 +7,46 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-07-70",
+    "version": "2026-12-08-71",
     "items": [
+      {
+        "date": "2026-12-08",
+        "tag": "更新",
+        "title": "【2026-12-08】游戏资源更新通知",
+        "games": [
+          {
+            "title": "金字塔是怎样建成的/How They Built the Pyramids   Build.27091805   免安装中文版",
+            "description": "支持 1–8 人联机合作，从尼罗河泥土开始制砖，和朋友一砖一瓦建造巨型金字塔并自动化生产线。",
+            "url": "https://pan.devmini.space/resource.html?id=pzs6lv",
+            "cover": "/covers/5458210.webp"
+          },
+          {
+            "title": "余烬觉醒/Cinderwake   Build.27174500   免安装中文版",
+            "description": "黑暗等距视角刷宝 ARPG，六大职业、随机战利品和最多 8 人联机，一路刷图、升级、再战。",
+            "url": "https://pan.devmini.space/resource.html?id=iftwaq",
+            "cover": "/covers/5404010.webp"
+          },
+          {
+            "title": "抄近道/Corner Cutters   Build.27151464   免安装中文版",
+            "description": "俯视角竞速游戏，最多 20 辆车争抢弯道，轮胎温度、磨损、天气和动态赛道让每圈都不一样。",
+            "url": "https://pan.devmini.space/resource.html?id=i5ualr",
+            "cover": "/covers/5406740.webp"
+          },
+          {
+            "title": "疆界时代：第三次世界大战/Age of Borders WW3   v1.16.0   免安装中文版",
+            "description": "即时大战略体验：在真实世界地图上执掌 200 多个国家，处理经济、外交与军队，决定世界走向和平还是大战。",
+            "url": "https://pan.devmini.space/resource.html?id=2t0pkw",
+            "cover": "/covers/5338320.webp"
+          },
+          {
+            "title": "天体回收公司/Planet No More   Build.27125827   免安装中文版",
+            "description": "重火力太空挖矿游戏，轰碎行星提炼星核，升级采矿战舰和火力，体验把星球打成矿渣的爽感。",
+            "url": "https://pan.devmini.space/resource.html?id=hvuows",
+            "cover": "/covers/4456110.webp"
+          }
+        ],
+        "content": "📢 新资源到站！今晚这波 5 款新货已经排队，看看有没有你的菜~\n\n🎮《金字塔是怎样建成的/How They Built the Pyramids   Build.27091805   免安装中文版》（卡牌）\n支持 1–8 人联机合作，从尼罗河泥土开始制砖，和朋友一砖一瓦建造巨型金字塔并自动化生产线。\n详情链接 https://pan.devmini.space/resource.html?id=pzs6lv\n\n🎮《余烬觉醒/Cinderwake   Build.27174500   免安装中文版》（其他）\n黑暗等距视角刷宝 ARPG，六大职业、随机战利品和最多 8 人联机，一路刷图、升级、再战。\n详情链接 https://pan.devmini.space/resource.html?id=iftwaq\n\n🎮《抄近道/Corner Cutters   Build.27151464   免安装中文版》（其他）\n俯视角竞速游戏，最多 20 辆车争抢弯道，轮胎温度、磨损、天气和动态赛道让每圈都不一样。\n详情链接 https://pan.devmini.space/resource.html?id=i5ualr\n\n🎮《疆界时代：第三次世界大战/Age of Borders WW3   v1.16.0   免安装中文版》（策略）\n即时大战略体验：在真实世界地图上执掌 200 多个国家，处理经济、外交与军队，决定世界走向和平还是大战。\n详情链接 https://pan.devmini.space/resource.html?id=2t0pkw\n\n🎮《天体回收公司/Planet No More   Build.27125827   免安装中文版》（其他）\n重火力太空挖矿游戏，轰碎行星提炼星核，升级采矿战舰和火力，体验把星球打成矿渣的爽感。\n详情链接 https://pan.devmini.space/resource.html?id=hvuows\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-07",
         "tag": "更新",
@@ -1196,7 +1234,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-07T03:22:52+08:00"
+    "watermark": "2026-12-07T23:55:09+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
