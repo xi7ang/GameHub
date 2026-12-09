@@ -94981,8 +94981,8 @@
     "platform": "quark",
     "url": "https://pan.quark.cn/s/d029706ca074?pwd=dCgi",
     "pwd": "dCgi",
-    "size": "0MB",
-    "sizeBytes": 0,
+    "size": "945.1MB",
+    "sizeBytes": 990996581,
     "cover": "/covers/5129200.webp",
     "steamAppID": 5129200,
     "desc": "亲手打造俱乐部的未来。 在 President FC 中，您将以老板的身份经营足球俱乐部。确定名称、队徽和球衣，从所选国家的最低级别联赛起步，逐步向上攀登。聘请主教练，组建阵容，决定资金投向，亲手规划俱乐部的未来。 探索一个充满年轻新秀、竞争对手和国内外赛事的足球世界。主教练会为每场比赛做好准备。您可以相信他的安排，也可以亲自调整首发和战术。 把目光投向下一代 关注青训营中的年轻球员，随着时间推移，逐渐看清他们的天赋。改善训练环境，决定谁值得获得职业合同。转为职业球员后，将训练与合适的出场机会结合起来，帮助他们走向一线队。 通过预备队和租借，为年轻职业球员提供上场时间。培养未来的主力，给大器晚成的球员多一点时间，或出售年轻球员，为下一步发展筹集资金。 跨越国界，发掘年轻才俊 发展青训营，解锁海外青训点。青训点既会接收当地少年，也能从该国俱乐部中发现有潜力的新秀。",
@@ -95059,7 +95059,7 @@
   {
     "id": "other-202612-0015",
     "title": "杰弗里·蛋斯坦 /Jeffrey Eggstein   Build.27149728   免安装英文版",
-    "enTitle": "",
+    "enTitle": "Jeffrey Eggstein",
     "category": "other",
     "tags": [],
     "platform": "quark",
@@ -95067,14 +95067,72 @@
     "pwd": "13Yf",
     "size": "404.9MB",
     "sizeBytes": 424540884,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/4775410.webp",
+    "steamAppID": 4775410,
     "desc": "更新内容 查看所有更新 小型更新/补丁说明发布于 7月23日周四 热修复 #1 – Jeffrey Eggstein v0.1 生活质量提升/平衡调整 第三 册 增加了额外的视觉指南，帮助玩家理解票务系统 第三 册 中对相同方向顺序的出现数量有额外限制，以免玩家因同类顺序而感到不公平的压力 在记分牌上增加了全球排名百分位计算器 稍微改进了关卡选择的视觉效果 修复 第四 本书 中的修正卡顿 修复了主菜单关卡选择中排行榜的不一致/异常行为 第五册 中狱友的固定方形轮廓 修复了在自定义蛋颜色选择中，蛋迹与蛋颜色不一致的问题 游戏介绍 出色的游戏玩法： 你的客户群虽然危险，但可以通过按时完成订单来满足他们。每天通过尽快完成订单来生存;将轮换库存中的蛋分类到临时可用的篮子中，以积累积分并防止声望损失。静态摄像机角度和简单的设定确保游戏仅用鼠标即可游玩，玩家必须依靠精准、快速决策和反应才能表现出色。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-08T23:22:07+08:00",
     "updatedAt": "2026-12-08T23:22:07+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4775410,
+      "developer": "Grabba Guild Games LLC ",
+      "publisher": "Grabba Guild Games LLC ",
+      "releaseDate": "2026 年 12 月 4 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 日语, 韩语, 葡萄牙语 - 巴西, 俄语, 简体中文, 乌克兰语, 印地语\n具有完全音频支持的语言",
+      "summary": "Big E 强势回归!夏天在农场干活从来都不轻松,但大家都知道你是最棒的。尽你所能让货品流转不停,让客户满意,把法律挡在门外,一切都会顺顺利利!",
+      "description": "多人联机更新现已上线!\n《Jeffrey Eggstein》多人联机更新现已上线,快叫上好友,一起去抓鸡蛋吧!本次更新为整个游戏提供完整的多人联机支持,所有模式、小游戏等内容全部包含在内!此外,我们还新增了多人专属排行榜,让想要成为\"最强分蛋搭档\"的朋友们一决高下。\n「蛋」赞玩法:\n你的客户个个危险,但只要及时完成订单,就能让他们满意。尽快完成订单,才能在每一天中活下来:把不断更替的库存鸡蛋分拣到限时出现的篮子里,赚取分数,避免声誉下滑。固定的镜头和简单的规则让你仅用鼠标就能畅玩,想要表现出色,全靠你的精准度、快速决断力和反应速度。声誉跌得太多,你将永远被\"处理\"掉。\n步步惊「蛋」的关卡:\n成为国际鸡蛋贩子,会带你走遍各地,有的地方好些,有的地方糟些。随着生意越做越大,你为了生存而要应对的事务将变得越来越复杂、越来越繁多。媒体、杀手、警察,还有你自己那阴险的帝国:你要如何把一切都控制住?随着场景变换,你必须适应新的要求、环境危险和订单处理方式,同时还要尽可能快地分拣鸡蛋。\n探「蛋」真相:\n不打破几个鸡蛋,就做不成煎蛋卷……透过他人的眼睛去探索这个世界吧。揭开贯穿整个游戏剧情的令人不安的故事,找出每个场景之间的联系。事情或许并不像表面看起来那么简单。\n随「蛋」所欲:\n把分数冲上去吧!争夺最高分,并组合各种词缀,创造独一无二的挑战。通关一次即可解锁无尽模式!你可以在任意选择的关卡和场景中自由搭配词缀,打造全新且独特的挑战,冲击更高分数,与其他玩家一较高下。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/27e0d0457284ae24a7c7629c09d2e04be669a5c9/ss_27e0d0457284ae24a7c7629c09d2e04be669a5c9.1920x1080.jpg?t=1796440282",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/e23bc9b48d5449af53fdcc530dec6d491d145cad/ss_e23bc9b48d5449af53fdcc530dec6d491d145cad.1920x1080.jpg?t=1796440282",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/5d927caf4f78bd12b6bedb39ead6f85c1d44b2c0/ss_5d927caf4f78bd12b6bedb39ead6f85c1d44b2c0.1920x1080.jpg?t=1796440282",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/d415116361a28447fefb175937e553af258c1671/ss_d415116361a28447fefb175937e553af258c1671.1920x1080.jpg?t=1796440282",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/c8480bd0b4cc9d1ac4dcbcefca907eb6fb7598ea/ss_c8480bd0b4cc9d1ac4dcbcefca907eb6fb7598ea.1920x1080.jpg?t=1796440282",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/71f305cf0378b6732897834904547f6e61f2e94a/ss_71f305cf0378b6732897834904547f6e61f2e94a.1920x1080.jpg?t=1796440282",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/1950f736385f3b6faaaa9d8d1c7880513e4501f5/ss_1950f736385f3b6faaaa9d8d1c7880513e4501f5.1920x1080.jpg?t=1796440282",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/b1a2b7aa0cb4991dce07e05e1196df2cf46df64c/ss_b1a2b7aa0cb4991dce07e05e1196df2cf46df64c.1920x1080.jpg?t=1796440282"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10",
+          "处理器: MultiCore x64 architecture with SSE2 instruction set",
+          "内存: 4 GB RAM",
+          "显卡: Nvidia GTX 1050 Ti or better / AMD RX470 or better / or equivalent",
+          "存储空间: 需要 1 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10",
+          "处理器: I5 or better / Ryzen 5 or better",
+          "内存: 8 GB RAM",
+          "显卡: Nvidia GTX 1070 or better / AMD RX480 or better",
+          "存储空间: 需要 1 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 22,
+        "initial": 22,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 599,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 96
+      },
+      "storeUrl": "https://store.steampowered.com/app/4775410/",
+      "fetchedAt": "2026-12-09T10:43:50.873Z"
+    }
   },
   {
     "id": "rhythm-202612-0003",
@@ -95085,8 +95143,8 @@
     "platform": "quark",
     "url": "https://pan.quark.cn/s/86e0bc14a387?pwd=nlPl",
     "pwd": "nlPl",
-    "size": "0MB",
-    "sizeBytes": 0,
+    "size": "854.1MB",
+    "sizeBytes": 895582127,
     "cover": "/covers/2133760.webp",
     "steamAppID": 2133760,
     "desc": "在海边开一家小书店，享受温馨治愈的慢生活 暂时放下喧嚣与忙碌，在这款剧情驱动的治愈系模拟经营游戏中，于海边开设一家温馨的二手书店。精心布置每一处细节，结识可爱的镇民，在宁静美丽的小镇中，慢慢书写属于自己的故事。 在悠闲慢节奏的海边小镇，时间会跟着潮汐一起慢下来。打理你的二手书店，用绿植、烛台等装饰物布置书店内外，你的装饰不只是美化空间，更会悄悄影响书籍的销量，甚至带来新的玩法。 根据不同地点顾客的喜好，精心挑选书籍种类堆满书架。向来访的顾客推荐合适的书，满足他们的需求。游戏内书目均基于真实出版物，并专为中文版本进行了本地化适配，精心挑选大量来自中文出版领域的图书，让你在虚拟书店中也能读到熟悉又意外的作品。 书山镇的居民个个性格鲜明，热情友好又带着一点小古怪。每一位镇民都有着独特的背景与剧情，等待你去了解与挖掘。",
