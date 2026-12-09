@@ -7,8 +7,40 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-08-71",
+    "version": "2026-12-09-72",
     "items": [
+      {
+        "date": "2026-12-09",
+        "tag": "更新",
+        "title": "【2026-12-09】游戏资源更新通知",
+        "games": [
+          {
+            "title": "异世界餐馆/Check Please   v1.0   免安装中文版",
+            "description": "在异世界经营奇幻餐馆，招待 13 个种族的客人，端盘、擦桌、挑菜谱，把小酒馆一路升级成三星名店。",
+            "url": "https://pan.devmini.space/resource.html?id=hlv37t",
+            "cover": "/covers/5011450.webp"
+          },
+          {
+            "title": "足球俱乐部主席/President FC Football Club Owner   v0.2.39024   免安装中文版",
+            "description": "从低级别联赛起步经营足球俱乐部，招募球员、培养青训、调整战术，亲手写下跨几十年的球队历史。",
+            "url": "https://pan.devmini.space/resource.html?id=mn2cae",
+            "cover": "/covers/5129200.webp"
+          },
+          {
+            "title": "杰弗里·蛋斯坦 /Jeffrey Eggstein   Build.27149728   免安装英文版",
+            "description": "快节奏的鸡蛋分拣生存挑战，精准完成订单、维持声誉，还能和朋友一起冲击多人排行榜。",
+            "url": "https://pan.devmini.space/resource.html?id=hbvhiu",
+            "cover": "/covers/4775410.webp"
+          },
+          {
+            "title": "小小书店/ Tiny Bookshop   v1.1.16  免安装中文版",
+            "description": "开着房车去海边经营治愈系移动书店，挑选书籍、布置店铺、结识镇民，在慢生活里慢慢写故事。",
+            "url": "https://pan.devmini.space/resource.html?id=3oqpgp",
+            "cover": "/covers/2133760.webp"
+          }
+        ],
+        "content": "📢 新资源到站！今晚这波 4 款新货已补齐，看看有没有你的菜~\n\n🎮《异世界餐馆/Check Please   v1.0   免安装中文版》（其他）\n在异世界经营奇幻餐馆，招待 13 个种族的客人，端盘、擦桌、挑菜谱，把小酒馆一路升级成三星名店。\n详情链接 https://pan.devmini.space/resource.html?id=hlv37t（12-08 上新）\n\n🎮《足球俱乐部主席/President FC Football Club Owner   v0.2.39024   免安装中文版》（体育）\n从低级别联赛起步经营足球俱乐部，招募球员、培养青训、调整战术，亲手写下跨几十年的球队历史。\n详情链接 https://pan.devmini.space/resource.html?id=mn2cae（12-08 上新）\n\n🎮《杰弗里·蛋斯坦 /Jeffrey Eggstein   Build.27149728   免安装英文版》（其他）\n快节奏的鸡蛋分拣生存挑战，精准完成订单、维持声誉，还能和朋友一起冲击多人排行榜。\n详情链接 https://pan.devmini.space/resource.html?id=hbvhiu（12-08 上新）\n\n🎮《小小书店/ Tiny Bookshop   v1.1.16  免安装中文版》（音乐）\n开着房车去海边经营治愈系移动书店，挑选书籍、布置店铺、结识镇民，在慢生活里慢慢写故事。\n详情链接 https://pan.devmini.space/resource.html?id=3oqpgp（12-08 上新）\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-08",
         "tag": "更新",
@@ -1234,7 +1266,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-07T23:55:09+08:00"
+    "watermark": "2026-12-08T23:28:07+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
