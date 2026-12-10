@@ -95316,7 +95316,7 @@
   {
     "id": "other-202612-0016",
     "title": "灵视异闻 FILE38 伊势人鱼物语/PARANORMASIGHT The Mermaid’s Curse   Build.20284335  免安装中文版",
-    "enTitle": "",
+    "enTitle": "PARANORMASIGHT: The Mermaid's Curse",
     "category": "other",
     "tags": [],
     "platform": "quark",
@@ -95324,14 +95324,73 @@
     "pwd": "Zdqg",
     "size": "636.6MB",
     "sizeBytes": 667522149,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/2701440.webp",
+    "steamAppID": 2701440,
     "desc": "以伊势志摩为舞台的《灵视异闻》全新篇章。 随着一群追寻人鱼之谜的独特角色， 从他们各自的视角逐步探寻，由你亲自引领故事走向结局。 【故事简介】 伊势湾海面上有一座离岛──龟岛。 居住在岛上的海女少年水口勇佐与挚友云居蓟在徒手潜水捕捞时， 在海底遭遇了一件不可思议的怪事——看见了“另一个自己”。 以这件怪事为开端，龟岛上接连降临多道诅咒。 身分成谜的少女、来寻宝的外国人，以及调查浮尸的神秘主妇…… 各自的目的错综交织，最终导向埋藏于悠久历史中的人鱼之秘。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-09T23:11:40+08:00",
     "updatedAt": "2026-12-09T23:11:40+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 2701440,
+      "developer": "Square Enix",
+      "publisher": "Square Enix",
+      "releaseDate": "2026 年 2 月 19 日",
+      "genres": [
+        "冒险",
+        "角色扮演",
+        "模拟"
+      ],
+      "languages": "英语, 简体中文, 繁体中文, 日语",
+      "summary": "灵视异闻 FILE38 伊势人鱼物语“这个夏天，与你一同幸存的诅咒”以全新地区、全新传说与全新登场人物为背景所展开的青春群像传奇悬疑冒险游戏",
+      "description": "以伊势志摩为舞台的《灵视异闻》全新篇章。\n随着一群追寻人鱼之谜的独特角色，\n从他们各自的视角逐步探寻，由你亲自引领故事走向结局。【故事简介】\n伊势湾海面上有一座离岛──龟岛。\n居住在岛上的海女少年水口勇佐与挚友云居蓟在徒手潜水捕捞时，\n在海底遭遇了一件不可思议的怪事——看见了“另一个自己”。\n以这件怪事为开端，龟岛上接连降临多道诅咒。\n身分成谜的少女、来寻宝的外国人，以及调查浮尸的神秘主妇……\n各自的目的错综交织，最终导向埋藏于悠久历史中的人鱼之秘。【特征】\n◆以全新地区、全新传说与全新登场人物为背景所展开的崭新故事\n◆在三重县的协助下，以360度全景照相机拍摄的“360度全景背景”重现当地真实景色\n◆除可体验徒手潜水捕捞的小游戏外，亦追加多种全新系统\n◆多名角色将各自面对属于自己的谜题\n◆由你亲手找出真正的结局",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701440/6144b80eab53cfbdd787facfa69b24dd5c2eb473/ss_6144b80eab53cfbdd787facfa69b24dd5c2eb473.1920x1080.jpg?t=1789527688",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701440/438713a5a601f912da694638bce38ec378997b87/ss_438713a5a601f912da694638bce38ec378997b87.1920x1080.jpg?t=1789527688",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701440/17848cde8a45444ee40178433e755d12fe32fd43/ss_17848cde8a45444ee40178433e755d12fe32fd43.1920x1080.jpg?t=1789527688",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701440/047e1f49e18a9e293c0e1ed24b3a217c466f29a9/ss_047e1f49e18a9e293c0e1ed24b3a217c466f29a9.1920x1080.jpg?t=1789527688",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701440/f374ef4c43a991fddb28580857926a341b80f222/ss_f374ef4c43a991fddb28580857926a341b80f222.1920x1080.jpg?t=1789527688",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701440/d3fa25b2bb82cff8ee392335161c95eed218b74f/ss_d3fa25b2bb82cff8ee392335161c95eed218b74f.1920x1080.jpg?t=1789527688"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows® 11",
+          "处理器: AMD Ryzen™ 3 1200 / Intel® Core™ i3-7100",
+          "内存: 8 GB RAM",
+          "显卡: AMD Radeon™ RX 460 / Intel® HD Graphics 630 / NVIDIA® GeForce® GTX 750",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows® 11",
+          "处理器: AMD Ryzen™ 3 2300X / Intel® Core™ i3-8100",
+          "内存: 8 GB RAM",
+          "显卡: AMD Radeon™ RX 6400 / Intel® Arc™ A380 / NVIDIA® GeForce® GTX 1630",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间",
+          "附注事项: * The game may not run properly on systems using Intel® Arc™ which do not meet the requirements for Resizable BAR."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 148,
+        "initial": 148,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 536,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 95
+      },
+      "storeUrl": "https://store.steampowered.com/app/2701440/",
+      "fetchedAt": "2026-12-10T10:28:52.506Z"
+    }
   },
   {
     "id": "visual-novel-202612-0002",
