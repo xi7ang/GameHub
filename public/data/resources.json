@@ -95567,5 +95567,92 @@
       "storeUrl": "https://store.steampowered.com/app/4139890/",
       "fetchedAt": "2026-12-09T23:29:24.640Z"
     }
+  },
+  {
+    "id": "simulation-202612-0009",
+    "title": "杯与吧台：咖啡店模拟器/Cup and Counter Coffee Shop Simulator    Build.27208338   免安装中文版",
+    "enTitle": "Cup and Counter: Coffee Shop Simulator",
+    "category": "simulation",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/70b0c36d3744?pwd=UZkC",
+    "pwd": "UZkC",
+    "size": "1.1GB",
+    "sizeBytes": 1213494064,
+    "cover": "/covers/4453300.webp",
+    "steamAppID": 4453300,
+    "desc": "更新内容 查看所有更新 Hotfix 2.5.0f – 更多修复与崩溃问题修复 [新增] 在 Mac 上发生崩溃后，您可以勾选“崩溃数据”以将相应的 macOS 崩溃报告包含在您的错误报告中。 [新增] 在 Windows 上，如果使用 DirectX 12 时出现故障或游戏连续两次意外关闭，游戏此后将自动以 DirectX 11 启动。如需恢复使用 DirectX 12，请在 Steam 启动选项中添加 -force-d3d12。 [NEW] 关闭后，在自助点餐机上按住使用键（默认为E键）一秒钟即可完成夜间签退。 [NEW] 白天只需关闭或重新开放您的咖啡馆或某个单独的摊位，使用其招牌或 CupOS 即可。已在排队的顾客完成订单，新的配送订单会在该门店暂停，计时器将继续运行。 [NEW] 您现在可以在新推出的快闪摊位附近找到更多“Cash for Clutter”回收笼。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-10T23:00:02+08:00",
+    "updatedAt": "2026-12-10T23:00:02+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 4453300,
+      "developer": "Little Big Byte",
+      "publisher": "Little Big Byte",
+      "releaseDate": "2026 年 7 月 20 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 西班牙语 - 西班牙, 日语, 葡萄牙语 - 巴西, 俄语, 简体中文, 土耳其语, 法语, 德语, 韩语, 意大利语, 波兰语",
+      "summary": "打造属于你自己的咖啡馆。制作各种咖啡，让顾客满意。保持咖啡店货源充足，资金流动顺畅，你就能迅速扩张，打造梦想中的咖啡馆。",
+      "description": "建立并发展您自己的咖啡馆，在《Cup and Counter》中。学习制作各种饮品，服务源源不断的顾客，将您的咖啡馆打造成一个真正属于您的空间。\n制作美味饮品\n学习制作各种饮品，随着新食谱和新配料的推出而进步。快速工作，遵循顾客的偏好，在繁忙的高峰期保持订单流畅。\n打造梦想咖啡馆\n从小做起，把您的咖啡馆发展成热闹的地方最爱。购买新设备，扩展您的营业空间，塑造您店铺的每一个部分，以符合您的愿景。\n管理员工\n随着业务的发展，您将能够雇佣和管理员工来帮助运营您的咖啡馆。让他们自由发挥，或安排那些您真的不想做的任务。\n服务顾客并建立声誉\n快速的服务和制作精良的饮品让顾客满意，您的声誉也会不断攀升。如果订单出错或者顾客等待时间过长，您的咖啡馆将开始感受到压力。\n管理库存和交付\n时刻掌握您的库存情况，确保您随时为下一波高峰做好准备。提前规划以避免高昂的当日配送费用，但也要注意不要过度订购。食品和咖啡豆无法永远保持新鲜。\n经营业务\n一家优秀的咖啡馆不仅需要好的饮品。平衡租金、库存成本和扩展计划，同时调整价格以找到客户满意度和盈利之间的最佳平衡点。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/fc6af8c7d2fb41b824d5bfaf35a7a6299968fb84/ss_fc6af8c7d2fb41b824d5bfaf35a7a6299968fb84.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/c5977029dee118be5118bd25cd220e1ce630a124/ss_c5977029dee118be5118bd25cd220e1ce630a124.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/2a359adba52a37e9817358712a49f052557d9713/ss_2a359adba52a37e9817358712a49f052557d9713.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/e85a6361a6fd81c6c6ab0dbffd0f96ecfb988e12/ss_e85a6361a6fd81c6c6ab0dbffd0f96ecfb988e12.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/ed7e1e1c438d80855478edc5c0b79503b8268e49/ss_ed7e1e1c438d80855478edc5c0b79503b8268e49.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/ad8e43ce1e162cf6468f4ad214e8e6a9d0c96659/ss_ad8e43ce1e162cf6468f4ad214e8e6a9d0c96659.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/6ae68f503debcfc2e93d1a582ca9050c3c3ea4a2/ss_6ae68f503debcfc2e93d1a582ca9050c3c3ea4a2.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/31aa892159483ae653571ee6fdce1cac322f306d/ss_31aa892159483ae653571ee6fdce1cac322f306d.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/4f1c34fd6cf298433a25ae88b4526febd8f8ae74/ss_4f1c34fd6cf298433a25ae88b4526febd8f8ae74.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/9a861456908419b7d03aa97a64df20879ce77493/ss_9a861456908419b7d03aa97a64df20879ce77493.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/1c594ae55d75839fe43365f56fad18a0e2d86714/ss_1c594ae55d75839fe43365f56fad18a0e2d86714.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/89f41c874f8f5098de841ab98127d8ce812df08d/ss_89f41c874f8f5098de841ab98127d8ce812df08d.1920x1080.jpg?t=1795925529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453300/22d287eda1f74e33823b0466ea8b93e854ac9a6d/ss_22d287eda1f74e33823b0466ea8b93e854ac9a6d.1920x1080.jpg?t=1795925529"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11",
+          "处理器: Intel Core i5-6500 / AMD Ryzen 3 3100 (4 cores)",
+          "内存: 8 GB RAM",
+          "显卡: GeForce GTX 1050 Ti 4 GB / Radeon RX 570 4 GB / Intel Iris Xe / Radeon 680M",
+          "DirectX 版本: 11",
+          "存储空间: 需要 6 GB 可用空间",
+          "附注事项: Integrated graphics: 720p, Low preset. Online co-op needs a broadband connection."
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11",
+          "处理器: Intel Core i5-10400 / AMD Ryzen 5 3600 (6 cores)",
+          "内存: 16 GB RAM",
+          "显卡: GeForce GTX 1660 Super / RTX 2060 / Radeon RX 5600 XT (6 GB)",
+          "DirectX 版本: 12",
+          "存储空间: 需要 6 GB 可用空间",
+          "附注事项: 1080p at 60 fps on High."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 55,
+        "initial": 55,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 242,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 97
+      },
+      "storeUrl": "https://store.steampowered.com/app/4453300/",
+      "fetchedAt": "2026-12-10T23:00:07.732Z"
+    }
   }
 ]
