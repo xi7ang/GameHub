@@ -7,8 +7,40 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-09-72",
+    "version": "2026-12-10-73",
     "items": [
+      {
+        "date": "2026-12-10",
+        "tag": "更新",
+        "title": "【2026-12-10】游戏资源更新通知",
+        "games": [
+          {
+            "title": "星砂岛 /Starsand Island   v1.0.0.15867   免安装中文版",
+            "description": "回到星砂岛经营农场、探索小岛、结识居民，在温馨慢生活里把自己的家园一点点打理起来。",
+            "url": "https://pan.devmini.space/resource.html?id=3yqb5o",
+            "cover": "/covers/2966320.webp"
+          },
+          {
+            "title": "灵视异闻 FILE38 伊势人鱼物语/PARANORMASIGHT The Mermaid’s Curse   Build.20284335  免安装中文版",
+            "description": "以伊势志摩为舞台追查人鱼诅咒，多名角色视角交错推进，谜团与选择一路把故事推向不同结局。",
+            "url": "https://pan.devmini.space/resource.html?id=h1vvtv",
+            "cover": "/covers/2701440.webp"
+          },
+          {
+            "title": "阿西, 美女室友竟然…？2 /Five Hearts Under One Roof season2   Build.25671208_修复DLC黑屏   免安装中文版",
+            "description": "化身房东和六位美女室友重启合租公寓，迎接新住客与心跳事件，看看最后谁会留在你身边。",
+            "url": "https://pan.devmini.space/resource.html?id=k7pkad",
+            "cover": "/covers/3731020.webp"
+          },
+          {
+            "title": "巨魔之乡：侏儒/TROLLHEIM GNOMES   Build.27200368   免安装中文版",
+            "description": "在北欧奇幻森林中寻找失散地精，收集资源、生存建造家园，并揭开巨魔海姆背后的神秘故事。",
+            "url": "https://pan.devmini.space/resource.html?id=kwfgic",
+            "cover": "/covers/4139890.webp"
+          }
+        ],
+        "content": "📢 新资源到站！今晚这波 4 款新货已补齐，看看有没有你的菜~\n\n🎮《星砂岛 /Starsand Island   v1.0.0.15867   免安装中文版》（音乐）\n回到星砂岛经营农场、探索小岛、结识居民，在温馨慢生活里把自己的家园一点点打理起来。\n详情链接 https://pan.devmini.space/resource.html?id=3yqb5o\n\n🎮《灵视异闻 FILE38 伊势人鱼物语/PARANORMASIGHT The Mermaid’s Curse   Build.20284335  免安装中文版》（其他）\n以伊势志摩为舞台追查人鱼诅咒，多名角色视角交错推进，谜团与选择一路把故事推向不同结局。\n详情链接 https://pan.devmini.space/resource.html?id=h1vvtv\n\n🎮《阿西, 美女室友竟然…？2 /Five Hearts Under One Roof season2   Build.25671208_修复DLC黑屏   免安装中文版》（视觉小说/影游）\n化身房东和六位美女室友重启合租公寓，迎接新住客与心跳事件，看看最后谁会留在你身边。\n详情链接 https://pan.devmini.space/resource.html?id=k7pkad\n\n🎮《巨魔之乡：侏儒/TROLLHEIM GNOMES   Build.27200368   免安装中文版》（沙盒建造/生存）\n在北欧奇幻森林中寻找失散地精，收集资源、生存建造家园，并揭开巨魔海姆背后的神秘故事。\n详情链接 https://pan.devmini.space/resource.html?id=kwfgic\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-09",
         "tag": "更新",
@@ -1266,7 +1298,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-08T23:28:07+08:00"
+    "watermark": "2026-12-09T23:29:19+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
