@@ -95739,5 +95739,82 @@
       "storeUrl": "https://store.steampowered.com/app/5376840/",
       "fetchedAt": "2026-12-10T23:20:20.117Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0006",
+    "title": "米克/Mik   Build.27237468   免安装中文版",
+    "enTitle": "Mik",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/9edeadfee6a3?pwd=9wLV",
+    "pwd": "9wLV",
+    "size": "2.1GB",
+    "sizeBytes": 2245769143,
+    "cover": "/covers/2547010.webp",
+    "steamAppID": 2547010,
+    "desc": "从一场漫长到不可思议的梦中醒来，你发现自己身处于一座曾用于测试与科研的巨大设施的残骸之中。它只是一个庞大到难以想象的超结构中数千个层级之一，而早在你到来之前，它就已被遗弃良久。缓慢、孤独地下坠，深入这个正在消亡的世界。 数不清的世纪以前，维系超结构的屏障突然撕裂。层级之间无法通行，现实本身开始腐化，人类也逐渐消逝。一座本为永恒而建的设施，正在你身边分崩离析。 在坍塌的管道、断裂的步道与人类留下的临时建筑间奔跑、跳跃、攀爬，向结构深处进发。这里建造的许多东西已不再按原本的方式运作。堆叠箱子、按下按钮、关闭老旧机械，以此越过挡路之物。借助类似《传送门》的物理系统，大多数东西都能被拾取和互动。 你不在的这段时间里，时间继续流逝。无数文明兴衰更替。在设施废墟中搜寻它们留下的故事，拼凑超结构究竟发生了什么，以及下方有什么在等待着你。 再靠近一点：有东西正从下方呼唤你。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-10T23:21:47+08:00",
+    "updatedAt": "2026-12-10T23:21:47+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 2547010,
+      "developer": "Stefaaan06",
+      "publisher": "Stefaaan06",
+      "releaseDate": "2026 年 12 月 7 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "languages": "英语\n具有完全音频支持的语言",
+      "summary": "A narrative first-person platformer set inside a decaying megastructure. Traverse through ruined architecture, solve environmental puzzles, and descend into the depths of a dying world to uncover an unsettling truth.",
+      "description": "Waking from an impossibly long dream, you find yourself in the decaying remains of a vast facility once built for testing and science. It is only one of thousands of layers in an impossibly large Megastructure, one that has been abandoned long before you arrived.\nA slow, lonely descent into the depths of a dying world.\nUntold centuries ago, the fabric holding the Megastructure together suddenly tore. Travel between layers became impossible, Reality itself became corrupted and humanity slowly started fading.\nA facility built to last for eternity is falling apart around you. Run, jump and climb across collapsed pipes, broken walkways and the makeshift constructions humanity left behind, and make your way deeper into the structure.\nMuch of what was built here no longer works the way it was meant to. Stack crates, press buttons and shut down old machinery to get past what stands in your way. With Source-like physics, most things can be picked up and interacted with.\nTime moved on while you were gone. Countless civilisations rose and collapsed.\nSearch the remains of the facility for the stories they left behind. Piece together what happened to the Megastructure, and what is waiting for you below.\nCOME A LITTLE CLOSER\nSomething is calling you from below. At the bottom, a choice is waiting\nDescend into a dream within a dream.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/35f6ba24ac61c9fe2e9ca4c770c51ae51f9939c0/ss_35f6ba24ac61c9fe2e9ca4c770c51ae51f9939c0.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/e13dfe216c7a24e47fe946afc992c0aed38e02d7/ss_e13dfe216c7a24e47fe946afc992c0aed38e02d7.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/8f2f8cfff7a057d2ddd6f634bd582e0d1990c66e/ss_8f2f8cfff7a057d2ddd6f634bd582e0d1990c66e.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/157f31d206f24ba1eafd5270b8c29d5674a01df1/ss_157f31d206f24ba1eafd5270b8c29d5674a01df1.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/45d63e72eeded6056b48708e657a2a32016f3613/ss_45d63e72eeded6056b48708e657a2a32016f3613.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/10d862fefac36edda8d42f7ca87266a6a36e3a6a/ss_10d862fefac36edda8d42f7ca87266a6a36e3a6a.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/521c247cddf65675a45614f7aac356b0fa06c3c1/ss_521c247cddf65675a45614f7aac356b0fa06c3c1.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/fbc84eb38c6913ee2e77e1f832dedc18e5c1568d/ss_fbc84eb38c6913ee2e77e1f832dedc18e5c1568d.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/790a1dd579385713e59d6a0b6c19d865537e29e7/ss_790a1dd579385713e59d6a0b6c19d865537e29e7.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/ffd635fd765e38c907d95919b2765a7a71077052/ss_ffd635fd765e38c907d95919b2765a7a71077052.1920x1080.jpg?t=1796808121",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/f832f7bd18481899e20708beb633dccdfffc99e1/ss_f832f7bd18481899e20708beb633dccdfffc99e1.1920x1080.jpg?t=1796808121"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10",
+          "处理器: Intel i5-6600k",
+          "内存: 8 GB RAM",
+          "显卡: Nvidia GeForce GTX 1050",
+          "DirectX 版本: 11",
+          "存储空间: 需要 7 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 31.5,
+        "initial": 35,
+        "discountPercent": 10
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 201,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 86
+      },
+      "storeUrl": "https://store.steampowered.com/app/2547010/",
+      "fetchedAt": "2026-12-10T23:21:51.057Z"
+    }
   }
 ]
