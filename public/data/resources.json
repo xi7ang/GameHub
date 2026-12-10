@@ -95654,5 +95654,90 @@
       "storeUrl": "https://store.steampowered.com/app/4453300/",
       "fetchedAt": "2026-12-10T23:00:07.732Z"
     }
+  },
+  {
+    "id": "other-202612-0017",
+    "title": "我的复古影像店/Alt Video – Personal Retro Video Store   Build.27247465   免安装中文版",
+    "enTitle": "Alt Video - Personal Retro Video Store",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/f89adb6b3a66?pwd=jXKa",
+    "pwd": "jXKa",
+    "size": "2.4GB",
+    "sizeBytes": 2591163693,
+    "cover": "/covers/5376840.webp",
+    "steamAppID": 5376840,
+    "desc": "ALT VIDEO 把你的电影收藏摆上一家 2000 年代初美式录像店的货架。走进来，四处看看，挑一部今晚想看的片子。 还记得周末晚上站在租碟店货架前挑片的样子吗？这一次，你走进的是美国电影里常见的那种连锁录像店，货架上摆的是你自己的收藏。在过道里慢慢逛，看到感兴趣的封面就停下来，凑近看看。 先看看店里自带的那排货架，再把你已有的收藏搬进来： Jellyfin、Plex 或 Emby：登录你自己的服务器，你的电影和剧集就会摆上货架，用的是你服务器里的封面。 你的清单：选择你自己整理的收藏文件，比如一份电子表格。 你的碟片：手动添加你自己拥有的 DVD、蓝光碟和录像带。 你的收藏保存在你自己的电脑上。添加一部影片，并不会提供影片文件本身，也不会绕过版权保护。 看到喜欢的了？拿起片盒，翻到背面，看看影片的详细信息。有评分的话，也能看到你自己打的分。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-10T23:20:12+08:00",
+    "updatedAt": "2026-12-10T23:20:12+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5376840,
+      "developer": "WestonBDev",
+      "publisher": "WestonBDev",
+      "releaseDate": "2026 年 12 月 7 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "languages": "英语",
+      "summary": "把你的电影收藏摆上一家 2000 年代初美式录像店的货架。导入 Jellyfin、Plex 或 Emby 媒体库，在货架之间走走，拿起片盒看看，请店员帮你挑一部，再到店里的观影室坐下来看。",
+      "description": "ALT VIDEO 把你的电影收藏摆上一家 2000 年代初美式录像店的货架。走进来，四处看看，挑一部今晚想看的片子。\n还记得周末晚上站在租碟店货架前挑片的样子吗？这一次，你走进的是美国电影里常见的那种连锁录像店，货架上摆的是你自己的收藏。在过道里慢慢逛，看到感兴趣的封面就停下来，凑近看看。\n先看看店里自带的那排货架，再把你已有的收藏搬进来：\nJellyfin、Plex 或 Emby：登录你自己的服务器，你的电影和剧集就会摆上货架，用的是你服务器里的封面。\n你的清单：选择你自己整理的收藏文件，比如一份电子表格。\n你的碟片：手动添加你自己拥有的 DVD、蓝光碟和录像带。\n你的收藏保存在你自己的电脑上。添加一部影片，并不会提供影片文件本身，也不会绕过版权保护。\n看到喜欢的了？拿起片盒，翻到背面，看看影片的详细信息。有评分的话，也能看到你自己打的分。留下来看部电影\n在店里的观影室坐下来，开始放映。\n播放你 Jellyfin、Plex 或 Emby 服务器里的电影和剧集。如果你的电脑无法直接播放某个文件，服务器会帮你转码。\n播放兼容的本地 MP4 文件。\n可以暂停、拖动进度、从上次停下的地方接着看，也可以打开字幕。看完了，就回到店里。\n能否播放取决于你的服务器和文件，并非所有文件都能播放。\n给你的店起个名字。货架上是你的收藏，招牌上是你起的店名，这家店就是你的。\n不知道今晚看什么？像当年问租碟店老板“最近有什么好看的”那样，问问店员吧。店员会从你的收藏里给你挑三部。电影之夜\n邀请最多三位拥有 ALT VIDEO 的 Steam 好友，来你的店里串个门。一起在货架之间逛逛，聊聊你架上的片子，商量好看哪一部。然后用你自己的文件或服务器播放，大家一起在观影室里看。只有你邀请的好友才能进来。在你的电脑上\n在 Windows 上用键盘和鼠标游玩。\n请注意：游戏内的文字目前只有英文。\n你自己的录像店，有一排排货架、柜台、店员和观影室\n来自你 Jellyfin、Plex 或 Emby 服务器的电影和剧集，配上服务器里的封面\n店里自带的一排初始货架，摆着原创的虚构影片\n附带两部短片：《Vanishing Point》和《Love, Zoy》\n电影之夜：你和最多三位 Steam 好友在你店里的私人聚会\n想找模拟经营游戏？这款不是。这里没有要招呼的顾客，也没有要补的货。ALT VIDEO 是你自己的收藏，放在一家可以走进去逛的录像店里。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/c5bb2c454c0cbd1dcedf5711d4dc8f1ba8183f65/ss_c5bb2c454c0cbd1dcedf5711d4dc8f1ba8183f65.1920x1080.jpg?t=1796917080",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/a9c0a5b59c87946c4ea0ad7e4a22310d440ebd39/ss_a9c0a5b59c87946c4ea0ad7e4a22310d440ebd39.1920x1080.jpg?t=1796917080",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/8b23ec2c3ae5838bcb74c87cf832a4b70b2c4b4c/ss_8b23ec2c3ae5838bcb74c87cf832a4b70b2c4b4c.1920x1080.jpg?t=1796917080",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/8de5b38bfbfe97d6f43064abf95704d85afa919c/ss_8de5b38bfbfe97d6f43064abf95704d85afa919c.1920x1080.jpg?t=1796917080",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/e4305370e7ea7a548429f5708a13830dbb0372e1/ss_e4305370e7ea7a548429f5708a13830dbb0372e1.1920x1080.jpg?t=1796917080",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/08adc853955492342d3f72a5b57e921362fcfcf7/ss_08adc853955492342d3f72a5b57e921362fcfcf7.1920x1080.jpg?t=1796917080",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/073e9c55629824e221d04dda6ef0cec037e3bf14/ss_073e9c55629824e221d04dda6ef0cec037e3bf14.1920x1080.jpg?t=1796917080",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376840/15e3e30f20b97600d1759b5b9b4724dcbd76bacf/ss_15e3e30f20b97600d1759b5b9b4724dcbd76bacf.1920x1080.jpg?t=1796917080"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit",
+          "处理器: AMD Ryzen 5 1600 or Intel Core i5-7500",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1060 6 GB or AMD Radeon RX 580 8 GB",
+          "DirectX 版本: 12",
+          "存储空间: 需要 10 GB 可用空间",
+          "支持 VR: OpenXR through SteamVR, on Windows. Tracked motion controllers; play seated or standing, with teleport or smooth movement. VR needs the recommended graphics card or better.",
+          "附注事项: VR is optional. An internet connection is needed to import from online sources and to play from your own media server."
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11 64-bit",
+          "处理器: AMD Ryzen 5 3600 or Intel Core i5-10400",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 2060 6 GB or AMD Radeon RX 6600",
+          "DirectX 版本: 12",
+          "存储空间: 需要 10 GB 可用空间",
+          "支持 VR: Played on Meta Quest 3 through Link; Valve Index and Steam Frame (streamed from the PC) through SteamVR.",
+          "附注事项: SSD recommended."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 40.5,
+        "initial": 45,
+        "discountPercent": 10
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 59,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 84
+      },
+      "storeUrl": "https://store.steampowered.com/app/5376840/",
+      "fetchedAt": "2026-12-10T23:20:20.117Z"
+    }
   }
 ]
