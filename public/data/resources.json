@@ -96233,5 +96233,25 @@
       "storeUrl": "https://store.steampowered.com/app/2987920/",
       "fetchedAt": "2026-12-11T23:29:43.535Z"
     }
+  },
+  {
+    "id": "sports-202612-0004",
+    "title": "世界足球联赛/World League Football   Build.27264305   免安装中文版",
+    "enTitle": "",
+    "category": "sports",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/f0149aefd4db?pwd=FHXO",
+    "pwd": "FHXO",
+    "size": "410.2MB",
+    "sizeBytes": 430091330,
+    "cover": "",
+    "steamAppID": null,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-11T23:38:05+08:00",
+    "updatedAt": "2026-12-11T23:38:05+08:00",
+    "month": "202612"
   }
 ]
