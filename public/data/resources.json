@@ -96155,5 +96155,83 @@
       "storeUrl": "https://store.steampowered.com/app/5324080/",
       "fetchedAt": "2026-12-11T23:23:10.837Z"
     }
+  },
+  {
+    "id": "simulation-202612-0011",
+    "title": "FPV军用自杀式无人机模拟器/FPV FPV Military Kamikaze Drone Simulator   Build.27278055   免安装中文版",
+    "enTitle": "FPV Military Kamikaze Drone Simulator",
+    "category": "simulation",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/aa0a5c21d29f?pwd=SFxr",
+    "pwd": "SFxr",
+    "size": "4.3GB",
+    "sizeBytes": 4589882979,
+    "cover": "",
+    "steamAppID": 2987920,
+    "desc": "驾驶无人机，找到目标，一击制胜。 FPV Military Kamikaze Drone Simulator 让你戴上现代战场无人机的 FPV 眼镜。基于物理的飞行、脆弱的模拟图传信号，以及会还击的敌人：靠近目标，保持隐蔽，然后出击。 本游戏由一名吉尔吉斯斯坦公民独立开发。游戏在任何现实冲突中都不选边站队，包括俄罗斯与乌克兰之间的战争；购买本游戏不会支持任何参战国家的经济。我在两个国家都有亲人，希望战争早日结束。 三种无人机，三种作战方式 7\" Strike：搭载聚能装药战斗部的自杀式 FPV 无人机。一次飞行，一个目标。 10\" Dropper：携带四枚手榴弹，配备下视摄像头和定点悬停，可精确投放。 30\" Heavy Bomber：配备热成像摄像头和 3 公斤炸弹的夜间轰炸机。 真实的 FPV 飞行 物理飞行模型：电机、螺旋桨、电池压降、阵风以及建筑物后方的湍流。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-11T23:29:34+08:00",
+    "updatedAt": "2026-12-11T23:29:34+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 2987920,
+      "developer": "Nova Fortuna Games",
+      "publisher": "Nova Fortuna Games",
+      "releaseDate": "2026 年 12 月 9 日",
+      "genres": [
+        "动作",
+        "模拟",
+        "抢先体验"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 波兰语, 俄语, 简体中文, 土耳其语, 乌克兰语, 捷克语, 荷兰语, 匈牙利语, 日语, 韩语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 西班牙语 - 拉丁美洲, 繁体中文",
+      "summary": "FPV Military Kamikaze Drone Simulator 是一款先进而真实的模拟游戏，拥有基于物理的飞行、模拟图传、自杀式打击、手榴弹投放、重型轰炸机、夜视和热成像。可使用键盘 + 鼠标、手柄或你自己的 EdgeTX/OpenTX 遥控器：RadioMaster、Jumper、BetaFPV 等。",
+      "description": "驾驶无人机，找到目标，一击制胜。\nFPV Military Kamikaze Drone Simulator 让你戴上现代战场无人机的 FPV 眼镜。基于物理的飞行、脆弱的模拟图传信号，以及会还击的敌人：靠近目标，保持隐蔽，然后出击。\n本游戏由一名吉尔吉斯斯坦公民独立开发。游戏在任何现实冲突中都不选边站队，包括俄罗斯与乌克兰之间的战争；购买本游戏不会支持任何参战国家的经济。我在两个国家都有亲人，希望战争早日结束。\n三种无人机，三种作战方式\n7\" Strike：搭载聚能装药战斗部的自杀式 FPV 无人机。一次飞行，一个目标。\n10\" Dropper：携带四枚手榴弹，配备下视摄像头和定点悬停，可精确投放。\n30\" Heavy Bomber：配备热成像摄像头和 3 公斤炸弹的夜间轰炸机。\n真实的 FPV 飞行\n物理飞行模型：电机、螺旋桨、电池压降、阵风以及建筑物后方的湍流。\nAngle、Horizon 和 Acro 模式。给真正的飞手：按轴设置你自己的 Betaflight 或 Actual 速率，并用它驾驶每一架无人机。\n接入你自己的遥控器：支持 EdgeTX 和 OpenTX 发射机（RadioMaster、Jumper、BetaFPV 等），可进行校准和开关设置。也支持手柄和键盘 + 鼠标。\n以无人机操作员的视角观察\n模拟图传会随距离和障碍物逐渐劣化，失去信号时只剩雪花。\n逼真的夜视和热成像。\nOSD 显示电池、信号和损伤警告，失去信号时触发失控保护（failsafe）。\n击杀回放（kill cam）从观察无人机的视角重播每一次打击。\n任务\n在军用机场训练：学习起飞、穿越拱门、降落、打击和投放。\n夜色中的废弃火车站、雨中的电缆厂、入夜后的废墟城市。\n夏日绿色山谷中的村庄、前线上烧毁的公路、干涸海床上的船舶墓地。\n在秋日田野和雪原上空自由飞行。\n敌方士兵会巡逻，凭视觉和声音发现你的无人机并向其开火；当 Dropper 飞临头顶时，他们会四散奔逃、寻找掩体。\n抢先体验路线图\n战役模式\n更多无人机和载荷\n更多任务和地图\n更聪明的步兵和车辆\n车辆和建筑破坏、弹药殉爆\n为每个任务选择天气和时间\n抢先体验期间玩家提出的其他功能",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_c6cdea2535e826e9cedd4ae99af3d2e3b23e2ab7.1920x1080.jpg?t=1796886813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_e09377ad0a05c47031cec41740b9465cf8fcc442.1920x1080.jpg?t=1796886813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_4740068b80fbfd00041896b1811b59e13c8499b0.1920x1080.jpg?t=1796886813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_866d065251798a5a3098c5b174aff9335647c22f.1920x1080.jpg?t=1796886813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_84208024669e5ccaf31bf46c051fe328ee0e1b7d.1920x1080.jpg?t=1796886813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_2749544ccbbf8190d7d3be6241b8e89633039dec.1920x1080.jpg?t=1796886813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_4ffb423b105e142efd84032a69c98f1617fa613a.1920x1080.jpg?t=1796886813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987920/ss_78c134a5154744a98c51e1f426076cd525838b0e.1920x1080.jpg?t=1796886813"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10/11 64-bit",
+          "处理器: Intel Core i3, AMD Ryzen 3",
+          "内存: 8 GB RAM",
+          "显卡: GeForce GTX 1060",
+          "DirectX 版本: 11",
+          "存储空间: 需要 8 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: Windows 10/11 64-bit",
+          "处理器: Intel Core i5, AMD Ryzen 5",
+          "内存: 16 GB RAM",
+          "显卡: GeForce RTX 2060",
+          "DirectX 版本: 12",
+          "存储空间: 需要 8 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 22.4,
+        "initial": 28,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 72,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 80
+      },
+      "storeUrl": "https://store.steampowered.com/app/2987920/",
+      "fetchedAt": "2026-12-11T23:29:43.535Z"
+    }
   }
 ]
