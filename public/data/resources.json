@@ -96058,5 +96058,25 @@
       "storeUrl": "https://store.steampowered.com/app/5472080/",
       "fetchedAt": "2026-12-11T23:05:11.646Z"
     }
+  },
+  {
+    "id": "other-202612-0018",
+    "title": "王之凝视/ The King is Watching   v1.4.0   全DLC  免安装中文版",
+    "enTitle": "",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/bf190e9607c0?pwd=GyDP",
+    "pwd": "GyDP",
+    "size": "3.9GB",
+    "sizeBytes": 4142043768,
+    "cover": "",
+    "steamAppID": null,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-11T23:16:49+08:00",
+    "updatedAt": "2026-12-11T23:16:49+08:00",
+    "month": "202612"
   }
 ]
