@@ -95992,7 +95992,7 @@
     "pwd": "RhjD",
     "size": "215MB",
     "sizeBytes": 225467578,
-    "cover": "",
+    "cover": "/covers/5472080.webp",
     "steamAppID": 5472080,
     "desc": "十亿美元。一台碎钞机。还有你。 一座巨大的银行金库被钱埋到了天花板——成山的钞票和钞票捆。你的任务简单又光荣：把这堆财富挖出来，统统喂给碎钞机。每张钞票都有进账，每次升级都让你更快，钱山也越来越矮。 抓、舀、吸个痛快 一开始只能赤手空拳：一张张抓起钞票，搬到碎钞机前。接着鸟枪换炮：水桶、铲子，还有能卷起钞票旋涡的强力吸钞机。手累了？放出无人机——就算你不在，它们也会自己挖钱、运钱。 停不下来的升级 工具、碎钞机和无人机共有100多种升级 按你的玩法分支发展的专精树 增益、遗物和黄金钞票，助你长线发展 数字从你的第一美元一路飙升到万亿——乃至更高 金库底部的秘密 金库深达五层。挖得越深，钞票面额越大。把最后一张钞票也喂进碎钞机，捡起黄金钥匙，打开最底层那扇巨大的门。门后有什么？自己去看吧。 一起玩更快乐 可以单人游玩，也可以邀请最多三位好友进行在线合作。",
     "status": "active",
@@ -96090,7 +96090,7 @@
     "pwd": "U70F",
     "size": "605.1MB",
     "sizeBytes": 634493226,
-    "cover": "",
+    "cover": "/covers/5324080.webp",
     "steamAppID": 5324080,
     "desc": "《地下城：提灯人》是一款以战利品与构筑为核心的暗黑风格动作角色扮演游戏。 大暗蚀之夜，故乡沉入裂隙，连同那里的人们，正一点点被世界遗忘。妹妹阿宁点亮记名灯，护住了你的名字，自己却没能归来。 作为末代走阴人与守灯会的新任猎影，你将提灯走进裂隙中的地下城，追踪五位渊主，找回关于她的残忆。灯不能消灭暗蚀，却仍保存着她留下的回响。你要循着这点灯火，在她被彻底遗忘前，将她带回人间。 直入主题 以短对话和残忆推进主线，把时间留给战斗、刷宝与构筑。 复杂而纯粹的构筑 遗器、铭板、裂核、渊眼、天赋与铭忆彼此联动。搭配十八种术式及其异式，创造属于你的战斗方式。 从亲手狩猎到巡猎 完善构筑、解锁巡猎，让拾遗效率和角色力量一同成长。 向无底渊进发 追猎越来越强的渊主，取回被吞食的残忆，在渊律与蚀压之下挑战构筑极限。循着灯中的回应继续前行，关于阿宁与故乡的真相，仍藏在更深的黑暗中。",
     "status": "active",
@@ -96167,7 +96167,7 @@
     "pwd": "SFxr",
     "size": "4.3GB",
     "sizeBytes": 4589882979,
-    "cover": "",
+    "cover": "/covers/2987920.webp",
     "steamAppID": 2987920,
     "desc": "驾驶无人机，找到目标，一击制胜。 FPV Military Kamikaze Drone Simulator 让你戴上现代战场无人机的 FPV 眼镜。基于物理的飞行、脆弱的模拟图传信号，以及会还击的敌人：靠近目标，保持隐蔽，然后出击。 本游戏由一名吉尔吉斯斯坦公民独立开发。游戏在任何现实冲突中都不选边站队，包括俄罗斯与乌克兰之间的战争；购买本游戏不会支持任何参战国家的经济。我在两个国家都有亲人，希望战争早日结束。 三种无人机，三种作战方式 7\" Strike：搭载聚能装药战斗部的自杀式 FPV 无人机。一次飞行，一个目标。 10\" Dropper：携带四枚手榴弹，配备下视摄像头和定点悬停，可精确投放。 30\" Heavy Bomber：配备热成像摄像头和 3 公斤炸弹的夜间轰炸机。 真实的 FPV 飞行 物理飞行模型：电机、螺旋桨、电池压降、阵风以及建筑物后方的湍流。",
     "status": "active",
@@ -96237,7 +96237,7 @@
   {
     "id": "sports-202612-0004",
     "title": "世界足球联赛/World League Football   Build.27264305   免安装中文版",
-    "enTitle": "",
+    "enTitle": "World League Football",
     "category": "sports",
     "tags": [],
     "platform": "quark",
@@ -96245,13 +96245,88 @@
     "pwd": "FHXO",
     "size": "410.2MB",
     "sizeBytes": 430091330,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/5484940.webp",
+    "steamAppID": 5484940,
     "desc": "",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-11T23:38:05+08:00",
     "updatedAt": "2026-12-11T23:38:05+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5484940,
+      "developer": "ALP Interactive",
+      "publisher": "Atero Games",
+      "releaseDate": "2026 年 12 月 9 日",
+      "genres": [
+        "独立",
+        "模拟",
+        "体育",
+        "策略"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 简体中文, 葡萄牙语 - 巴西, 土耳其语, 阿拉伯语, 丹麦语, 荷兰语, 日语, 韩语, 西班牙语 - 拉丁美洲, 波兰语, 挪威语, 葡萄牙语 - 葡萄牙, 俄语, 希腊语, 瑞典语",
+      "summary": "涵盖158个国家、298个联赛和4393家俱乐部的足球经理游戏。借助实时2D球场分析排兵布阵，在烟火与助威声中站上场边指挥。更迭的转播权、海外青训学院、办公室面谈、社交媒体以及下课后的电视解说嘉宾生涯，让你亲历足球世界的一切。",
+      "description": "《World League Football》是一款涵盖158个国家、298个联赛、4393家俱乐部与205支国家队的足球经理游戏。在战术板上把边锋往内拉一点，比赛日他就会不断内切冲击禁区。你在场边做出的一次换人，终场哨响几分钟后就会成为球迷热议的焦点。在赛事体系上，你可以在经典模式征战各国联赛与洲际杯赛，也可以每个赛季向128支球队角逐的World League发起冲击。真实比赛数据、战术与实时球场分析\n比赛引擎基于职业足球的真实追踪数据与事件数据构建，在清晰的2D视角下，整座球场的局势一目了然。你将球员拖到新的区域，他在草坪上的跑位与职责就会随之调整。控球传导、直接反击、边路套上、低位防守、高位压迫与反抢都可以亲手打磨。比赛进行时一键叠加实时空间控制与双方阵型轮廓，并在X-Ray面板查看传球网络、射门配合、冲刺速度区间、xG走势与实时比赛势头。\n球场氛围与会磨损的草皮\n每家俱乐部都在符合自身容量、看台结构与地域特色的球场作战。开球前看台升起巨型TIFO与旗帜，烟火燃起，白烟飘过草皮。球迷挂出母语横幅、挥动白手帕，或在比分拉开后提前离场。如果场内火药味失控，异物会飞入场内，裁判甚至会暂停比赛。\n天气可能在比赛途中突变，阳光下开球的九十分钟会在暴雨或大雪中收场。疏于打理的草皮在雨中化作泥泞，拖慢球速并在球衣上留下泥渍。草皮养护、修剪花纹与草坪翻新都由你亲自把关。\n转播权更迭、电视包装与VAR\n各个联赛各自出售转播权，一旦版权易主，你看球时的电视转播包装也会跟着焕然一新。超过380套转播包装为不同联赛带来专属开场动画、比分牌、进球特效与动态LED广告牌。你可以选择经典视角或电视导播多机位切换。遇到毫厘之间的越位与进球争议，半自动越位线会出现在屏幕上，裁判随即走向场边查看VAR回放。\n场边指挥、办公室与社交动态\n比赛日你穿着自己挑选的服装站在技术区。激励球队、向第四官员抗议、点燃看台情绪，甚至与对方主帅正面交锋。裁判会逐级升级判罚，先口头警告，再出示黄牌，最终将你罚上看台，由助理教练接手替补席。\n球员遇到真正关心的事会敲门进办公室当面沟通，你许下的首发承诺也会被牢牢记在账上。新闻发布会集中在关键大赛前后，举办频率由你自定，先点名记者，再听对方发问。你还可以亲自设计新赛季球衣并在发布日亮相，逐个球见证杯赛抽签现场。\n终场哨响后，社交动态立刻围绕场上真实发生的一切展开讨论，包括错失的绝佳机会、扭转战局或适得其反的换人以及旧将反戈破门。你可以直接回复球迷、记者和对手主帅，对裁判或足协暗讽几句，或者公开爆发并承担罚款与停赛风险。你还能注册匿名小号像球迷一样发声，但一旦身份暴露，你的名字就会登上报纸头版。\n转会谈判、体检风波与海外青训学院\n与俱乐部、球员和经纪人正面交锋，若俱乐部设有体育总监，也可以把选定的日常工作交给他处理。签约落笔前，医疗团队会对新援全面体检。一旦查出隐蔽伤病隐患，你可以当场叫停交易，或重回谈判桌压低转会费。在世界地图上挑选另一个国家建立海外青训学院，为你的俱乐部源源不断输送当地新星。执教起点、电视解说、Pro与Arcade模式\n你可以直接执掌一线队，也可以从青训队或二队起步，凭成绩赢得董事会信任升任主帅，或干脆以待业身份开局。赋闲在家时电视台会打来电话，请你走进演播室直播点评本周焦点大战，一边等待下一份执教邀约。\n场外生活介入多深，取决于你选择Pro模式还是Arcade模式。在Pro模式中，你亲自谈判个人合同、考取教练执照、与家人通话联络、挑选住房与座驾、权衡个人品牌代言、应对登上报端的私生活新闻，甚至在看好某笔引援时把个人积蓄投入转会预算。选择Arcade模式则专注比赛、战术与转会，且在生涯中途也能随时在Pro与Arcade之间切换。World League与经典赛事模式\nWorld League与经典模式决定你征战的赛事体系。World League汇聚50个最强国家的联赛冠军与八月三条资格赛路线突围的俱乐部，共128支球队同台竞技，每年在不同国家的中立球场进行一场定胜负的决赛。经典模式呈现传统的国内联赛、国内杯赛与洲际赛事。模组支持、自定义布局与发售\n游戏支持导入外部制作的队徽、球员头像、名称包、球场包、比赛用球、转播包装与界面皮肤，并由你自由排列加载顺序。你可以逐块编排主页布局，自由切换浅色与深色主题。\n每周训练只需一次决策，也可交给教练组安排。《World League Football》以一次性买断形式开启抢先体验，并将根据玩家反馈持续完善。发售首日即支持Windows与macOS（Apple Silicon）的Steam云存档。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/169e3f4ea8433addd9224ba021bf4fb8552d84d7/ss_169e3f4ea8433addd9224ba021bf4fb8552d84d7.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/2d80049873fb753a501fb13b0bfe3939cc0603f3/ss_2d80049873fb753a501fb13b0bfe3939cc0603f3.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/8c27a846f444621bdcca0a8e3854b41d0c809255/ss_8c27a846f444621bdcca0a8e3854b41d0c809255.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/6534da8e6065383e72157f7b600162dd31fda846/ss_6534da8e6065383e72157f7b600162dd31fda846.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/b6c6d70a6fd9357babd2a212aee6dc883e4fbc26/ss_b6c6d70a6fd9357babd2a212aee6dc883e4fbc26.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/4a1218919cffc225201fc30f2589f50eeff6b2fa/ss_4a1218919cffc225201fc30f2589f50eeff6b2fa.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/282c2e738e0353d63fe6e74b9de3968ccee8bfbb/ss_282c2e738e0353d63fe6e74b9de3968ccee8bfbb.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/e129fa0f78543a64a03c9e2eb0a2ad6b3544696d/ss_e129fa0f78543a64a03c9e2eb0a2ad6b3544696d.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/60d1b25bfc78d35868107bff443485475153dc6c/ss_60d1b25bfc78d35868107bff443485475153dc6c.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/34230da98f773a5ea4d61d0069998dc68079fcfe/ss_34230da98f773a5ea4d61d0069998dc68079fcfe.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/e4964fb4e1f6a8129a30319d049c159955f4939d/ss_e4964fb4e1f6a8129a30319d049c159955f4939d.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/1b09fd0a05727152995bc3ff73256cb1d241105b/ss_1b09fd0a05727152995bc3ff73256cb1d241105b.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/a4a9fcac438ebbea40c9a1765279ac2ffd77dabb/ss_a4a9fcac438ebbea40c9a1765279ac2ffd77dabb.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/249c9eb3be22e1bf244794605f33f06fcf1b6bfd/ss_249c9eb3be22e1bf244794605f33f06fcf1b6bfd.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/f80600aed50374aa3619562f2c7d6036718ad026/ss_f80600aed50374aa3619562f2c7d6036718ad026.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/bdc23a14c7a1787bd4d33a8efb626e6312493fc5/ss_bdc23a14c7a1787bd4d33a8efb626e6312493fc5.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/34696cd14c2e254c42ed19241f22f83a3cce14a3/ss_34696cd14c2e254c42ed19241f22f83a3cce14a3.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/38405912df5b6c6b3306c35f4d2dee0792e18af4/ss_38405912df5b6c6b3306c35f4d2dee0792e18af4.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/96268fe024dbea1adc4c171a8af29ecd0330748b/ss_96268fe024dbea1adc4c171a8af29ecd0330748b.1920x1080.jpg?t=1796835500",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/bf2fc1eed947b10bd360603f2e8f9008834d2dc8/ss_bf2fc1eed947b10bd360603f2e8f9008834d2dc8.1920x1080.jpg?t=1796835500"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (64-bit)",
+          "处理器: Intel Core i3-8100 / AMD Ryzen 3 2200G (or equivalent 64-bit quad-core CPU)",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 550 / Intel UHD Graphics 630 (2 GB VRAM)",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间",
+          "附注事项: Target 720p / 30 FPS (Low / Medium preset). Minimum display 1280x720. Plays offline."
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 or Windows 11 (64-bit)",
+          "处理器: Intel Core i5-10400 / AMD Ryzen 5 3600 (or equivalent)",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe (2 GB+ VRAM)",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间",
+          "附注事项: Target 1080p / 60 FPS (High preset)."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 51.85,
+        "initial": 61,
+        "discountPercent": 15
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 285,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 96
+      },
+      "storeUrl": "https://store.steampowered.com/app/5484940/",
+      "fetchedAt": "2026-12-12T10:27:19.376Z"
+    }
   }
 ]
