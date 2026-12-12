@@ -96412,5 +96412,25 @@
       "storeUrl": "https://store.steampowered.com/app/3008740/",
       "fetchedAt": "2026-12-12T23:08:27.410Z"
     }
+  },
+  {
+    "id": "strategy-202612-0004",
+    "title": "战锤幸存者 戰鎚倖存者/Warhammer Survivors   v3.0.1   免安装中文版",
+    "enTitle": "",
+    "category": "strategy",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/c34415eece0d?pwd=QjMl",
+    "pwd": "QjMl",
+    "size": "487.3MB",
+    "sizeBytes": 510920415,
+    "cover": "",
+    "steamAppID": null,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-12T23:14:55+08:00",
+    "updatedAt": "2026-12-12T23:14:55+08:00",
+    "month": "202612"
   }
 ]
