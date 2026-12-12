@@ -96432,5 +96432,25 @@
     "addedAt": "2026-12-12T23:14:55+08:00",
     "updatedAt": "2026-12-12T23:14:55+08:00",
     "month": "202612"
+  },
+  {
+    "id": "other-202612-0019",
+    "title": "小面包店|小小面包店/Tiny Bakery    v1.1.0   免安装中文版",
+    "enTitle": "",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/81119157d890?pwd=t4JH",
+    "pwd": "t4JH",
+    "size": "1011.6MB",
+    "sizeBytes": 1060731122,
+    "cover": "",
+    "steamAppID": null,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-12T23:21:15+08:00",
+    "updatedAt": "2026-12-12T23:21:15+08:00",
+    "month": "202612"
   }
 ]
