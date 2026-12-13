@@ -96924,5 +96924,86 @@
       "storeUrl": "https://store.steampowered.com/app/1203620/",
       "fetchedAt": "2026-12-13T23:13:17.427Z"
     }
+  },
+  {
+    "id": "action-202612-0004",
+    "title": "恶魔城：贝尔蒙特的诅咒/Castlevania Belmont’s Curse     v1.1.5   免安装中文版",
+    "enTitle": "Castlevania: Belmont's Curse",
+    "category": "action",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/97db02700183?pwd=bQVO",
+    "pwd": "bQVO",
+    "size": "6.5GB",
+    "sizeBytes": 6964034275,
+    "cover": "",
+    "steamAppID": 4231820,
+    "desc": "更新内容 查看所有更新 关于改进和错误修复的通知（版本 1.1.5） ▼ 改进 / 规格变更 调整了布劳纳的仁慈之行的部分解锁要求。 调整了法术机制，使其仅在成功施放时才会消耗法力值。 在自定义模式中新增了“慢动作模式”，允许玩家随时降低游戏速度。 在自定义模式中新增了一个选项，用于调整带有时间限制的机关的时间设置。 新增了一项功能，允许玩家在地图上选择生命之镜（存档室），并在传送解锁后查看其传送目的地。 缩短了玩家从生命之镜传送所需的下蹲时间。 调整了地图中已完成区域的颜色。 调整了玫瑰死亡或载入存档后的部分重置点位置。 ▼ Bug Fixes 修复了一个问题，该问题导致Rose在特定条件下无法受到伤害。（例如：对敌人使用奥术鞭） 修复了一个问题，该问题导致Rose在特定条件下能够穿过地板和墙壁。 修复了一个问题，该问题导致玩家在向右投掷长矛时无法调整投掷角度。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-13T23:24:59+08:00",
+    "updatedAt": "2026-12-13T23:24:59+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 4231820,
+      "developer": "KONAMI、Evil Empire",
+      "publisher": "KONAMI",
+      "releaseDate": "2026 年 10 月 14 日",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 葡萄牙语 - 巴西, 俄语, 简体中文, 繁体中文, 日语, 韩语\n具有完全音频支持的语言",
+      "summary": "鲜红的诅咒，会是绝望还是希望？ 在悪魔城伝説 (Castlevania Dracula's Curse) 的23年之后，随着年轻的贝尔蒙特在巴黎冒险并成长。 KONAMI × Evil Empire × Motion Twin联手推出最新的探索型2D动作游戏。",
+      "description": "中世纪的巴黎，宣告末日来临的钟声回荡\n1499年法国首都巴黎遭到突如其来的魔物袭击。\n手持圣鞭「吸血鬼杀手」除掉德古拉的英雄特雷弗‧贝尔蒙特，其女儿Rose‧贝尔蒙特为了查明这场灾厄的元凶，开始在市街讨伐魔物并展开探索。\n渐渐被卷入潜藏幕后黑暗阴谋的Rose，究竟能否拯救巴黎呢。\n畅快的鞭击动作\n系列标志性的「鞭」使行动更加进化。\n在各个关卡纵横驰骋，为战斗和探索增添速度感与自由度。\n丰富多样的头目战与「塔罗奥秘系统」\n除了死神、美杜莎、Carmilla等系列传统头目之外，还将有以Joan of Arc为首、充满谜团的全新头目登场。\n击败的头目将被封印于Rose持有的神秘塔罗牌中，借助他们的「塔罗奥秘」之力，获得法术与特殊动作。\n以武器与魔导器自定义战斗风格\n7种类别的「武器」，以及在攻防中发挥各种效果的「魔导器」，可自定义Rose的装备配置。选择搭配通过探索找到的装备，以自己喜爱的风格进行战斗吧。\n既具「恶魔城」风格、却又焕然一新多样化的关卡\n在既有的哥特风格基础上，加入鲜明且精美的画面表现，塑造全新的世界观。\n继承［Castlevania」传统的要素也在各处出现。探索充满惊喜的关卡吧。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/4cf6d35e1d8c07fc552a59c970ed9af490ce75a5/ss_4cf6d35e1d8c07fc552a59c970ed9af490ce75a5.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6bb79c2cde71c05a1c941c7c12ed0a626b89ad98/ss_6bb79c2cde71c05a1c941c7c12ed0a626b89ad98.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/2d5f82625b0d0ba1df860913d0c2cd75c1dd9d7a/ss_2d5f82625b0d0ba1df860913d0c2cd75c1dd9d7a.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/392991c1fefd76454e9c73512504c211730fb134/ss_392991c1fefd76454e9c73512504c211730fb134.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/69ba6b9889cd57f09f553e607e51f75a5bbf8b92/ss_69ba6b9889cd57f09f553e607e51f75a5bbf8b92.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/5bc8346682072e53e759f919b6fac408787ddd2e/ss_5bc8346682072e53e759f919b6fac408787ddd2e.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6b415b89be320eac7232603e4edaab7b714fab30/ss_6b415b89be320eac7232603e4edaab7b714fab30.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/e62f706d169995ce7187934f2cf16cb07ef0b212/ss_e62f706d169995ce7187934f2cf16cb07ef0b212.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/f490df3ec40e1da76dc7177065eb2a17cc13cfe5/ss_f490df3ec40e1da76dc7177065eb2a17cc13cfe5.1920x1080.jpg?t=1796948938",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6e6734a1cb72bfb4f1983fe4b07c5c95aa999b86/ss_6e6734a1cb72bfb4f1983fe4b07c5c95aa999b86.1920x1080.jpg?t=1796948938"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows11",
+          "处理器: Intel Core i5 8400",
+          "内存: 16 GB RAM",
+          "显卡: nVidia Geforce GTX1650",
+          "DirectX 版本: 11",
+          "存储空间: 需要 10 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows11",
+          "处理器: Intel Core i5 10400",
+          "内存: 16 GB RAM",
+          "显卡: nVidia Geforce RTX3060",
+          "DirectX 版本: 11",
+          "存储空间: 需要 10 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 128,
+        "initial": 128,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 6367,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 86
+      },
+      "storeUrl": "https://store.steampowered.com/app/4231820/",
+      "fetchedAt": "2026-12-13T23:25:05.784Z"
+    }
   }
 ]
