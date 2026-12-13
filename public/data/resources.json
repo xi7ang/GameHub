@@ -96340,7 +96340,7 @@
     "pwd": "gov1",
     "size": "693MB",
     "sizeBytes": 726708530,
-    "cover": "",
+    "cover": "/covers/3008740.webp",
     "steamAppID": 3008740,
     "desc": "林间暖巢 Winter Burrow 是一款温馨的森林生存游戏。探索、收集资源、制作工具、编织温暖的毛衣、烘焙馅饼，并与当地居民见面！ 温馨的家 在 Winter Burrow 中，你扮演一只从大城市回来的小鼠，发现自己儿时的家园已经破败不堪。更糟糕的是，原本应该照看它的姨妈失踪了。修复你破败的儿时洞穴，使其恢复往日的辉煌，这样你就可以在壁炉前放松身心。 探索冰封荒野 勇敢面对恶劣天气，走进冰冻的荒野，为自己和新家收集必需的资源。小心昆虫野生动物，并记住没有人能独自生存；找到新的朋友，扩展你的生存手册，解开姨妈失踪的谜团。 舒适易于接近的生存 林间暖巢 Winter Burrow 是一款可以按照自己节奏玩的生存游戏。自定义你的角色，装饰你的洞穴，并选择适合你游戏风格的道路。这个故事由你来书写。",
     "status": "active",
@@ -96416,7 +96416,7 @@
   {
     "id": "strategy-202612-0004",
     "title": "战锤幸存者 戰鎚倖存者/Warhammer Survivors   v3.0.1   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Warhammer Survivors",
     "category": "strategy",
     "tags": [],
     "platform": "quark",
@@ -96424,19 +96424,76 @@
     "pwd": "QjMl",
     "size": "487.3MB",
     "sizeBytes": 510920415,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/3669620.webp",
+    "steamAppID": 3669620,
     "desc": "",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-12T23:14:55+08:00",
     "updatedAt": "2026-12-12T23:14:55+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 3669620,
+      "developer": "Auroch Digital",
+      "publisher": "Auroch Digital",
+      "releaseDate": "2026 年 11 月 10 日",
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "角色扮演"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文, 土耳其语, 乌克兰语",
+      "summary": "《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战锤：西格玛时代》宇宙的角色供你选择，尽情消灭那些捍卫死亡与毁灭的敌人吧。",
+      "description": "Auroch Digital（《Warhammer 40,000: Boltgun》开发者）与战锤世界和 poncle（《Vampire Survivors - 吸血鬼幸存者》开发者）联手，在第41千年与凡世诸域中注入逆弹幕射击和幸存者类游戏玩法，定会让玩家欲罢不能。\n执起武器，成为战锤世界的勇士，击退敌人，沉浸体验这款精心打造的像素游戏。\n- 暗黑世界中的狂热逆弹幕射击幸存者玩法。\n- 超过40位来自《战锤40,000》和《战锤：西格玛时代》宇宙的标志性角色可供选择，甚至包括《Warhammer 40,000: Boltgun》的马鲁姆·凯多！\n- 在残酷黑暗的第41个千年和凡世诸域中，畅玩多种模式及关卡。\n- 存有75+款武器的军械库，如爆弹枪、阿斯塔特链锯剑和旋风斧，以及其貌不扬的努恩油等彩蛋。\n- 直面最强大的怪物，包括臃肿得令人作呕的大不净者。面对极其强大的首领，就连吸血鬼幸存者类游戏的老玩家也会觉得难以战胜！\n- 大量被动技能和强化道具，助你对抗骇人军团。\n- 待你揭开的秘密和收集的收藏品！\n- ……以及更多精彩内容！\n选择你的宇宙，成为帝国传奇或秩序勇士，在阿克夏广袤的灰烬平原，或是废弃太空残骸幽闭的走廊中，展开激烈对决。每一关都是全新的杀戮竞技场，拥有独特的敌军阵营……以及等待揭开的秘密。\n超过40位来自《战锤40,000》和《战锤：西格玛时代》宇宙的英雄任你选择。你可以扮演传奇政委塞巴斯蒂安·亚瑞克，雷霆铸造的雷铸神兵妮芙·黑爪，以及众多著名角色。每名角色都拥有独一无二的武器和初始数值，玩法各不相同。\n挥舞取自遥远未来和凡世诸域军械库的标志性武器。用链锯剑切除泰伦虫族的内脏，或用连发不止的爆弹枪粉碎敌人……要是都不管用的话，那就把它们浸入Warhammer Paints Nuln Oil里看看会怎么着吧。\n混合搭配武器与强化道具，进化成毁灭性的新武器，创造清屏式弹幕，掀起刀剑风暴与魔法狂潮。\n歼灭那些步伐矫健、目光锐利的斯卡文鼠人和它们那被次元石腐化的可憎大军，或坚守阵地，抵抗贪婪的泰伦虫族和无数骇人的异形生物。\n坚持得足够久，你就会遇到体型巨大、足以占满整个屏幕的首领，例如强大凶残的盖世骨·萨拉卡，以及大角鼠先知维兹克·斯考尔。他们才是最致命的威胁，你需要选择合适的勇士和装备才能制胜！\n在无尽的战争中，死亡并不是勇士的终点。面对一波又一波来袭的敌人，你需要尽可能坚持下去，同时收集金币来不断强化自身，以面对未来回合中的劲敌。在战场上，你还能找到战锤漆罐，用以解锁更多角色形态和秘密。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/c6e36d81430debe41144ee7a29851b72e393efd2/ss_c6e36d81430debe41144ee7a29851b72e393efd2.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/d952a4205d73e6f5e98439fd93b9519cba128c74/ss_d952a4205d73e6f5e98439fd93b9519cba128c74.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/1712fd2c139929929c544c6728d962e27707b05f/ss_1712fd2c139929929c544c6728d962e27707b05f.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/1b4085d794f4db6548623cab527c4bedcf427a2d/ss_1b4085d794f4db6548623cab527c4bedcf427a2d.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/c79b8fedef3332d01f8cefcb3d75f6858829092b/ss_c79b8fedef3332d01f8cefcb3d75f6858829092b.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/08eaded8ec450f3e6c1e053673dc55293fe79c2f/ss_08eaded8ec450f3e6c1e053673dc55293fe79c2f.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/530db0d469982f4d9d85af6d53780dbdca0ffb5a/ss_530db0d469982f4d9d85af6d53780dbdca0ffb5a.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/e924789f2e3160038d7f5836310bae8b0b05436f/ss_e924789f2e3160038d7f5836310bae8b0b05436f.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/c948bd619d3d4b548970a38cff48cccf28cd11b8/ss_c948bd619d3d4b548970a38cff48cccf28cd11b8.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/4bcc5e61ad9571bc010925f689ca5d02fefbdb6c/ss_4bcc5e61ad9571bc010925f689ca5d02fefbdb6c.1920x1080.jpg?t=1796813248",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/f1177bc55693c2cba26b506a2e4c65b46dd39836/ss_f1177bc55693c2cba26b506a2e4c65b46dd39836.1920x1080.jpg?t=1796813248"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 Home 64-Bit",
+          "处理器: Dual Core 2.4 Ghz x86-64",
+          "内存: 4 GB RAM",
+          "显卡: GTX 750 or equivalent graphics card",
+          "存储空间: 需要 5 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 33,
+        "initial": 33,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 4087,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 81
+      },
+      "storeUrl": "https://store.steampowered.com/app/3669620/",
+      "fetchedAt": "2026-12-12T23:59:43.422Z"
+    }
   },
   {
     "id": "other-202612-0019",
     "title": "小面包店|小小面包店/Tiny Bakery    v1.1.0   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Tiny Bakery",
     "category": "other",
     "tags": [],
     "platform": "quark",
@@ -96444,34 +96501,161 @@
     "pwd": "t4JH",
     "size": "1011.6MB",
     "sizeBytes": 1060731122,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/3951340.webp",
+    "steamAppID": 3951340,
     "desc": "",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-12T23:21:15+08:00",
     "updatedAt": "2026-12-12T23:21:15+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 3951340,
+      "developer": "Bubbly Games",
+      "publisher": "Bubbly Games",
+      "releaseDate": "2026 年 9 月 8 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 韩语, 葡萄牙语 - 巴西, 俄语, 简体中文, 乌克兰语, 菲律宾语\n具有完全音频支持的语言",
+      "summary": "经营一家小小面包店，招待爱吃甜食的史莱姆顾客们！随着口味偏好变化，适应天气、季节与节日的更迭。解锁新食谱，迎接新客人，每晚为第二天做好准备。",
+      "description": "",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/f2faf23e3800b6d1da3345744a8c1fd2da93ee16/ss_f2faf23e3800b6d1da3345744a8c1fd2da93ee16.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/fdaafbb96785554f8e25b49369c00e2f912a8fb1/ss_fdaafbb96785554f8e25b49369c00e2f912a8fb1.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/cc05a55e6cf2a46f800b8f7eb283a0e2d6d525ea/ss_cc05a55e6cf2a46f800b8f7eb283a0e2d6d525ea.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/70ebe040e782d9bd886323edd09c26cf3ca4ecfa/ss_70ebe040e782d9bd886323edd09c26cf3ca4ecfa.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/eae209bd6d53fc03cb09244b7a2b2f13f5ad632f/ss_eae209bd6d53fc03cb09244b7a2b2f13f5ad632f.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/fe64f453621e8494de27f33a6f20234e944dab66/ss_fe64f453621e8494de27f33a6f20234e944dab66.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/09ec489b8562e75bece1095b5d42fc83e570c2d7/ss_09ec489b8562e75bece1095b5d42fc83e570c2d7.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/791bfdf45e8bcab88d0db81a02cb47fdf437e4a4/ss_791bfdf45e8bcab88d0db81a02cb47fdf437e4a4.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/fd9eb74a028abeb93bbd169f1f65fec678c77cf6/ss_fd9eb74a028abeb93bbd169f1f65fec678c77cf6.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/b5b6b085bb689ad3050cd6ef3f8a945a1a871f98/ss_b5b6b085bb689ad3050cd6ef3f8a945a1a871f98.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/5f13ad5981ba9dcab66a2052b764c6cd4bb591bc/ss_5f13ad5981ba9dcab66a2052b764c6cd4bb591bc.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/8ae9989e5c0d9318bf8af218559d9cd34be16053/ss_8ae9989e5c0d9318bf8af218559d9cd34be16053.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/0639b83b259a7a571736144a84a111ce6cbb63dd/ss_0639b83b259a7a571736144a84a111ce6cbb63dd.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/b39d8ee4ce1bc5fc044c323a5ba30198675ca5d7/ss_b39d8ee4ce1bc5fc044c323a5ba30198675ca5d7.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/275fbe5342acd7056676db223209ad35cbcab488/ss_275fbe5342acd7056676db223209ad35cbcab488.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/300a917ddd8cbe83300af15cd495baa9b39f7784/ss_300a917ddd8cbe83300af15cd495baa9b39f7784.1920x1080.jpg?t=1792430396",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951340/818f55c2f0c41119654d5f910f65c688db0150bb/ss_818f55c2f0c41119654d5f910f65c688db0150bb.1920x1080.jpg?t=1792430396"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 (64-bit)",
+          "处理器: Intel Core i5",
+          "显卡: GeForce GTX 980",
+          "存储空间: 需要 8 GB 可用空间"
+        ],
+        "recommended": []
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 42,
+        "initial": 42,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 91,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 87
+      },
+      "storeUrl": "https://store.steampowered.com/app/3951340/",
+      "fetchedAt": "2026-12-12T23:59:47.965Z"
+    }
   },
   {
     "id": "simulation-202612-0012",
     "title": "民宿主理人模拟器/Dearbnb   v0.5.0   免安装中文版",
-    "enTitle": "",
-    "category": "simulation",
+    "enTitle": "Dearbnb",
+    "category": "casual",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/348309e86da6?pwd=6F2j",
     "pwd": "6F2j",
     "size": "497.3MB",
     "sizeBytes": 521463864,
-    "cover": "",
-    "steamAppID": null,
+    "cover": "/covers/4338180.webp",
+    "steamAppID": 4338180,
     "desc": "",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-12T23:27:38+08:00",
     "updatedAt": "2026-12-12T23:27:38+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4338180,
+      "developer": "Gameshaft Studio",
+      "publisher": "GrabTheGames、Gamersky Games",
+      "releaseDate": "2026 年 10 月 21 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "抢先体验"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 简体中文, 葡萄牙语 - 巴西, 日语, 韩语, 波兰语, 葡萄牙语 - 葡萄牙, 俄语, 土耳其语, 乌克兰语, 繁体中文, 西班牙语 - 拉丁美洲, 匈牙利语, 罗马尼亚语, 泰语, 越南语, 捷克语",
+      "summary": "准备好开启悠闲惬意的民宿主理人生活了吗？自由搭配家具，布置理想民宿，围观房客的生活趣事；合理定价、平衡收支，把经营所得投入新房，还能把版图扩张到餐厅与主题公园，解锁更多乐趣。在轻松舒适的节奏中，打造属于你的理想生活！",
+      "description": "想要有格调的怀旧风，还是温柔治愈的奶油风？墙面、地板、家具、装饰，统统由你自由搭配。你的设计既决定小屋的模样，也会影响房屋价值。让好设计带来好生意，把普通房间打造成让房客心动的民宿，并随着经营发展，逐步解锁更多高级房型。\n设定价格，开门迎客，观察房客如何使用你亲手布置的空间：休息、工作，偶尔做出让人忍不住多看两眼的举动。观察他们的日常，也是经营的乐趣。看热闹之余，别忘了退房后打扫房间、处理修缮，布置时的巧思、入住后的维护，都关系着房租价格，也考验着主理人的经营本领。\n每一笔营收，都是你扩大版图的基石。是将利润立刻投入高溢价家具提升单房收益，还是精打细算积攒资金解锁新产线？你需要灵活权衡定价策略与运维成本，在现金流管理中找到最优解。根据手头资金安排发展节奏，享受稳步累积财富的成就感。\n随着经营规模扩张，你的版图将不再局限于民宿本身，还会逐步解锁并经营咖啡馆、电影院，甚至主题乐园。尝试不同场所的空间布置与经营管理。升级设施、扩大接待规模、丰富收入来源，在多项生意之间规划投入。看着街区人流如织，享受经营的成就感。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/4e0b069a8a5f4db7924afb631311fdec247e962f/ss_4e0b069a8a5f4db7924afb631311fdec247e962f.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/f8305387dfc738bc3e6be339c6cd21d329b777bd/ss_f8305387dfc738bc3e6be339c6cd21d329b777bd.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/2e6b1d6c2516c60a7a59127d5eb437fe636cde3f/ss_2e6b1d6c2516c60a7a59127d5eb437fe636cde3f.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/599cd64ec246061a25f3b2a9bfe9fd9d020682d9/ss_599cd64ec246061a25f3b2a9bfe9fd9d020682d9.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/1344f4e1c52d79dd23417f182dd3110932fc0492/ss_1344f4e1c52d79dd23417f182dd3110932fc0492.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/aa1e91f83935feba480bddf7cb5a0f3f9b6829b8/ss_aa1e91f83935feba480bddf7cb5a0f3f9b6829b8.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/14c90d0a41a2af55073bb78483cc3d9db3adb70e/ss_14c90d0a41a2af55073bb78483cc3d9db3adb70e.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/35f3d1232ad2dcfd95405223b54806f0c0f7c417/ss_35f3d1232ad2dcfd95405223b54806f0c0f7c417.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/2ae736cb6d654a7b7be4897c9bb5b749e77f796a/ss_2ae736cb6d654a7b7be4897c9bb5b749e77f796a.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/b58d570a68a97ff76e341a8ecc09f9116f83f325/ss_b58d570a68a97ff76e341a8ecc09f9116f83f325.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/6aec6a5831720147add289bc4d48ac21aef7e3c3/ss_6aec6a5831720147add289bc4d48ac21aef7e3c3.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/891738e4f21ec1c07d466ee9d6464d3f303d0fbc/ss_891738e4f21ec1c07d466ee9d6464d3f303d0fbc.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/ee5bbd018daebccd9f752e6f0eafa349abd51fef/ss_ee5bbd018daebccd9f752e6f0eafa349abd51fef.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/68c00ca9a12dc00da5c37248a0a301425a8e886f/ss_68c00ca9a12dc00da5c37248a0a301425a8e886f.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/7f15f462e9f9b99b3221a8d05ecd57915e2d3513/ss_7f15f462e9f9b99b3221a8d05ecd57915e2d3513.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/96e0341d5e12c6928404dc1b0ac5b79a7638d0dd/ss_96e0341d5e12c6928404dc1b0ac5b79a7638d0dd.1920x1080.jpg?t=1796917551",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338180/ac71e4fc0eb1e2f7be6155d5d1b199c56298aae4/ss_ac71e4fc0eb1e2f7be6155d5d1b199c56298aae4.1920x1080.jpg?t=1796917551"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows (64-bit) 10",
+          "处理器: Intel Core i5-4590 / AMD Ryzen 3 1200 (4 cores, ~3.0 GHz)",
+          "内存: 8  GB RAM",
+          "显卡: NVIDIA GeForce GTX 1050 Ti / AMD Radeon RX 570 (4 GB VRAM)",
+          "DirectX 版本: 11",
+          "存储空间: 需要 4 GB 可用空间",
+          "附注事项: Requires a 64-bit processor and operating system. Low graphics preset"
+        ],
+        "recommended": [
+          "操作系统: Windows (64-bit) 10-11",
+          "处理器: Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cores)",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1660 Super / AMD Radeon RX 5600 XT (6 GB VRAM)",
+          "DirectX 版本: 12",
+          "存储空间: 需要 4 GB 可用空间",
+          "附注事项: High graphics preset at 1080p."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 32.2,
+        "initial": 46,
+        "discountPercent": 30
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 213,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 80
+      },
+      "storeUrl": "https://store.steampowered.com/app/4338180/",
+      "fetchedAt": "2026-12-12T23:59:52.425Z"
+    }
   },
   {
     "id": "visual-novel-202612-0003",
