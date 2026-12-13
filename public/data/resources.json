@@ -96738,7 +96738,7 @@
     "pwd": "Baeg",
     "size": "193.9GB",
     "sizeBytes": 208197938660,
-    "cover": "",
+    "cover": "/covers/u2a76795455e7.webp",
     "steamAppID": null,
     "desc": "🌴莱昂纳达州罪恶都市，露西亚和男主在开放世界里飙车漫游，夜晚街区细节拉满。这版配VODKA v0.7.0中文启动器，目前移植圈里评价最高的一档，作者把运行库全整合进去了，省得自己一个个补。旧存档也能接着用，把原启动器存档目录下的0009000000000001整个文件夹复制到新目录下就能读，两边目录不同但存档互通，具体位置网盘里有txt说明。📥安装教程：1. 解压Xbox Series build v1.0.2.1文件夹里的游戏本体，解出来是GTA6.Xbox.v1.0.2.1-CYBERLEEK文件夹，约208GB。2. 把exe文件夹下的game_scarlett_master.exe复制到游戏根目录。3. 解压官方中文启动器VODKA文件夹里的vodka-win64.rar到你方便的位置。4. 运行vodka-launcher.exe，调好设置后启动游戏。",
     "status": "active",
