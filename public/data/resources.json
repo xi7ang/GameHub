@@ -96758,7 +96758,7 @@
     "pwd": "xBU1",
     "size": "4.3GB",
     "sizeBytes": 4633944476,
-    "cover": "",
+    "cover": "/covers/686060.webp",
     "steamAppID": 686060,
     "desc": "",
     "status": "active",
@@ -96841,7 +96841,7 @@
     "pwd": "y1rk",
     "size": "91GB",
     "sizeBytes": 97686494239,
-    "cover": "",
+    "cover": "/covers/1203620.webp",
     "steamAppID": 1203620,
     "desc": "",
     "status": "active",
@@ -96936,7 +96936,7 @@
     "pwd": "bQVO",
     "size": "6.5GB",
     "sizeBytes": 6964034275,
-    "cover": "",
+    "cover": "/covers/4231820.webp",
     "steamAppID": 4231820,
     "desc": "更新内容 查看所有更新 关于改进和错误修复的通知（版本 1.1.5） ▼ 改进 / 规格变更 调整了布劳纳的仁慈之行的部分解锁要求。 调整了法术机制，使其仅在成功施放时才会消耗法力值。 在自定义模式中新增了“慢动作模式”，允许玩家随时降低游戏速度。 在自定义模式中新增了一个选项，用于调整带有时间限制的机关的时间设置。 新增了一项功能，允许玩家在地图上选择生命之镜（存档室），并在传送解锁后查看其传送目的地。 缩短了玩家从生命之镜传送所需的下蹲时间。 调整了地图中已完成区域的颜色。 调整了玫瑰死亡或载入存档后的部分重置点位置。 ▼ Bug Fixes 修复了一个问题，该问题导致Rose在特定条件下无法受到伤害。（例如：对敌人使用奥术鞭） 修复了一个问题，该问题导致Rose在特定条件下能够穿过地板和墙壁。 修复了一个问题，该问题导致玩家在向右投掷长矛时无法调整投掷角度。",
     "status": "active",
@@ -97009,7 +97009,7 @@
   {
     "id": "simulation-202612-0013",
     "title": "小猫咪大城市/ Little Kitty, Big City    v1.26.12.02   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Little Kitty, Big City",
     "category": "simulation",
     "tags": [],
     "platform": "quark",
@@ -97017,13 +97017,73 @@
     "pwd": "TmKl",
     "size": "645.7MB",
     "sizeBytes": 677112904,
-    "cover": "",
+    "cover": "/covers/1177980.webp",
     "steamAppID": 1177980,
     "desc": "更新内容 查看所有更新 12月4日更新 修复了阻止玩家访问工坊的错误 已修复部分用户后处理效果被禁用的问题 修复了耐力爪印计量表无法恢复的错误 游戏介绍 一场慵懒的猫咪午休，竟意外开启了一段奇妙冒险！ 作为一只走失的猫咪，你当然是选择……直奔回家（划掉）……立刻探索一下这个庞大的都市！ 游戏特色 扮演一只惟妙惟肖的小猫咪！ 探索一座充满惊喜的大城市！ 与个性鲜明的小动物们交朋友 成为一只猫咪恶霸，在城市里制造各种恶作剧 当然，你也可以选择做一只乖乖的可爱小猫 一大堆非常可爱的小帽子，仅仅欣赏这些帽子就可以开心一整天！ 在这个充满奇遇的开放世界里，你的首要任务是找到回家的路，不过等等，先让咪探索下这里…… 利用猫咪的灵活自由出入城市的每个角落，探索每一段奇遇！ 结识个性鲜明的动物朋友，聆听他们的秘密和趣事。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-13T23:40:59+08:00",
     "updatedAt": "2026-12-13T23:40:59+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 1177980,
+      "developer": "Double Dagger Studio",
+      "publisher": "Double Dagger Studio",
+      "releaseDate": "2024 年 5 月 9 日",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 西班牙语 - 西班牙, 日语, 葡萄牙语 - 巴西, 法语, 德语, 韩语, 简体中文, 繁体中文, 意大利语, 波兰语, 俄语, 土耳其语",
+      "summary": "扮演一只个性十足的好奇小猫，踏上寻找回家之路的大冒险！探索这座巨大的城市，结交各色的流浪动物朋友，戴上可爱的帽子装扮，顺便再制造一点小混乱...谁让搞怪捣蛋是我们猫咪的拿手好戏呢？",
+      "description": "一场慵懒的猫咪午休，竟意外开启了一段奇妙冒险！\n作为一只走失的猫咪，你当然是选择……直奔回家（划掉）……立刻探索一下这个庞大的都市！\n游戏特色\n扮演一只惟妙惟肖的小猫咪！\n探索一座充满惊喜的大城市！\n与个性鲜明的小动物们交朋友\n成为一只猫咪恶霸，在城市里制造各种恶作剧\n当然，你也可以选择做一只乖乖的可爱小猫\n一大堆非常可爱的小帽子，仅仅欣赏这些帽子就可以开心一整天！\n在这个充满奇遇的开放世界里，你的首要任务是找到回家的路，不过等等，先让咪探索下这里......\n利用猫咪的灵活自由出入城市的每个角落，探索每一段奇遇！\n结识个性鲜明的动物朋友，聆听他们的秘密和趣事。\n这些可爱的朋友们让今天的历险变得无比风趣和惬意~\n搜罗各式各样的特色装扮，为猫咪换上或可爱或恶搞的小帽子\n萝卜、熊猫、大苹果，最可爱的就是猫猫我！\n尽情释放猫咪的本性，享受恶作剧的乐趣：推个花盆，抢点东西，造出一些小动乱......\n用你的精彩搞怪告诉这座大城市：这里，猫咪来过！",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_0f62ae0c15b5fd371077f5a75136fb5cc45a0223.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_e9ac9ab1adeb12bd40060ef01f270eac4f57871a.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_7042220d0242ccef7ca03df9b6080fee96fe0711.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_dfd9510eba377873e210d71a5d4aea926bf397cd.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_aff36c905fc0f733ff0f843dc0431017ce1883c2.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_d6b6d36cd85897492c488f0ac2a614a046b7be62.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_22c5697409e37d8fd76decf574adf6b203d19b5f.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_7ad9bff3ac891e854d38593c6b9326e64338d30e.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_917a93b361c1b816c404a7e8785776bc41f9db2d.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_c233419924b60b7e0324871e2630081af563e8e0.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/ss_7808e6e3f899dd2b4fc21830a47ab55a607006e2.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/71a91ce6117b903b9bdcd35e535e41a47f0bb933/ss_71a91ce6117b903b9bdcd35e535e41a47f0bb933.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/782ddf06abcd04a3734e0f5d84a12232d7054848/ss_782ddf06abcd04a3734e0f5d84a12232d7054848.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/1bda652f6a7a0df127b288e584bdbc6a09385376/ss_1bda652f6a7a0df127b288e584bdbc6a09385376.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/3ba5dd1b59e2a775e1d9a34203c664fe18d4db70/ss_3ba5dd1b59e2a775e1d9a34203c664fe18d4db70.1920x1080.jpg?t=1791501392",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177980/a396daaf89b5b3c78e259162f13bf24642cbd195/ss_a396daaf89b5b3c78e259162f13bf24642cbd195.1920x1080.jpg?t=1791501392"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: WIN8-64 bit",
+          "处理器: Intel i5-760 (4*2800), AMD Phenom II",
+          "内存: 4 GB RAM",
+          "显卡: Nvidia GeForce GTX 650 / Radeon HD 7510",
+          "DirectX 版本: 11",
+          "存储空间: 需要 4 GB 可用空间"
+        ],
+        "recommended": []
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 66,
+        "initial": 66,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Overwhelmingly Positive",
+        "totalReviews": 6714,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 96
+      },
+      "storeUrl": "https://store.steampowered.com/app/1177980/",
+      "fetchedAt": "2026-12-13T23:59:42.526Z"
+    }
   }
 ]
