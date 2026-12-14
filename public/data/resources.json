@@ -97309,5 +97309,76 @@
       "storeUrl": "https://store.steampowered.com/app/5524170/",
       "fetchedAt": "2026-12-14T23:19:34.228Z"
     }
+  },
+  {
+    "id": "simulation-202612-0014",
+    "title": "电影院大亨/Cinema Tycoon    v0.14.0    免安装中文版",
+    "enTitle": "Cinema Tycoon",
+    "category": "simulation",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/3de16d70b626?pwd=sFJr",
+    "pwd": "sFJr",
+    "size": "157MB",
+    "sizeBytes": 164608893,
+    "cover": "",
+    "steamAppID": 5080410,
+    "desc": "打造你的影院帝国：从一家影院起步，把它发展成不断壮大的娱乐生意。在《Cinema Tycoon》中，你管理幕后的一切——从选片、排片到招聘员工、经营美食广场、为影院做广告，以及与竞争对手较量。 选择放映内容：通过购买不同影片的授权来建立你的电影库。决定哪些影片值得登上银幕时，要留意类型趋势、人气、评分与观众兴趣。电影不会永远受欢迎，更换片单是留住观众的重要一环。 管理放映与场次：布置放映厅，决定每部电影何时上映。根据可用座位、客户需求与当前片单规划排期。一个好的排期能让影厅全天保持忙碌，带来更多票房收入。 经营美食广场：门票不是唯一收入来源。为观众备好食物与饮料，确保供应能应付繁忙的日子。爆米花、饮料、糖果、披萨、玉米片等零食可以成为影院收入的重要部分。 招聘与培训员工：组建团队让影院运转，雇佣经理、放映员、收银员、餐饮人员等。培训员工提升能力，安排排班确保在需要时有合适的人手。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-14T23:26:13+08:00",
+    "updatedAt": "2026-12-14T23:26:13+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5080410,
+      "developer": "Bingonotblue",
+      "publisher": "Tycoon Managers",
+      "releaseDate": "2026 年 12 月 10 日",
+      "genres": [
+        "休闲",
+        "模拟"
+      ],
+      "languages": "英语, 德语, 匈牙利语, 波兰语, 意大利语, 西班牙语 - 西班牙, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 俄语, 西班牙语 - 拉丁美洲, 法语, 捷克语, 日语, 韩语, 罗马尼亚语, 简体中文, 泰语, 土耳其语, 乌克兰语, 越南语\n具有完全音频支持的语言",
+      "summary": "Build and manage your own cinema empire in Cinema Tycoon. License movies, plan screenings, hire and train staff, run the food court, launch marketing campaigns, compete with rival cinemas, expand to new locations, and grow your reputation on the way to becoming the best cinema owner in the world.",
+      "description": "Build Your Own Cinema Empire\nStart with a single cinema and turn it into a growing entertainment business.\nIn Cinema Tycoon, you manage everything behind the scenes — from choosing movies and setting showtimes to hiring staff, running the food court, advertising your cinema, and competing with rival companies.\nChoose What to Show\nBuild your movie library by purchasing licenses for different films.\nKeep an eye on genre trends, popularity, ratings, and audience interest when deciding what deserves a place on your screens. Movies won't stay popular forever, so changing your lineup is an important part of keeping visitors interested.\nManage Screenings and Showtimes\nSet up your screening rooms and decide when each movie should play.\nPlan your schedule around available seats, customer demand, and your current movie selection. A good schedule can keep your rooms busy throughout the day and bring in more ticket revenue.\nRun the Food Court\nTickets aren't your only source of income.\nStock food and drinks for your visitors and make sure you have enough supplies to handle busy days. Popcorn, drinks, candy, pizza, nachos and other snacks can become an important part of your cinema's earnings.\nHire and Train Your Staff\nBuild a team to keep the cinema running.\nHire managers, projectionists, cashiers, food workers and other employees. Train your staff to improve their abilities and organize schedules so you have the right people working when you need them.\nWages and training cost money, so expanding your team too quickly can become expensive.\nPromote Your Cinema\nSpend part of your budget on marketing to attract more visitors.\nChoose between billboards, radio, social media, influencers, email campaigns and larger promotional events. You can even host a movie premiere to give your cinema a major boost.\nDifferent campaigns have different costs and results, so decide how much you're willing to spend to increase your popularity.\nCompete With Rival Cinemas\nYou're not the only cinema company trying to dominate the market.\nFollow competing studios, compare box office results and watch the market leaderboard. Your choice of movies, marketing and upgrades can change your position against the competition.\nExpand Your Business\nAs your reputation and finances improve, you can acquire additional cinemas and grow beyond your starting location.\nMore cinemas mean more screening rooms, more customers and more income — but also a much larger business to manage.\nBuild your reputation, increase your market share and work toward major goals such as hosting a movie premiere, owning multiple cinemas and winning Cinema of the Year.\nPick the movies, fill the seats, beat the competition and build your cinema empire.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080410/0b3e6e885a5778287b7105ec319e88b2b219a53f/ss_0b3e6e885a5778287b7105ec319e88b2b219a53f.1920x1080.jpg?t=1797262456",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080410/bf84631de47ea18e94c862df8c942f0aef5f48d9/ss_bf84631de47ea18e94c862df8c942f0aef5f48d9.1920x1080.jpg?t=1797262456",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080410/6d7bdd44ce21737363880657d94af414ea748576/ss_6d7bdd44ce21737363880657d94af414ea748576.1920x1080.jpg?t=1797262456",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080410/f98692e0687c9fe244ed7b7239fa1b97ced14627/ss_f98692e0687c9fe244ed7b7239fa1b97ced14627.1920x1080.jpg?t=1797262456",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080410/34b5aa1ab2067dfcff87f039511114c035e00a74/ss_34b5aa1ab2067dfcff87f039511114c035e00a74.1920x1080.jpg?t=1797262456"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 64-bit (or macOS 10.15+ / Ubuntu 18.04+)",
+          "处理器:  Dual-core 2.0 GHz",
+          "内存: 4 GB RAM",
+          "显卡:  Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
+          "存储空间: 需要 500 MB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: Windows 10/11 64-bit",
+          "处理器: Quad-core 2.5 GHz",
+          "内存: 4 GB RAM",
+          "显卡:  Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 15,
+        "initial": 15,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 19,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 84
+      },
+      "storeUrl": "https://store.steampowered.com/app/5080410/",
+      "fetchedAt": "2026-12-14T23:26:20.214Z"
+    }
   }
 ]
