@@ -97474,7 +97474,7 @@
     "id": "shooter-202612-0007",
     "title": "空战奇兵8 希孚之翼-虚拟机版 /ACE COMBAT 8 WINGS OF THEVE     v1.02.000(Build.26581806)    免安装中文版",
     "enTitle": "ACE COMBAT 8: WINGS OF THEVE",
-    "category": "shooter",
+    "category": "action",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/c6724e355794?pwd=MWyS",
@@ -97728,41 +97728,149 @@
   {
     "id": "casual-202612-0005",
     "title": "午夜实验室/Night Lab   Build.27361287   免安装中文版",
-    "enTitle": "",
-    "category": "casual",
+    "enTitle": "Night Lab",
+    "category": "simulation",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/f1171ba327a6?pwd=0LUj",
     "pwd": "0LUj",
     "size": "2.5GB",
     "sizeBytes": 2663951735,
-    "cover": "",
+    "cover": "/covers/5541730.webp",
     "steamAppID": 5541730,
     "desc": "更新内容 查看所有更新 NIGHT LAB 1.4.3：旧设备回归 旧设备 之前的1.4版本设备又恢复了旧型号、大面板和一键操作。胶囊站保持其1.4版本的形态。 分析仪回归机架形式，配有等待试管的机架。当存档加载时，1.4版本存档留在转盘上的试管会被移至该机架。 小型滑动打印机重新放置在ESR、手动PT、血库、血型、显微镜和微生物学工作台上。 手动PT、血型和潜血现在可以放在一张60厘米的桌子上。您存档中已有的工作台将在加载时切换到小桌子。 潜血有了新的工作台型号。在血型工作台上，您现在可以看到每一滴血液和试剂被放置的过程。 设备屏幕更清晰，计时器也更容易看清。条形码标签的文字更大，并配有彩色条带。 五个新工作站 快速链球菌检测、血气分析、生物安全柜、血培养和脑脊液细胞计数现在都像旧设备一样：采用大侧板的近景视图，以及一步到位的按键操作。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-15T23:37:59+08:00",
     "updatedAt": "2026-12-15T23:37:59+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5541730,
+      "developer": "Skymonq",
+      "publisher": "Skymonq",
+      "releaseDate": "2026 年 12 月 2 日",
+      "genres": [
+        "模拟"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 保加利亚语, 捷克语, 丹麦语, 荷兰语, 芬兰语, 希腊语, 匈牙利语, 印度尼西亚语, 日语, 韩语, 马来语, 挪威语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 罗马尼亚语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 瑞典语, 泰语, 繁体中文, 土耳其语, 乌克兰语, 越南语",
+      "summary": "亲手打理医院的夜班实验室。打开每个样本胶囊，给试管贴标签，启动离心机，每份结果都核对过再盖章。添置仪器和桌面摆件，粉刷墙壁，或者叫上朋友一起值班。",
+      "description": "打开顺着气动管道送上来的样本胶囊，看一眼申请单。配平转子，把血样离心；试纸条往尿里一蘸，逐格对照比色卡；转动调焦旋钮，直到显微镜下的玻片变清晰。量一量药敏平板上的透明抑菌圈，给急诊做交叉配血，最后在报告单上盖 NORMAL 或 ABNORMAL 章。楼上的病房，每一份结果都有人在等。\n每个工作台想放哪就放哪，屋里挤了再挪就是。刷墙，换地板颜色，挂几张海报。在平板上订些桌面摆件和鲜花，摆在分析仪旁边；或者干脆让台面空着。实验室是你的。\n实验室平板上有一条缓缓旋转的双螺旋，升级项就长在上面。每一级横档都是成对的：一条链上是更快的仪器，另一条链上是跟得上它的台面工具。两边都买齐，这一级就闭合了。螺旋的每一段对应一类工作台，从尿液、粪便到血液学、组织和分子检测，随着夜班一个个过去，自下而上慢慢填满。东西一付完钱就能用。\n用实验室里的对讲机，叫朋友来一起值班。对方会通过 Steam 收到加入邀请，不管是在主菜单还是游戏里，都能直接走进你的实验室，夜班照常继续。一个人离心试管，另一个人看报告单、接电话；工作台谁在用就归谁。活多的夜班，四只手干起来快多了。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/575dd3c5a63cb9b320f1139917f66b0870b19149/ss_575dd3c5a63cb9b320f1139917f66b0870b19149.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/32c0ece9c7bb1fe67097480f3409961f7e55c6e8/ss_32c0ece9c7bb1fe67097480f3409961f7e55c6e8.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/8e55d44e5717caed22284eff6fc16efbd951bbf6/ss_8e55d44e5717caed22284eff6fc16efbd951bbf6.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/c70f0903330921a5349eb5c7c03f59174f19e096/ss_c70f0903330921a5349eb5c7c03f59174f19e096.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/881539f5cacc2f0f52452a63729084a01a393ac1/ss_881539f5cacc2f0f52452a63729084a01a393ac1.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/91e96df9c3854c3f900faafa33241887eff807da/ss_91e96df9c3854c3f900faafa33241887eff807da.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/da1130a674cf385db4761bf761e1ee617f5fdd29/ss_da1130a674cf385db4761bf761e1ee617f5fdd29.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/fe737fb4ab5f8636de51ef2435f173c525c31c57/ss_fe737fb4ab5f8636de51ef2435f173c525c31c57.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/995fccfbd98f3a037057b255a3ded3248cf2a8b2/ss_995fccfbd98f3a037057b255a3ded3248cf2a8b2.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/1a20e4a6fe1eb61245382e850a2866640975291b/ss_1a20e4a6fe1eb61245382e850a2866640975291b.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/32d9cbafbc8534a86694ed5b93f89e5fb6f8ff79/ss_32d9cbafbc8534a86694ed5b93f89e5fb6f8ff79.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/9d56540b37028df56414ffe5f79bfee05bfeb36d/ss_9d56540b37028df56414ffe5f79bfee05bfeb36d.1920x1080.jpg?t=1796325014",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/32cb74907d2ef339a416bbbf00f053a02a5e7e14/ss_32cb74907d2ef339a416bbbf00f053a02a5e7e14.1920x1080.jpg?t=1796325014"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统:  Windows 10 64 位（1909 或更高版本）/ Windows 11",
+          "处理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
+          "内存: 4096 MB RAM",
+          "显卡:  NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 580 8 GB",
+          "存储空间: 需要 4 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 / 11 64 位",
+          "处理器:  Intel Core i5-10400 / AMD Ryzen 5 3600",
+          "内存: 8192 MB RAM",
+          "显卡: NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600",
+          "存储空间: 需要 6 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 35,
+        "initial": 35,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 139,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 92
+      },
+      "storeUrl": "https://store.steampowered.com/app/5541730/",
+      "fetchedAt": "2026-12-15T23:58:48.916Z"
+    }
   },
   {
     "id": "simulation-202612-0016",
     "title": "导师模拟器：桌面实验室 /Professor Simulator    v1.2.5    免安装中文版",
-    "enTitle": "",
-    "category": "simulation",
+    "enTitle": "Professor Simulator: Desktop Lab",
+    "category": "casual",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/70e6bd1395ae?pwd=CxRZ",
     "pwd": "CxRZ",
     "size": "72.9MB",
     "sizeBytes": 76464025,
-    "cover": "",
+    "cover": "/covers/3894790.webp",
     "steamAppID": 3894790,
     "desc": "更新内容 查看所有更新 更新通知 v1.2.5 修复了会议奖励图标显示不正确的问题。 修复了联合训练期间学生头像无法正常加载的问题。 修复了游戏最小化后会议论文弹出窗口显示不正确的问题。 游戏介绍 请注意：《导师模拟器》是一款半挂机模拟经营游戏，而不是需要玩家全程集中注意力、持续操作的传统经营游戏。游戏设计上适合以小窗口形式放在屏幕一角运行，你可以一边工作、学习或做其他事情，一边偶尔回来查看和管理研究室。 如果你期待的是全屏沉浸式、高操作频率的经营游戏，本作可能并不适合你。 这是一款不会打扰你工作、实验或写论文的挂机放置类游戏。 它只占据屏幕的一小角，悄悄运行，默默陪伴。 在游戏中，你将化身为一位初入职场的青年讲师，从一间简陋的小实验室开始，招募学生、开展项目、发表论文、购置设备、制定规则，并一步步晋升职称，最终成为真正的学术大牛。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-15T23:54:19+08:00",
     "updatedAt": "2026-12-15T23:54:19+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 3894790,
+      "developer": "HCL",
+      "publisher": "HCL",
+      "releaseDate": "2026 年 6 月 7 日",
+      "genres": [
+        "休闲"
+      ],
+      "languages": "英语, 简体中文, 日语, 韩语, 繁体中文",
+      "summary": "《导师模拟器：桌面实验室》是一款科研主题的半挂机桌面模拟游戏。把实验室放在屏幕一角，陪伴你工作、学习或休息。招收硕士与博士生，申请项目、发表论文、添置设备，观察像素学生认真研究、交流生活和偶尔摸鱼，一步步建设属于自己的科研团队。",
+      "description": "关注我们：\n官方QQ交流群：1038917009\n全平台同名，小红书、小黑盒、抖音、b站请搜索 “导师模拟器”\n这是一款不会打扰你工作、实验或写论文的挂机放置类游戏。\n它只占据屏幕的一小角，悄悄运行，默默陪伴。\n在游戏中，你将化身为一位初入职场的青年讲师，从一间简陋的小实验室开始，招募学生、开展项目、发表论文、购置设备、制定规则，并一步步晋升职称，最终成为真正的学术大牛。\n这一路或许辛酸，或许离谱，但至少——\n你终于可以当导师了。\n面试学生\n从零开始，你需要亲自面试硕士和博士生，挑选最合适的学生加入团队。\n不同学生拥有不同的能力、性格与成长潜力。有的人天赋异禀，有的人勤勤恳恳，也有人看起来很有前途，实际上只是在等待一个合适的摸鱼机会。\n随着职称提升，你的实验室规模也会逐渐扩大，可以招募更多学生，组建更加庞大的科研队伍。\n管理科研团队\n学生偶尔会“摸鱼”，你需要定期巡查，点击查看他们的状态，激发主动性与科研热情，提升科研能力，同时有效减少偷偷“划水”的次数。\n你可以观察学生的状态、能力成长、压力变化与人际关系，在合适的时候给予培养、安排任务，或者让他们在学术道路上继续接受现实的锤炼。\n如果某位学生长期成果寥寥、毫无进展……你也有权果断出手——不予毕业，让他感受现实的“科研铁拳”。\n当然，当晋升到更高职称后，你的管理手段将更加丰富。实验室规则系统允许你调整补助、署名规则与毕业要求，打造一个宽松、严格，或者充满压迫感的科研环境。\n开展项目，发表论文\n科研当然不能只靠热情，还要靠项目和成果。\n带领学生开展不同类型的研究项目，积累创新点、工作量和写作水平。当成果成熟时，记得及时撰写论文并投稿至期刊。\n成果质量越高，越有机会被高影响力的期刊接受。但投稿从来不是一件完全可控的事情——即使你做得很好，也未必能逃过审稿人的命运安排。\n你需要带领学生完成不同阶段的研究任务，在返修、拒稿和发表之间反复横跳，最终积累属于自己的学术影响力。\n购置和升级实验器材\n通过购置与升级实验设备，显著提升团队的科研效率。\n不同设备会影响创新点、工作量、写作水平等科研产出。你可以根据当前项目需求，逐步添置实验仪器、日常设施与装饰物，将最初简陋的小实验室，一步步打造成高端、智能，甚至有点离谱的现代化科研平台。\n同时别忘了添置一些娱乐与生活设施，以缓解学生们日积月累的压力，预防抑郁指数飙升。\n升级职称\n随着影响力的提升，你也将逐步晋升职称。\n从讲师开始，一路成长为副教授、教授，乃至更高等级的学术领头羊。导师职称总共有 9 个等级，实验室规模、可招募学生数量和可参与项目也会随之提升。\n教授不是终点，只是更大的开始。\n申请荣誉头衔\n在经营实验室的过程中，你还可以申请各种荣誉头衔。\n无论你是高产论文机器、学生培养大师、会议达人，还是某种意义上的“延毕制造者”，都可以通过不同条件解锁属于自己的头衔。\n成为更出色，也更有特色的学术领头羊吧！\n制定实验室规则\n作为导师，你不仅要管项目，也要管制度。\n正式版中，你可以调整实验室的补助档位、署名规则和毕业要求。是给学生丰厚补助，还是让他们自力更生？是宽松毕业，还是地狱难度？是允许办公室恋爱，还是严令禁止？\n你的实验室，你说了算。\n参加学术会议\n带领学生参加各种学术会议，在交流、展示和蹭吃蹭喝中提升科研能力。\n不同会议可能带来不同的成长机会、人脉积累与特殊奖励。带着论文去参会，带着学生去参会，或者只是单纯去见见世面，都可能成为实验室发展的重要一步。\n与神秘的吟游商人交易\n一位神秘的朋友将不定期造访实验室，带来一些奇妙商品。\n他可能会兜售科研设备、日常用品、特殊项目、外包机会、菜谱、奇怪的 App，甚至一些你不确定到底该不该买的东西。\n它们未必都很靠谱，但总有人会心动。\n联合培养与学生交换\n在研究完规定的项目后，你将可以解锁联合培养系统。\n不同导师之间可以交换学生，让学生前往其他实验室接受培养，也可以把其他导师的学生带回自己的实验室继续深造。\n学术道路从来不是孤军奋战，偶尔把学生送出去，也许会带来意想不到的成长。\n召回毕业生\n有些学生毕业之后，故事并不会真正结束。\n正式版中，你可以解锁召回已毕业学生的功能，将曾经培养过的硕士生重新召回实验室，让他们继续参与科研，延续学术缘分。\n毕业不是终点，只是另一种形式的返工。\n挂机游玩\n《导师模拟器：桌面实验室》可以最小化到屏幕右下角，不占用太多空间。\n它适合在工作、学习、写论文、跑实验、开会摸鱼时悄悄运行。你不需要一直盯着它，但它会一直陪着你。\n当你回头看一眼时，也许学生已经发论文了。\n也许他们又开始摸鱼了。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894790/23fa0e48e81de58537313ff36ae33cc2bcbfbc0f/ss_23fa0e48e81de58537313ff36ae33cc2bcbfbc0f.1920x1080.jpg?t=1789187381",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894790/990d239ff636d3db528d9a5317eb66d04d839569/ss_990d239ff636d3db528d9a5317eb66d04d839569.1920x1080.jpg?t=1789187381",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894790/65185120e9429e69dd82e6f92474b72f642b944a/ss_65185120e9429e69dd82e6f92474b72f642b944a.1920x1080.jpg?t=1789187381",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894790/124ba21c8a0004901dc6fc1ed833177b11e500c2/ss_124ba21c8a0004901dc6fc1ed833177b11e500c2.1920x1080.jpg?t=1789187381",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894790/fd894f39a757dbee2daa40e2d0e74933780c4000/ss_fd894f39a757dbee2daa40e2d0e74933780c4000.1920x1080.jpg?t=1789187381",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894790/1d235bde3112d0d2b13f001aff3656b2f5eb5210/ss_1d235bde3112d0d2b13f001aff3656b2f5eb5210.1920x1080.jpg?t=1789187381"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10",
+          "处理器: Intel i3 Dual Core",
+          "内存: 4 GB RAM",
+          "显卡: Intel HD 4000",
+          "DirectX 版本: 11",
+          "存储空间: 需要 600 MB 可用空间"
+        ],
+        "recommended": []
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 22.49,
+        "initial": 29.99,
+        "discountPercent": 25
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 176,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 86
+      },
+      "storeUrl": "https://store.steampowered.com/app/3894790/",
+      "fetchedAt": "2026-12-16T00:01:20.106Z"
+    }
   }
 ]
