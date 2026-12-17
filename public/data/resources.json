@@ -98196,5 +98196,87 @@
       "storeUrl": "https://store.steampowered.com/app/5030470/",
       "fetchedAt": "2026-12-17T23:34:53.229Z"
     }
+  },
+  {
+    "id": "racing-202612-0002",
+    "title": "尘埃异变2 /GRIME II    v1.3.19223     免安装中文版",
+    "enTitle": "GRIME II",
+    "category": "racing",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/7607f22be29d?pwd=wP1w",
+    "pwd": "wP1w",
+    "size": "32.6GB",
+    "sizeBytes": 35017778578,
+    "cover": "/covers/2529790.webp",
+    "steamAppID": 2529790,
+    "desc": "更新内容 查看所有更新 DLC补丁说明 1.3.19223 | 补丁说明 Paint Reef： * 修复了变形平台会将玩家弹向错误方向的问题。 DLC修复： * 修复了玩家在开场时有时会在到达对话点之前停止的问题。 * 修复了在第一阶段2的过渡结束时向右冲刺，导致你在下一次冲刺前处于无敌状态的问题。 * Boss拍手攻击不再减少其受到的伤害。 * 阶段转换期间的减伤效果现在持续时间更短，一旦转换结束即刻失效，不会再持续到战斗剩余时间。 猎物试炼： * 修复了可以从熔合巨兽竞技场爬出并掉出边界的问题。 * 在试炼战斗中无法再使用代理人（在Boss死亡后使用代理人可能导致游戏卡住，误以为你仍在其中）。 * 现在仅播放Boss音乐。修复了从附近代理人开始战斗时区域音乐（如星海之歌）取代Boss音乐的问题。 其他： * 修复了第4次拉哈夫骑士的音乐在死后重试战斗时无法播放的问题。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-17T23:46:21+08:00",
+    "updatedAt": "2026-12-17T23:46:21+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 2529790,
+      "developer": "Clover Bite",
+      "publisher": "Kwalee",
+      "releaseDate": "2026 年 3 月 31 日",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 简体中文, 俄语, 繁体中文, 葡萄牙语 - 巴西",
+      "summary": "在超现实动作冒险银河恶魔城游戏 尘埃异变2 中，扮演形态窃取者，探索痴迷艺术的怪诞世界，使用双手幻化成的卷须吞噬敌人，并召唤与其形态相同的幻体共同战斗。",
+      "description": "故事\n在 2021 年广受好评的动作冒险银河恶魔城游戏的续作 GRIME II 中，扮演形态窃取者吧。你是一个无形体，是一种艺术拟态，能够吞噬生物，并召唤与其形态相同的幻体。\n踏入 尘埃异变 宇宙中全新而神秘的土地，这里潜藏着数不清的危险与奇观。巧妙利用周遭环境，与你召唤出的幻体协同作战，战胜致命的敌人和史诗级的首领，同时探索这个充满多元文化与鲜活角色的深邃世界。\n从多种能力、武器和幻体中进行选择，打造属于你自己的独特游戏风格。深入了解敌人的特性，召唤其形态为你所用。幻体既能在战斗中助你一臂之力，也能助你探索世界中隐藏的秘密路径。\n特色\n幻体 - 吞噬被击败的敌人，将其转化为幻体，再利用这些幻体发动特殊攻击。运用幻体投掷敌人，发射投射物，击晕敌人或将其转化为召唤物。\n利用环境 - 无论你身处何地，周围环境都会为你提供大量机会，让你对近处或远处的敌人造成伤害。不过要小心，因为敌人也能如法炮制！\n格挡与抓握 - 释放手状卷须，既可格挡敌人的攻击，也可抓握并吞噬敌人，让你更进一步掌握其形态特征。\n生机盎然的世界 - 探索由彩绘指甲与巨型容器组成的奇幻之地，感受各个地点独一无二的文明和文化，更有底蕴深厚的角色等待与你沟通。\n搭配超过 30 种武器、20 种护甲和超过 40 种的能力，定制专属于你的游戏风格。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/ss_7b4db635e72a03bdec8b6f81983b2f9857c4435e.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/8b5fa76fef425568a790a469bff2ea01bcb63631/ss_8b5fa76fef425568a790a469bff2ea01bcb63631.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/1dbccf93a17bd1e5af9735f6d5f724849dc70476/ss_1dbccf93a17bd1e5af9735f6d5f724849dc70476.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/9f6c52aced829247e06cb36f874a72ffe6dc62fd/ss_9f6c52aced829247e06cb36f874a72ffe6dc62fd.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/1da895ec3d19c07860ef90c2933149d94081420a/ss_1da895ec3d19c07860ef90c2933149d94081420a.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/ss_1ac05fd8e06e767f8c712336571d90a3b1305afc.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/f3d9d465e960b3532406a375ce34148bf6603123/ss_f3d9d465e960b3532406a375ce34148bf6603123.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/663e504316f4cf0608db9d9f0c3bace82d8d9ae4/ss_663e504316f4cf0608db9d9f0c3bace82d8d9ae4.1920x1080.jpg?t=1795773527"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit",
+          "处理器: Intel Core i5-6600K / AMD Ryzen 3 1200",
+          "内存: 8 GB RAM",
+          "显卡: Nvidia GeForce GT 1030 / AMD Radeon RX 550",
+          "DirectX 版本: 11",
+          "存储空间: 需要 20 GB 可用空间",
+          "附注事项: Game runs on HDD, but an SSD is recommended"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit",
+          "处理器: Intel Core i5-8400 / AMD Ryzen 5 1600X",
+          "内存: 8 GB RAM",
+          "显卡: Nvidia GeForce GTX 1050 / AMD Radeon R9 720X",
+          "DirectX 版本: 11",
+          "存储空间: 需要 20 GB 可用空间",
+          "附注事项: SSD recommended"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 72,
+        "initial": 96,
+        "discountPercent": 25
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 854,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 91
+      },
+      "storeUrl": "https://store.steampowered.com/app/2529790/",
+      "fetchedAt": "2026-12-17T23:46:27.068Z"
+    }
   }
 ]
