@@ -98128,5 +98128,73 @@
       "storeUrl": "https://store.steampowered.com/app/5495420/",
       "fetchedAt": "2026-12-17T23:20:29.797Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0007",
+    "title": "红球4 红色小球4/Red Ball 4   Build.27085253   免安装中文版",
+    "enTitle": "Red Ball 4",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/db747c3d11cd?pwd=Adgx",
+    "pwd": "Adgx",
+    "size": "162.9MB",
+    "sizeBytes": 170800272,
+    "cover": "/covers/5030470.webp",
+    "steamAppID": 5030470,
+    "desc": "《红球4》是一款基于物理的平台跳跃游戏，讲述一颗勇敢的小红球肩负从邪恶方块手中拯救世界的使命。滚动、跳跃、弹跳穿过五彩缤纷的关卡，解开基于物理的谜题，避开致命陷阱，击败强大的 Boss。《红球4》2014 年首次在移动端发行，全球下载量超过 3.5 亿次。现在，这段原创冒险登陆 Steam。 【特色】75 个手工打造的关卡；基于物理的平台跳跃与谜题；史诗级 Boss 战；清晰的 HD 画面；流畅的键盘与手柄操作；80 项 Steam 成就。经典冒险再度滚动——这次登陆 Steam。 系统配置 最低配置: 需要 64 位处理器和操作系统 操作系统: Windows 10 (x64) 处理器: 2.0 GHz dual-core 内存: 4 GB RAM 显卡: Intel HD Graphics 存储空间: 需要 1 GB 可用空间 推荐配置: 需要 64 位处理器和操作系统 游戏截图",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-17T23:34:48+08:00",
+    "updatedAt": "2026-12-17T23:34:48+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5030470,
+      "developer": "Red Ball Games",
+      "publisher": "Red Ball Games",
+      "releaseDate": "2026 年 12 月 6 日",
+      "genres": [
+        "动作"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 葡萄牙语 - 巴西, 俄语, 土耳其语, 阿拉伯语, 繁体中文, 简体中文, 韩语, 荷兰语, 葡萄牙语 - 葡萄牙, 日语, 印地语",
+      "summary": "The legendary physics platformer with more than 350 million downloads comes to Steam! Roll, jump and bounce through 75 levels packed with traps, puzzles and boss battles — and unlock 80 Steam Achievements along the way.",
+      "description": "Red Ball 4 is a physics-based platformer about a brave little red ball on a mission to save the world from evil squares. Roll, jump and bounce through colorful levels, solve physics-based puzzles, avoid deadly traps, and defeat powerful bosses.\nFirst released on mobile in 2014, Red Ball 4 has been downloaded more than 350 million times worldwide. Now the original adventure is available on Steam.\nFEATURES\n75 handcrafted levels\nPhysics-based platforming and puzzles\nEpic boss battles\nCrisp HD graphics\nSmooth keyboard and gamepad controls\n80 Steam Achievements\nThe classic adventure rolls again — now on Steam.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030470/4bed695a406cde0630947e3d8dfd266d1c25bb50/ss_4bed695a406cde0630947e3d8dfd266d1c25bb50.1920x1080.jpg?t=1796626976",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030470/be61e3d18631a09aa0fd4312d618e3bc4744d024/ss_be61e3d18631a09aa0fd4312d618e3bc4744d024.1920x1080.jpg?t=1796626976",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030470/6e07a0f447539487a88f2d37f5f33b45bbf08d65/ss_6e07a0f447539487a88f2d37f5f33b45bbf08d65.1920x1080.jpg?t=1796626976",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030470/ba27aff12196bcdbb0f7679142d588763d7f31c5/ss_ba27aff12196bcdbb0f7679142d588763d7f31c5.1920x1080.jpg?t=1796626976",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030470/9c34ce24abf9e1aaee22937107057d3531e4f1a3/ss_9c34ce24abf9e1aaee22937107057d3531e4f1a3.1920x1080.jpg?t=1796626976"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (x64)",
+          "处理器: 2.0 GHz dual-core",
+          "内存: 4 GB RAM",
+          "显卡: Intel HD Graphics",
+          "存储空间: 需要 1 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 19,
+        "initial": 19,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 160,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 96
+      },
+      "storeUrl": "https://store.steampowered.com/app/5030470/",
+      "fetchedAt": "2026-12-17T23:34:53.229Z"
+    }
   }
 ]
