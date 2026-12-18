@@ -98278,5 +98278,77 @@
       "storeUrl": "https://store.steampowered.com/app/2529790/",
       "fetchedAt": "2026-12-17T23:46:27.068Z"
     }
+  },
+  {
+    "id": "rhythm-202612-0007",
+    "title": "再下一层/One More Floor   Build.26601548   免安装中文版",
+    "enTitle": "One More Floor",
+    "category": "rhythm",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/3973dd7bc71b?pwd=TWt2",
+    "pwd": "TWt2",
+    "size": "90.2MB",
+    "sizeBytes": 94558330,
+    "cover": "",
+    "steamAppID": 5190490,
+    "desc": "One More Floor 是一款短篇增量游戏，主打风险与回报：乘电梯深入矿井，收集不断翻倍的财富！ 深入不同的矿井，收集金币。 见好就收，或孤注一掷冲向井底！ 升级属性和能力，挺过这趟下井之旅。 游戏特色 节奏明快、成就感十足的增量成长 9个风格各异的矿井 倍率、幸运、跳层等多种升级 声望系统，用宝石永久解锁强化 短小精悍的体验（游戏时长约2-4小时） 系统配置 最低配置: 需要 64 位处理器和操作系统 操作系统: Windows 10（64位） 处理器: 2.0 GHz 内存: 2 GB RAM 显卡: 兼容 OpenGL 3.3 存储空间: 需要 150 MB 可用空间 推荐配置: 需要 64 位处理器和操作系统 游戏截图",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-18T23:10:03+08:00",
+    "updatedAt": "2026-12-18T23:10:03+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5190490,
+      "developer": "Confused Quark",
+      "publisher": "Confused Quark",
+      "releaseDate": "2026 年 11 月 3 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 简体中文, 葡萄牙语 - 巴西, 日语, 西班牙语 - 拉丁美洲, 波兰语, 俄语, 土耳其语",
+      "summary": "One More Floor 是一款短篇增量游戏。乘坐电梯深入矿井，命中目标让每层的金币成倍增长，并在死亡前及时结算。解锁新矿井，收集稀有宝石，购买永久声望升级。",
+      "description": "One More Floor 是一款短篇增量游戏，主打风险与回报：乘电梯深入矿井，收集不断翻倍的财富！\n深入不同的矿井，收集金币。\n见好就收，或孤注一掷冲向井底！\n升级属性和能力，挺过这趟下井之旅。\n游戏特色\n节奏明快、成就感十足的增量成长\n9个风格各异的矿井\n倍率、幸运、跳层等多种升级\n声望系统，用宝石永久解锁强化\n短小精悍的体验（游戏时长约2-4小时）",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190490/4dd743f4f450ac044bb56c0b3892321ca6752d8d/ss_4dd743f4f450ac044bb56c0b3892321ca6752d8d.1920x1080.jpg?t=1795909875",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190490/9f677515f9fe96372dab0ede79a75d4746a67edc/ss_9f677515f9fe96372dab0ede79a75d4746a67edc.1920x1080.jpg?t=1795909875",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190490/0241659832ee05d696d6ce3321ca5af3c10c9c0a/ss_0241659832ee05d696d6ce3321ca5af3c10c9c0a.1920x1080.jpg?t=1795909875",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190490/24195ceaef9a68d7e343b9837ea9c5f75d59acce/ss_24195ceaef9a68d7e343b9837ea9c5f75d59acce.1920x1080.jpg?t=1795909875",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190490/45cc5d3bb56170997497b00e08f66e135b13544e/ss_45cc5d3bb56170997497b00e08f66e135b13544e.1920x1080.jpg?t=1795909875",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190490/38cf852ca5366fe32293f96fd920131d7fb99897/ss_38cf852ca5366fe32293f96fd920131d7fb99897.1920x1080.jpg?t=1795909875"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10（64位）",
+          "处理器: 2.0 GHz",
+          "内存: 2 GB RAM",
+          "显卡: 兼容 OpenGL 3.3",
+          "存储空间: 需要 150 MB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 11.25,
+        "initial": 15,
+        "discountPercent": 25
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 277,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 96
+      },
+      "storeUrl": "https://store.steampowered.com/app/5190490/",
+      "fetchedAt": "2026-12-18T23:10:13.011Z"
+    }
   }
 ]
