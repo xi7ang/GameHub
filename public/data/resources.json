@@ -98290,7 +98290,7 @@
     "pwd": "TWt2",
     "size": "90.2MB",
     "sizeBytes": 94558330,
-    "cover": "",
+    "cover": "/covers/5190490.webp",
     "steamAppID": 5190490,
     "desc": "One More Floor 是一款短篇增量游戏，主打风险与回报：乘电梯深入矿井，收集不断翻倍的财富！ 深入不同的矿井，收集金币。 见好就收，或孤注一掷冲向井底！ 升级属性和能力，挺过这趟下井之旅。 游戏特色 节奏明快、成就感十足的增量成长 9个风格各异的矿井 倍率、幸运、跳层等多种升级 声望系统，用宝石永久解锁强化 短小精悍的体验（游戏时长约2-4小时） 系统配置 最低配置: 需要 64 位处理器和操作系统 操作系统: Windows 10（64位） 处理器: 2.0 GHz 内存: 2 GB RAM 显卡: 兼容 OpenGL 3.3 存储空间: 需要 150 MB 可用空间 推荐配置: 需要 64 位处理器和操作系统 游戏截图",
     "status": "active",
@@ -98362,7 +98362,7 @@
     "pwd": "ldz9",
     "size": "72.3GB",
     "sizeBytes": 77598539518,
-    "cover": "",
+    "cover": "/covers/4893850.webp",
     "steamAppID": 4893850,
     "desc": "",
     "status": "active",
@@ -98449,7 +98449,7 @@
     "pwd": "MDBi",
     "size": "505.9MB",
     "sizeBytes": 530445291,
-    "cover": "",
+    "cover": "/covers/1211600.webp",
     "steamAppID": 1211600,
     "desc": "新增场景： 房车营地.众多房车的“栖息地”，处处透露着曾经有人生活过的痕迹，如今被强盗所占据 强盗营地.哨塔盯人、狗闻血腥、枪口藏在火光后。踏错一步，进去容易，活着出来难。 重装强盗营地.昔日的军事驻地，早已不见士兵的踪影。可那一辆辆步兵战车，又是谁在驾驶……？ 新增敌人： 牵引屠夫.一个身材魁梧的怪物，看衣着打扮不难猜出他生前从事的职业。 强盗头目.众多强盗的首领，身上有件让人眼馋的宝贝。 强盗步兵战车.一辆锈迹斑斑的老式战车，看样子已经在这片荒地上停了很久。 新增载具： 豪华巴士房车、箱式房车、拖挂房车、集装箱车厢、平头卡车头、长头卡车头. 新增装备： 巨蟒猎装、巨蟒毒锤、巨蜥太刀 新增载具改装系统： 废土求生，你的车就是你的最强底气！这里提供车辆改装服务，十几种组件供你选择，谁挡路就送谁上天！ 新增载具内饰： 房车自带家具住着烧心？那就自己搭配，来尽情地装饰你的小家吧！",
     "status": "active",
@@ -98540,7 +98540,7 @@
     "pwd": "jcxW",
     "size": "368.4MB",
     "sizeBytes": 386310287,
-    "cover": "",
+    "cover": "/covers/1459800.webp",
     "steamAppID": 1459800,
     "desc": "",
     "status": "active",
@@ -98615,7 +98615,7 @@
   {
     "id": "sandbox-202612-0005",
     "title": "沙堡/Sandcastle   Build.27379051   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Sandcastle",
     "category": "sandbox",
     "tags": [],
     "platform": "quark",
@@ -98623,13 +98623,71 @@
     "pwd": "HzAD",
     "size": "596.8MB",
     "sizeBytes": 625796665,
-    "cover": "",
+    "cover": "/covers/3216520.webp",
     "steamAppID": 3216520,
     "desc": "《沙堡》将为你带来极致的沙盒游戏体验。解锁各种工具来收集湿沙，筑起高耸的城墙，雕琢复杂的城垛，并精心设计护城河来抵御或引流层层涌来的海浪。 远离喧嚣，尽享惬意 这里没有时间限制，只有舒缓的潮起潮落与和煦阳光。发掘冲刷上岸或深埋沙中的隐藏宝藏，为沙雕杰作增添独特风采。 真实的物理系统 游戏内置独特的水沙物理系统，让奇思妙想化为现实。沙土的紧实、崩塌与定型都取决于湿度和压力，海浪也会如现实般流动、汇聚并慢慢侵蚀城墙，若是把塔楼雕刻得太薄便会坍塌，而用湿沙加固则能任凭风浪拍打依然屹立不倒。这一切带来的是仿佛置身真实海滩亲手堆沙堡般的触觉体验，享受无与伦比的满足感。 打造专属海滩 收集海星即可解锁丰富的自定义选项，从沙子种类、海滩布局到规模大小，赋予海滩独一无二的魅力。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-18T23:46:03+08:00",
     "updatedAt": "2026-12-18T23:46:03+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 3216520,
+      "developer": "Bubblebird Studio",
+      "publisher": "Future Friends Games",
+      "releaseDate": "2026 年 12 月 15 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 日语, 葡萄牙语 - 巴西, 俄语, 简体中文, 繁体中文, 韩语",
+      "summary": "沐浴在热带海岸的微温阳光下，静下心来筑起宏伟的沙堡。挖掘护城河，高筑城墙与塔楼，再用些许浮木、卵石、贝壳与海藻点缀一番，平缓的潮汐与轻柔的海浪加上治愈的色彩，让每一次建造都成为宁静放松的时刻。",
+      "description": "《沙堡》将为你带来极致的沙盒游戏体验。解锁各种工具来收集湿沙，筑起高耸的城墙，雕琢复杂的城垛，并精心设计护城河来抵御或引流层层涌来的海浪。\n远离喧嚣，尽享惬意\n这里没有时间限制，只有舒缓的潮起潮落与和煦阳光。发掘冲刷上岸或深埋沙中的隐藏宝藏，为沙雕杰作增添独特风采。\n真实的物理系统\n游戏内置独特的水沙物理系统，让奇思妙想化为现实。沙土的紧实、崩塌与定型都取决于湿度和压力，海浪也会如现实般流动、汇聚并慢慢侵蚀城墙，若是把塔楼雕刻得太薄便会坍塌，而用湿沙加固则能任凭风浪拍打依然屹立不倒。这一切带来的是仿佛置身真实海滩亲手堆沙堡般的触觉体验，享受无与伦比的满足感。\n打造专属海滩\n收集海星即可解锁丰富的自定义选项，从沙子种类、海滩布局到规模大小，赋予海滩独一无二的魅力。无论是碧波环绕的宁静环礁、水浅滩平的幽静潟湖、微风轻拂的绵延沙洲，还是涓涓细流汇入大海的蜿蜒三角洲，每道海岸线都是全新的画布，邀你在这片崭新海滨风景中尽情搭建、装饰与放松。\n游戏特色\n具备独特水沙物理模拟的海滩\n多种工具助你精准雕琢沙堡\n可解锁10种不同海滩布局（潟湖、岛屿、沙洲、三角洲等）\n色彩斑斓且令人放松的热带风光\n寻找并收集丰富的隐藏物品",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/405c05941c64dc93e574064e2dae1c061f9c51ef/ss_405c05941c64dc93e574064e2dae1c061f9c51ef.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/09e2e028b7a1d9a4b5540cf121534dfeead1885b/ss_09e2e028b7a1d9a4b5540cf121534dfeead1885b.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/c3e7475233b1980adef0fa4d95c8eb7b98623670/ss_c3e7475233b1980adef0fa4d95c8eb7b98623670.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/8b551a2509013d896d218a8fb728c94fe23bc99c/ss_8b551a2509013d896d218a8fb728c94fe23bc99c.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/ebb58738f532601419962284488620eb1cce5b8b/ss_ebb58738f532601419962284488620eb1cce5b8b.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/9749688d626884660fff7ed3f5f76624699f9206/ss_9749688d626884660fff7ed3f5f76624699f9206.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50/ss_3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7b0555eaa1e9847555e063694ed9addc9afd0a12/ss_7b0555eaa1e9847555e063694ed9addc9afd0a12.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7a5746de462373bf2565d25e27f0c1204eb462eb/ss_7a5746de462373bf2565d25e27f0c1204eb462eb.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/4c754b1544209e5b719780712dc8b603b45a9343/ss_4c754b1544209e5b719780712dc8b603b45a9343.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/ada3f51c49829437e662b1b8b8910d6185f9452c/ss_ada3f51c49829437e662b1b8b8910d6185f9452c.1920x1080.jpg?t=1797358769",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/3cdba2d734d3f177809b81d5740acfa5b6e3c4d8/ss_3cdba2d734d3f177809b81d5740acfa5b6e3c4d8.1920x1080.jpg?t=1797358769"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10+ 64-bit",
+          "处理器: Intel Core i5 / AMD Ryzen",
+          "内存: 3 GB RAM",
+          "显卡: NVIDIA GeForce GTX 950 / AMD Radeon RX 560",
+          "DirectX 版本: 11",
+          "存储空间: 需要 400 MB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 17.5,
+        "initial": 25,
+        "discountPercent": 30
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 480,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 95
+      },
+      "storeUrl": "https://store.steampowered.com/app/3216520/",
+      "fetchedAt": "2026-12-18T23:59:25.350Z"
+    }
   }
 ]
