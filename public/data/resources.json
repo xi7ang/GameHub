@@ -98689,5 +98689,73 @@
       "storeUrl": "https://store.steampowered.com/app/3216520/",
       "fetchedAt": "2026-12-18T23:59:25.350Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0008",
+    "title": "索尼克：皮克公园/SONIC PICO PARK/单机+联机   Build.27222901   免安装中文版",
+    "enTitle": "SONIC PICO PARK",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/906c0cdbe248?pwd=VsSk",
+    "pwd": "VsSk",
+    "size": "235.9MB",
+    "sizeBytes": 247363216,
+    "cover": "/covers/4304060.webp",
+    "steamAppID": 4304060,
+    "desc": "《索尼克》降临《PICO PARK》！ 《PICO PARK》系列是一款多人合作动作解谜游戏，而本次最新作《SONIC PICO PARK》将与SEGA经典作品《刺猬索尼克》展开联动！ 《SONIC PICO PARK》是一款需要玩家彼此合作、共同闯关的2D动作解谜游戏！ 游戏规则非常简单，只要所有玩家都成功到达画面右侧的终点即可通关。不过，想要抵达终点往往需要玩家之间紧密配合。互相协助、共同破解机关，才能顺利完成关卡挑战。 本次联动作品中，所有角色都能够使用《索尼克》系列的“旋转冲刺”动作。“金环”、“环形地形”、“弹簧”等经典元素也将悉数登场，让玩家在《PICO PARK》的世界中体验原汁原味的《索尼克》风格关卡。与伙伴们携手合作，突破重重难关吧！ 与历代《PICO PARK》系列作品一样，本作支持2～8人本地及线上联机游玩，所有游戏内容均可根据不同人数进行体验。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-19T22:59:53+08:00",
+    "updatedAt": "2026-12-19T22:59:53+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 4304060,
+      "developer": "TECOPARK",
+      "publisher": "PICO PARK Inc.",
+      "releaseDate": "2026 年 11 月 12 日",
+      "genres": [
+        "动作",
+        "休闲",
+        "独立"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 泰语, 土耳其语, 葡萄牙语 - 巴西, 波兰语, 俄语, 简体中文, 繁体中文, 日语, 韩语",
+      "summary": "多人协作动作益智游戏《PICO PARK》系列最新作将与SEGA《刺猬索尼克》展开联动！ 大量融合《索尼克》与《PICO PARK》特色的协作玩法等你体验！支持本地与在线联机游玩，最多可2～8人参与！",
+      "description": "《索尼克》降临《PICO PARK》！\n《PICO PARK》系列是一款多人合作动作解谜游戏，而本次最新作《SONIC PICO PARK》将与SEGA经典作品《刺猬索尼克》展开联动！\n《SONIC PICO PARK》是一款需要玩家彼此合作、共同闯关的2D动作解谜游戏！\n游戏规则非常简单，只要所有玩家都成功到达画面右侧的终点即可通关。不过，想要抵达终点往往需要玩家之间紧密配合。互相协助、共同破解机关，才能顺利完成关卡挑战。\n本次联动作品中，所有角色都能够使用《索尼克》系列的“旋转冲刺”动作。“金环”、“环形地形”、“弹簧”等经典元素也将悉数登场，让玩家在《PICO PARK》的世界中体验原汁原味的《索尼克》风格关卡。与伙伴们携手合作，突破重重难关吧！\n与历代《PICO PARK》系列作品一样，本作支持2～8人本地及线上联机游玩，所有游戏内容均可根据不同人数进行体验。同时，线上模式还支持跨平台联机，让不同平台的玩家也能一同畅玩！此外，一台PC最多可支持7人参与线上联机游戏。\n无论是与家人、朋友、恋人一起游玩，还是与来自世界各地的玩家在线协作，都欢迎前来体验这款融合《刺猬索尼克》与《PICO PARK》魅力的多人合作佳作！\n如果联机时遇到网络卡顿，推荐使用网易UU加速器，可以显著改善联机体验",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/b873b5df34856bedeb163a479f906a86a96b2feb/ss_b873b5df34856bedeb163a479f906a86a96b2feb.1920x1080.jpg?t=1794470411",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/76afafd85f0a81ce275bdfe2390e22a3ca598c4d/ss_76afafd85f0a81ce275bdfe2390e22a3ca598c4d.1920x1080.jpg?t=1794470411",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/f5ab1edac70b2b035efbe51d95ca06e6ea0e5a8c/ss_f5ab1edac70b2b035efbe51d95ca06e6ea0e5a8c.1920x1080.jpg?t=1794470411",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/5d696fae8ff03c9ad34951c2da586084d0108bf4/ss_5d696fae8ff03c9ad34951c2da586084d0108bf4.1920x1080.jpg?t=1794470411",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/b20ba45526fa2e002783aa283bd74fa3737d470d/ss_b20ba45526fa2e002783aa283bd74fa3737d470d.1920x1080.jpg?t=1794470411",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/4ed007789c511740e790405dd3fd03c5a116e280/ss_4ed007789c511740e790405dd3fd03c5a116e280.1920x1080.jpg?t=1794470411"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11, 64-bit",
+          "处理器: Intel Core i5"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 32,
+        "initial": 40,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 387,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 96
+      },
+      "storeUrl": "https://store.steampowered.com/app/4304060/",
+      "fetchedAt": "2026-12-19T22:59:57.955Z"
+    }
   }
 ]
