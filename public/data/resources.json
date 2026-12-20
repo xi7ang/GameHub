@@ -98936,7 +98936,7 @@
   {
     "id": "horror-202612-0004",
     "title": "修勾逃生搜打撤/Dog Escape Extraction Shooter   Build.27380543   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Dog Escape: Extraction Shooter",
     "category": "horror",
     "tags": [],
     "platform": "quark",
@@ -98944,33 +98944,148 @@
     "pwd": "FXmx",
     "size": "337.7MB",
     "sizeBytes": 354151628,
-    "cover": "",
+    "cover": "/covers/5150590.webp",
     "steamAppID": 5150590,
     "desc": "《修勾逃生搜打撤》是移动端的经典小游戏《修勾逃生巨人危机》的PC端移植产品，全网玩家1000W+，再也没有烦人的广告，内容同步移动端，操作根据PC做了全面优化。欢迎新老玩家前来品鉴 作为萌系表情包的俯视角射击生存游戏，融合经典搜打撤玩法与末日生存挑战。你将化身勇敢修勾，在敌对势力和巨型BOSS中探索搜刮，寻找稀有物资、强化装备、打造高级武器，从一无所有到越战越强。面对敌对玩家与超强BOSS的双重夹击下寻找生路，你必须活着找到撤离点，带走本局所有战利品。每一次撤离，都是一次挑战。 游戏内置手枪、步枪、冲锋枪，巴雷特重狙、近战武器等多种装备，搭配专属干员技能，战斗体验丰富多样。 利用地形掩体进行对战，灵活使用滑铲、投掷道具等技巧，击败沿途敌对修勾。 地图内分布宝箱、保险柜、物资箱等容器，可开出不同品级的变卖物。 物资划分多个品质等级，高价值物品能兑换大量金币，每一次开箱都充满惊喜。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-19T23:32:41+08:00",
     "updatedAt": "2026-12-19T23:32:41+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5150590,
+      "developer": "修勾搜打撤工作室",
+      "publisher": "修勾搜打撤工作室",
+      "releaseDate": "2026 年 12 月 14 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "languages": "简体中文, 英语, 繁体中文\n具有完全音频支持的语言",
+      "summary": "《修勾逃生搜打撤》是经典移动端萌系表情包俯视角射击生存小游戏《修勾逃生巨人危机》的PC端移植产品，全网玩家1000W+，现在正式登录PC端，你将化身勇敢修勾，带领各种萌系表情包的恶搞探员，在敌对势力和巨型 BOSS 中探索搜刮，寻找稀有物资、强化装备、打造高级武器，从一无所有到越战越强。",
+      "description": "《修勾逃生搜打撤》是移动端的经典小游戏《修勾逃生巨人危机》的PC端移植产品，全网玩家1000W+，再也没有烦人的广告，内容同步移动端，操作根据PC做了全面优化。欢迎新老玩家前来品鉴\n作为萌系表情包的俯视角射击生存游戏，融合经典搜打撤玩法与末日生存挑战。你将化身勇敢修勾，在敌对势力和巨型BOSS中探索搜刮，寻找稀有物资、强化装备、打造高级武器，从一无所有到越战越强。面对敌对玩家与超强BOSS的双重夹击下寻找生路，你必须活着找到撤离点，带走本局所有战利品。每一次撤离，都是一次挑战。\n游戏内置手枪、步枪、冲锋枪，巴雷特重狙、近战武器等多种装备，搭配专属干员技能，战斗体验丰富多样。\n利用地形掩体进行对战，灵活使用滑铲、投掷道具等技巧，击败沿途敌对修勾。\n地图内分布宝箱、保险柜、物资箱等容器，可开出不同品级的变卖物。\n物资划分多个品质等级，高价值物品能兑换大量金币，每一次开箱都充满惊喜。\n众多可选角色，每个角色拥有不同的技能，独特的外形和创意十足的皮肤搞笑又带梗。\n每一个关卡都是更高难度的挑战，也能搜刮到更高级的战利品，只有不断强化自己，才能走到最后。\n市场中各种武器和防具应有尽有，用金钱强化自己\n天赋点能加强人物的本体属性，强化火力，防御以及搜刮能力\n丰富多彩的收藏品，实力与运气并存，谁能成为真正的修勾王\n了解游戏最新资讯欢迎加入修勾群：511903633",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/7e9be59adc079edd2a31c8e7baede334eed6f613/ss_7e9be59adc079edd2a31c8e7baede334eed6f613.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/61f6f783e09d56a2988bd756e8bfb3bd5146b979/ss_61f6f783e09d56a2988bd756e8bfb3bd5146b979.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/06b0e212bdf98a95fe18f8afbda6b558a3198f05/ss_06b0e212bdf98a95fe18f8afbda6b558a3198f05.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/28cf421c3d0be950216b5c62eb7114a37f238094/ss_28cf421c3d0be950216b5c62eb7114a37f238094.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/86f557c46fefa8c2d6e136f0e1a412cc2376d1e3/ss_86f557c46fefa8c2d6e136f0e1a412cc2376d1e3.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/12565e6a07ed0fd378a293a21d08278596fff9cd/ss_12565e6a07ed0fd378a293a21d08278596fff9cd.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/d5e078e7922c6c55ea25e9afde1f4079d1c4a448/ss_d5e078e7922c6c55ea25e9afde1f4079d1c4a448.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/30df164e32735e963abbd0a8c566453a79b8f30a/ss_30df164e32735e963abbd0a8c566453a79b8f30a.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/71cb2c2cd0a5a2a81c5253906a26d3731060b7a8/ss_71cb2c2cd0a5a2a81c5253906a26d3731060b7a8.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/394181c602c7e838a05e532f79b85c94f88d3784/ss_394181c602c7e838a05e532f79b85c94f88d3784.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/0e345202551adc68ab6dc8822ced7ce52a5403f9/ss_0e345202551adc68ab6dc8822ced7ce52a5403f9.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/61f6f783e09d56a2988bd756e8bfb3bd5146b979/ss_61f6f783e09d56a2988bd756e8bfb3bd5146b979.1920x1080.jpg?t=1797242333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/06b0e212bdf98a95fe18f8afbda6b558a3198f05/ss_06b0e212bdf98a95fe18f8afbda6b558a3198f05.1920x1080.jpg?t=1797242333"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: windows 10",
+          "处理器: Intel Core2 Duo",
+          "内存: 2 MB RAM",
+          "显卡: 512M",
+          "存储空间: 需要 500 MB 可用空间"
+        ],
+        "recommended": []
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 32,
+        "initial": 32,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 167,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 91
+      },
+      "storeUrl": "https://store.steampowered.com/app/5150590/",
+      "fetchedAt": "2026-12-19T23:58:32.972Z"
+    }
   },
   {
     "id": "visual-novel-202612-0004",
     "title": "樱之诗 −于樱之森上飞舞−/Sakura no Uta -To Dance Over the Cherry Blossoms   Build.27381122   免安装中文版",
-    "enTitle": "",
-    "category": "visual-novel",
+    "enTitle": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+    "category": "adventure",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/891e05bcf847?pwd=qPDb",
     "pwd": "qPDb",
     "size": "4.6GB",
     "sizeBytes": 4940952424,
-    "cover": "",
+    "cover": "/covers/4818880.webp",
     "steamAppID": 4818880,
     "desc": "「幸福之后，将迎来什么？」 荣获多项奖项的枕（Makura）经典视觉小说，终于推出海外版！ 游戏特色 以「话语与旋律」「幸福地活下去吧」为主题创作出《美好的每一天～不连续存在～》的剧本家SCA-自（すかぢ），在沿袭该主题的基础上，所描绘出的全新作品——《樱之诗》。 由いぬきら、籠目、基4绘制的美术原画，全面重新上色并支持Full HD全高清画质 全程日语配音（主人公除外） 超过20小时的剧情内容 「迈向幸福彼方的故事」 春天伊始，世界级艺术家父亲的离世，让主人公草薙直哉变得孑然一身。后来在因缘际会下，他决定住进好友夏目圭家。同住一个屋檐下的，还有直哉的班主任夏目蓝，以及圭的妹妹——女艺人夏目雫。在这里，他们的故事将紧密交织。 随着新学期的到来，多年前便转学离去的青梅竹马御樱禀，也再度出现在直哉面前。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-19T23:49:04+08:00",
     "updatedAt": "2026-12-19T23:49:04+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 4818880,
+      "developer": "Makura",
+      "publisher": "Shiravune",
+      "releaseDate": "2026 年 12 月 16 日",
+      "genres": [
+        "冒险"
+      ],
+      "languages": "英语, 简体中文, 繁体中文",
+      "summary": "由SCA-自打造、荣获多项大奖的视觉小说名作终于推出海外版，并以Full HD全高清画质呈现！《樱之诗》描述的是停滞不前的人，与毅然前行的人们的故事。",
+      "description": "「幸福之后，将迎来什么？」\n荣获多项奖项的枕（Makura）经典视觉小说，终于推出海外版！\n游戏特色\n以「话语与旋律」「幸福地活下去吧」为主题创作出《美好的每一天～不连续存在～》的剧本家SCA-自（すかぢ），在沿袭该主题的基础上，所描绘出的全新作品——《樱之诗》。\n由いぬきら、籠目、基4绘制的美术原画，全面重新上色并支持Full HD全高清画质\n全程日语配音（主人公除外）\n超过20小时的剧情内容\n「迈向幸福彼方的故事」\n春天伊始，世界级艺术家父亲的离世，让主人公草薙直哉变得孑然一身。后来在因缘际会下，他决定住进好友夏目圭家。同住一个屋檐下的，还有直哉的班主任夏目蓝，以及圭的妹妹——女艺人夏目雫。在这里，他们的故事将紧密交织。\n随着新学期的到来，多年前便转学离去的青梅竹马御樱禀，也再度出现在直哉面前。\n樱花飞舞的彼方，那场重逢，仿佛是命中注定的景象——\n在流转的时光中，思念不断累积，当情感的洪流终于汇聚成形之时，呈现眼前的会是怎样的光景？\n樱之诗，描述的是停滞不前的人，与毅然前行的人们的故事。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/8777ca1421368f13a6543be52be521711e5d2afc/ss_8777ca1421368f13a6543be52be521711e5d2afc.1920x1080.jpg?t=1797475390",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/ca20c06f1c5178838201f62aa15beccede76f4c3/ss_ca20c06f1c5178838201f62aa15beccede76f4c3.1920x1080.jpg?t=1797475390",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/c943e523c7c04d83b0719f13ea4234996aa8197d/ss_c943e523c7c04d83b0719f13ea4234996aa8197d.1920x1080.jpg?t=1797475390",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/eaafc304335606d629af6ffc678b043fcc636582/ss_eaafc304335606d629af6ffc678b043fcc636582.1920x1080.jpg?t=1797475390",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/02509b2404d24e92882ed9ac354317fa32993cf4/ss_02509b2404d24e92882ed9ac354317fa32993cf4.1920x1080.jpg?t=1797475390",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/e7931554b97becf7fbbe4d167e33fdee6404263a/ss_e7931554b97becf7fbbe4d167e33fdee6404263a.1920x1080.jpg?t=1797475390",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/f0f1871d2da3d7f73b4ef7d909e24263764331bb/ss_f0f1871d2da3d7f73b4ef7d909e24263764331bb.1920x1080.jpg?t=1797475390",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/54a85fae9a8f8b1477eb7666c229de73863bd66e/ss_54a85fae9a8f8b1477eb7666c229de73863bd66e.1920x1080.jpg?t=1797475390"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11",
+          "处理器: Intel Core i3-10100Y / AMD Ryzen 3 3250U",
+          "内存: 4 GB RAM",
+          "显卡: Intel HD Graphics 615 / NVIDIA GeForce GT 1030 / AMD Radeon Pro 555",
+          "DirectX 版本: 11",
+          "存储空间: 需要 8 GB 可用空间",
+          "附注事项: This game requires a mouse."
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11",
+          "处理器: Intel Core i5-10400 / AMD Ryzen 5 3600",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GT 1030 (GDDR5) / AMD Radeon RX 550 or better",
+          "DirectX 版本: 11",
+          "存储空间: 需要 16 GB 可用空间",
+          "附注事项: A 1920x1080 full-color display is recommended."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 94.4,
+        "initial": 118,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 209,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 97
+      },
+      "storeUrl": "https://store.steampowered.com/app/4818880/",
+      "fetchedAt": "2026-12-19T23:58:35.686Z"
+    }
   }
 ]
