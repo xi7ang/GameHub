@@ -99253,5 +99253,25 @@
       "storeUrl": "https://store.steampowered.com/app/5647020/",
       "fetchedAt": "2026-12-20T23:13:56.258Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0009",
+    "title": "星之卡比Wii豪华版/Wii Kirby’s Return to Dream Land Deluxe   v1.0.0   NS移植   免安装中文版",
+    "enTitle": "",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/ef6575508084?pwd=0KDF",
+    "pwd": "0KDF",
+    "size": "4.9GB",
+    "sizeBytes": 5299815357,
+    "cover": "",
+    "steamAppID": null,
+    "desc": "《星之卡比 Wii 豪华版（Kirby’s Return to Dream Land Deluxe）》是一款融合横版动作、平台跳跃、冒险探索与多人合作元素的游戏，在经典Wii原版的基础上全面提升画面表现，并加入丰富的全新游戏内容。 故事发生在和平的波普之星，一艘神秘宇宙飞船突然坠毁。为了帮助飞船主人魔法洛亚返回故乡，卡比与伙伴们踏上寻找飞船零件的冒险旅程，穿越草原、沙漠、海洋、雪山及火山等特色场景，挑战各种敌人与强大的首领。 游戏延续系列经典的吸入与复制能力机制，玩家可以吸入敌人并获得不同能力，使用剑、火焰、冰冻等技能进行战斗。本作新增机械与沙子复制能力，并保留威力强大的超级能力系统，进一步丰富战斗与解谜体验。 豪华版还新增独立的魔法洛亚后日谈剧情及魔法洛亚乐园小游戏模式，支持最多4人本地同屏合作游玩。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-20T23:25:15+08:00",
+    "updatedAt": "2026-12-20T23:25:15+08:00",
+    "month": "202612"
   }
 ]
