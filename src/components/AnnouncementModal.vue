@@ -102,6 +102,19 @@
       </div>
     </section>
   </div>
+  <!-- 支付宝红包弹窗：叠加在公告弹窗之上，关闭后露出下面的公告 -->
+  <div v-if="redpacketVisible" class="redpacket-mask" @click.self="closeRedpacket">
+    <section class="redpacket-modal" role="dialog" aria-modal="true" aria-labelledby="redpacket-title">
+      <button class="redpacket-modal__close" type="button" title="关闭" aria-label="关闭红包弹窗" @click="closeRedpacket">✕</button>
+      <h2 id="redpacket-title" class="redpacket-modal__title">支付宝领红包啦🧧<br />又是大放水！</h2>
+      <p class="redpacket-modal__text">大额红包领啊，现在都是 2-5🧧！！！！！第一波首次放都是大额！速度扫码领！领完到店就能直接用噢！</p>
+      <img class="redpacket-modal__qr" src="/alipay-redpacket.jpg" alt="支付宝扫码领红包二维码" width="794" height="1152" />
+      <div class="redpacket-modal__actions">
+        <button class="redpacket-modal__today" type="button" @click="closeRedpacketForToday">今日不再显示</button>
+        <button class="redpacket-modal__ok" type="button" @click="closeRedpacket">知道了</button>
+      </div>
+    </section>
+  </div>
 </template>
 
 <script setup>
@@ -112,6 +125,7 @@ import { IS_APP_WEBVIEW } from '../lib/appEnv.js'
 const { state, load } = useData()
 const site = computed(() => state.site)
 const announcementVisible = ref(false)
+const redpacketVisible = ref(false)
 const announcement = computed(() => state.site?.announcementModal || {})
 const timelineItems = computed(() => Array.isArray(announcement.value.items) ? announcement.value.items : [])
 const expandedIdx = ref(-1)
@@ -179,6 +193,30 @@ function showAnnouncement() {
   announcementVisible.value = true
 }
 
+// 支付宝红包弹窗：叠加在公告之上；「关闭」只关本次会话，「今日不再显示」按天记
+const REDPACKET_DISMISSED_KEY = 'gamehub-redpacket-dismissed'
+const REDPACKET_SESSION_KEY = 'gamehub-redpacket-dismissed-session'
+let redpacketTimer = null
+
+function showRedpacket() {
+  try {
+    if (sessionStorage.getItem(REDPACKET_SESSION_KEY)) return
+    if (localStorage.getItem(REDPACKET_DISMISSED_KEY) === localDateKey()) return
+  } catch { /* 浏览器禁用存储时仍允许红包弹窗正常显示 */ }
+  // 等公告先露出来，红包再叠上去
+  redpacketTimer = setTimeout(() => { redpacketVisible.value = true }, 600)
+}
+
+function closeRedpacket() {
+  try { sessionStorage.setItem(REDPACKET_SESSION_KEY, '1') } catch { /* 不阻断关闭操作 */ }
+  redpacketVisible.value = false
+}
+
+function closeRedpacketForToday() {
+  try { localStorage.setItem(REDPACKET_DISMISSED_KEY, localDateKey()) } catch { /* 不阻断关闭操作 */ }
+  closeRedpacket()
+}
+
 function closeAnnouncement() {
   try { sessionStorage.setItem(SESSION_KEY, '1') } catch { /* 不阻断关闭操作 */ }
   announcementVisible.value = false
@@ -207,6 +245,7 @@ function settle() {
   if (stopWatch) { stopWatch(); stopWatch = null }
   if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null }
   showAnnouncement()
+  showRedpacket()
 }
 
 onMounted(() => {
@@ -222,6 +261,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  if (redpacketTimer) { clearTimeout(redpacketTimer); redpacketTimer = null }
   if (stopWatch) { stopWatch(); stopWatch = null }
   if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null }
 })
@@ -489,5 +529,84 @@ onBeforeUnmount(() => {
   .tl-cover { width: min(25%, 76px); min-width: 48px; }
   /* 窄屏弹窗横向内边距 22px×2 → 补 27px，仍为弹窗窗口宽度的黄金比例 */
   .tl-game__cover { width: 61.8%; width: calc(61.8cqw + 27px); }
+}
+
+/* 支付宝红包弹窗：叠加在公告弹窗（z-index 300）之上 */
+.redpacket-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(60, 4, 4, 0.55);
+  backdrop-filter: blur(6px);
+  animation: announcement-fade 0.2s ease-out;
+}
+.redpacket-modal {
+  position: relative;
+  width: min(100%, 360px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  padding: 22px 20px 18px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(165deg, #f04438 0%, #d92d20 55%, #b42318 100%);
+  box-shadow: 0 24px 80px rgba(180, 20, 10, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+  animation: announcement-rise 0.25s ease-out;
+  scrollbar-width: thin;
+}
+.redpacket-modal__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.redpacket-modal__close:hover { background: rgba(255, 255, 255, 0.25); }
+.redpacket-modal__title { font: 800 21px/1.35 var(--font-display); margin: 2px 24px 8px; }
+.redpacket-modal__text { font-size: 14px; font-weight: 600; line-height: 1.65; margin: 0 2px 14px; color: #ffe9d6; }
+.redpacket-modal__qr {
+  display: block;
+  width: min(100%, 280px);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 14px;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.35);
+}
+.redpacket-modal__actions { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+.redpacket-modal__today {
+  padding: 9px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 100px;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.redpacket-modal__ok {
+  padding: 9px 22px;
+  border: 0;
+  border-radius: 100px;
+  background: linear-gradient(135deg, #ffd166, #ffb020);
+  color: #7a2e0e;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(255, 176, 32, 0.45);
+}
+@media (max-width: 480px) {
+  .redpacket-modal { width: min(100%, 330px); padding: 20px 16px 16px; }
+  .redpacket-modal__title { font-size: 19px; }
+  .redpacket-modal__qr { width: min(100%, 250px); }
 }
 </style>
