@@ -99876,5 +99876,83 @@
       "storeUrl": "https://store.steampowered.com/app/4787460/",
       "fetchedAt": "2026-12-22T23:22:49.351Z"
     }
+  },
+  {
+    "id": "other-202612-0028",
+    "title": "汽车修理厂整理师/Auto Mechanic Tidy Up   Build.26989085   免安装中文版",
+    "enTitle": "Auto Mechanic Tidy Up",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/305b9956c97a?pwd=Cgjc",
+    "pwd": "Cgjc",
+    "size": "1.3GB",
+    "sizeBytes": 1387342968,
+    "cover": "/covers/5529210.webp",
+    "steamAppID": 5529210,
+    "desc": "汽车维修厂里一片混乱：工具和备用零件混在一起，有些物品沾满了污垢，汽车零件也散落在整个工作间里。 Auto Mechanic Tidy Up 是一款清洁维修厂并组装汽车的游戏。清理杂物，为每件物品找到合适的位置，一步步将杂乱不堪的维修厂变成整洁有序的工作空间。 每件工具都有自己的位置 分类整理工具和备用零件，找到合适的货架，并将所有物品放回原位。每清理完一堆杂物，维修厂就会变得更加宽敞整洁。 清洁还能挽救的物品 有些物品需要先清除污垢。而沾满油污的东西则要扔进垃圾桶——它们已经不适合继续放在货架上了。 用141个零件组装汽车 清理过程中，寻找散落在维修厂各处的汽车零件。找到全部141个零件，并将它们安装到正确的位置，组装出一辆完整的汽车。 从一片混乱开始，以整洁的维修厂和组装完成的汽车结束！",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-22T23:38:18+08:00",
+    "updatedAt": "2026-12-22T23:38:18+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5529210,
+      "developer": "Tovarishch Games",
+      "publisher": "PlayWay S.A.",
+      "releaseDate": "2026 年 11 月 26 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 西班牙语 - 拉丁美洲, 繁体中文, 简体中文, 韩语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 俄语, 土耳其语, 日语",
+      "summary": "整理汽车维修厂！分类整理工具和备用零件，将所有物品归位，清除污垢，并一步步组装出一辆汽车！",
+      "description": "汽车维修厂里一片混乱：工具和备用零件混在一起，有些物品沾满了污垢，汽车零件也散落在整个工作间里。\nAuto Mechanic Tidy Up是一款清洁维修厂并组装汽车的游戏。清理杂物，为每件物品找到合适的位置，一步步将杂乱不堪的维修厂变成整洁有序的工作空间。每件工具都有自己的位置\n分类整理工具和备用零件，找到合适的货架，并将所有物品放回原位。每清理完一堆杂物，维修厂就会变得更加宽敞整洁。清洁还能挽救的物品\n有些物品需要先清除污垢。而沾满油污的东西则要扔进垃圾桶——它们已经不适合继续放在货架上了。用141个零件组装汽车\n清理过程中，寻找散落在维修厂各处的汽车零件。找到全部141个零件，并将它们安装到正确的位置，组装出一辆完整的汽车。\n从一片混乱开始，以整洁的维修厂和组装完成的汽车结束！",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/ee3600f6031942825e168fc64f24aa7e440569ff/ss_ee3600f6031942825e168fc64f24aa7e440569ff.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/1b2ae54de3352debfcd5c3e6ee49a8fa814ab94d/ss_1b2ae54de3352debfcd5c3e6ee49a8fa814ab94d.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/6334a750bca65e8eaf24da42d9d240f73c2fac34/ss_6334a750bca65e8eaf24da42d9d240f73c2fac34.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/f19862820e5263077f22fc9c73b18fe9f44071e5/ss_f19862820e5263077f22fc9c73b18fe9f44071e5.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/27e0938222061f862c0e4fce3d16c7feafd6ed38/ss_27e0938222061f862c0e4fce3d16c7feafd6ed38.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/cd06558290b0117611c658dfe0fb9ddf110da52d/ss_cd06558290b0117611c658dfe0fb9ddf110da52d.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/2d83a90198ca1d79b7093e01da2fbe41314b62c4/ss_2d83a90198ca1d79b7093e01da2fbe41314b62c4.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/414acd1e745d18ae7b9f1198ee47399b93336b39/ss_414acd1e745d18ae7b9f1198ee47399b93336b39.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/00c83ceead4da1e500255ce43125e9ed865db7a6/ss_00c83ceead4da1e500255ce43125e9ed865db7a6.1920x1080.jpg?t=1796420026",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/6e4122bc999704058ed057fb4405fc8114cbe29e/ss_6e4122bc999704058ed057fb4405fc8114cbe29e.1920x1080.jpg?t=1796420026"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10",
+          "处理器: Intel Core i7 8700K",
+          "内存: 16 GB RAM",
+          "显卡: RTX 3060",
+          "存储空间: 需要 4 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: Windows 10",
+          "处理器: Intel Core i7 8700K",
+          "内存: 16 GB RAM",
+          "显卡: RTX 3060",
+          "存储空间: 需要 4 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 19,
+        "initial": 19,
+        "discountPercent": 0
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 285,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 92
+      },
+      "storeUrl": "https://store.steampowered.com/app/5529210/",
+      "fetchedAt": "2026-12-22T23:38:23.519Z"
+    }
   }
 ]
