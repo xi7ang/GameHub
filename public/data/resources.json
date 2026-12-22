@@ -99796,5 +99796,85 @@
       "storeUrl": "https://store.steampowered.com/app/4534000/",
       "fetchedAt": "2026-12-22T23:11:18.993Z"
     }
+  },
+  {
+    "id": "rhythm-202612-0009",
+    "title": "喂食之器/Feed The Vessel   Build.26824315   免安装中文版",
+    "enTitle": "Feed The Vessel",
+    "category": "rhythm",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/ce4aea3d9cca?pwd=0Euo",
+    "pwd": "0Euo",
+    "size": "50.9MB",
+    "sizeBytes": 53348993,
+    "cover": "/covers/4787460.webp",
+    "steamAppID": 4787460,
+    "desc": "Feed The Vessel 是一款短小而节奏紧凑的增量游戏：在培养缸中克隆人类，把他们碾磨成肉、血与灵液，喂养货舱深处的神明。 培育克隆体，喂养实体 – 克隆。喂养。重复。 屠宰 – 剥取他们的血肉与骸骨，为你的升级提供燃料。 添旺熔炉 – 焚烧克隆体换取火焰，让飞船自动运转。 照料农场 – 收获灵液。趁作物枯萎之前及时采摘。 搜刮深空 – 派克隆体进入残骸场，一路切割，直达遗物。当心黑洞。 与你喂养之物一战 – 在军械库锻造守卫，将它击倒。 抵达。如果它允许的话。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-22T23:22:44+08:00",
+    "updatedAt": "2026-12-22T23:22:44+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 4787460,
+      "developer": "ashenDev",
+      "publisher": "ashenDev",
+      "releaseDate": "2026 年 11 月 16 日",
+      "genres": [
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文",
+      "summary": "一款短小紧凑的主动型增量游戏：在培养缸里培育克隆体，拿他们喂养实体，将他们屠宰、焚烧以换取肉、血和灵液，升级飞船的各个站点，打造守卫，并在旅途的尽头与实体一战。",
+      "description": "Feed The Vessel 是一款短小而节奏紧凑的增量游戏：在培养缸中克隆人类，把他们碾磨成肉、血与灵液，喂养货舱深处的神明。\n培育克隆体，喂养实体 – 克隆。喂养。重复。\n屠宰 – 剥取他们的血肉与骸骨，为你的升级提供燃料。\n添旺熔炉 – 焚烧克隆体换取火焰，让飞船自动运转。\n照料农场 – 收获灵液。趁作物枯萎之前及时采摘。\n搜刮深空 – 派克隆体进入残骸场，一路切割，直达遗物。当心黑洞。\n与你喂养之物一战 – 在军械库锻造守卫，将它击倒。\n抵达。如果它允许的话。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/68f749d14a01a31842557e78b394dcce10792148/ss_68f749d14a01a31842557e78b394dcce10792148.1920x1080.jpg?t=1794831258",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/71376f9f608e324a68c4215ede5f1fa78884f885/ss_71376f9f608e324a68c4215ede5f1fa78884f885.1920x1080.jpg?t=1794831258",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/56cc2f153db0731a5ecc32a40fb4f094de6b94ec/ss_56cc2f153db0731a5ecc32a40fb4f094de6b94ec.1920x1080.jpg?t=1794831258",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/cb6a780cf312f0adc30171adf23842c8cef776d8/ss_cb6a780cf312f0adc30171adf23842c8cef776d8.1920x1080.jpg?t=1794831258",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/73df625b795fc760bcd8b3c9541571cd765e26a4/ss_73df625b795fc760bcd8b3c9541571cd765e26a4.1920x1080.jpg?t=1794831258",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/dc8ee5cb41cfc1873997dc4511f3c2ac6910a276/ss_dc8ee5cb41cfc1873997dc4511f3c2ac6910a276.1920x1080.jpg?t=1794831258",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/bc3a952c2568d49a4d34e334f9ee3b81cfaa0342/ss_bc3a952c2568d49a4d34e334f9ee3b81cfaa0342.1920x1080.jpg?t=1794831258",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787460/a132e36273747db6398fded6f759fe6258c69f7f/ss_a132e36273747db6398fded6f759fe6258c69f7f.1920x1080.jpg?t=1794831258"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 64-bit",
+          "处理器: Intel Core i3-4130 / AMD FX-6300 或同级处理器",
+          "内存: 4 GB RAM",
+          "显卡: 任何支持 DirectX 11 的 GPU（Intel HD 4400 或更好）",
+          "DirectX 版本: 11",
+          "存储空间: 需要 500 MB 可用空间",
+          "声卡: 无需声卡"
+        ],
+        "recommended": [
+          "操作系统: Windows 11 64-bit",
+          "处理器: Intel Core i3-4130 / AMD FX-6300 or equivalent",
+          "内存: 6 GB RAM",
+          "显卡: Any DirectX 11 capable GPU (Intel HD 4400 or better)",
+          "DirectX 版本: 11",
+          "存储空间: 需要 500 MB 可用空间",
+          "声卡: Not required"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 15.6,
+        "initial": 24,
+        "discountPercent": 35
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 40,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 90
+      },
+      "storeUrl": "https://store.steampowered.com/app/4787460/",
+      "fetchedAt": "2026-12-22T23:22:49.351Z"
+    }
   }
 ]
