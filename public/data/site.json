@@ -7,8 +7,46 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-22-84",
+    "version": "2026-12-23-85",
     "items": [
+      {
+        "date": "2026-12-23",
+        "tag": "更新",
+        "title": "【2026-12-23】游戏资源更新通知",
+        "games": [
+          {
+            "title": "极速矢量EX/BOOST VECTOR EX   Build.27542895   免安装中文版",
+            "description": "高速跑酷竞速火力全开，手工赛道、独特路线和在线对决等你冲到最快！",
+            "url": "https://pan.devmini.space/resource.html?id=jdap6e",
+            "cover": "/covers/3832030.webp"
+          },
+          {
+            "title": "PROFITS 2167：行星资源优化与货运基建技术员模拟器/PROFITS 2167   Build.27300159   免安装中文版",
+            "description": "驾驶星际列车穿梭小行星隧道，兼顾资源运输、塔防守点与高压经营取舍！",
+            "url": "https://pan.devmini.space/resource.html?id=7v2ze5",
+            "cover": "/covers/4534000.webp"
+          },
+          {
+            "title": "喂食之器/Feed The Vessel   Build.26824315   免安装中文版",
+            "description": "克隆、屠宰、喂养深空实体，边经营飞船边在诡异增量循环里一路升级！",
+            "url": "https://pan.devmini.space/resource.html?id=5cobmj",
+            "cover": "/covers/4787460.webp"
+          },
+          {
+            "title": "汽车修理厂整理师/Auto Mechanic Tidy Up   Build.26989085   免安装中文版",
+            "description": "整理脏乱维修厂、分类工具零件，最后用141个部件亲手组装出一辆完整汽车！",
+            "url": "https://pan.devmini.space/resource.html?id=i5xg3q",
+            "cover": "/covers/5529210.webp"
+          },
+          {
+            "title": "面包店整理师/Tidy Bakery   Build.27351561   免安装中文版",
+            "description": "把混乱面包店整理成温馨小店，3000多件糕点等你分类归位，还有调皮猫咪捣乱！",
+            "url": "https://pan.devmini.space/resource.html?id=ifx1sp",
+            "cover": "/covers/5322140.webp"
+          }
+        ],
+        "content": "🎉 今晚新资源到站！这波 5 款新货刚刚补齐，来看看有没有你的菜~\n\n🎮《极速矢量EX/BOOST VECTOR EX   Build.27542895   免安装中文版》（竞速）\n高速跑酷竞速火力全开，手工赛道、独特路线和在线对决等你冲到最快！\n详情链接 https://pan.devmini.space/resource.html?id=jdap6e\n\n🎮《PROFITS 2167：行星资源优化与货运基建技术员模拟器/PROFITS 2167   Build.27300159   免安装中文版》（塔防）\n驾驶星际列车穿梭小行星隧道，兼顾资源运输、塔防守点与高压经营取舍！\n详情链接 https://pan.devmini.space/resource.html?id=7v2ze5\n\n🎮《喂食之器/Feed The Vessel   Build.26824315   免安装中文版》（音乐）\n克隆、屠宰、喂养深空实体，边经营飞船边在诡异增量循环里一路升级！\n详情链接 https://pan.devmini.space/resource.html?id=5cobmj\n\n🎮《汽车修理厂整理师/Auto Mechanic Tidy Up   Build.26989085   免安装中文版》（其他）\n整理脏乱维修厂、分类工具零件，最后用141个部件亲手组装出一辆完整汽车！\n详情链接 https://pan.devmini.space/resource.html?id=i5xg3q\n\n🎮《面包店整理师/Tidy Bakery   Build.27351561   免安装中文版》（其他）\n把混乱面包店整理成温馨小店，3000多件糕点等你分类归位，还有调皮猫咪捣乱！\n详情链接 https://pan.devmini.space/resource.html?id=ifx1sp\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-22",
         "tag": "更新",
@@ -1710,7 +1748,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-21T23:33:36+08:00"
+    "watermark": "2026-12-22T23:39:59+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
