@@ -100540,5 +100540,83 @@
       "storeUrl": "https://store.steampowered.com/app/5094940/",
       "fetchedAt": "2026-12-24T23:11:46.428Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0012",
+    "title": "开箱：1比特悖论/UNBOXING 1-BIT PARADOX   Build.26825504   免安装中文版",
+    "enTitle": "UNBOXING: 1-BIT PARADOX",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/bbeee7b8efd2?pwd=05EI",
+    "pwd": "05EI",
+    "size": "335.9MB",
+    "sizeBytes": 352165958,
+    "cover": "/covers/3596910.webp",
+    "steamAppID": 3596910,
+    "desc": "【注意：目前的试玩版（Demo）暂不支持简体中文，但完整版将包含此语言支持。】 死亡是唯一的前进之路 这里没有“游戏结束”（Game Over）。当你死亡时，你的遗骸会留在关卡中。你必须“故意”结束生命，利用遗骸搭建桥梁、挡住致命激光，并为你的下一次转生开启大门开关。配合你的“伙伴方块”，你需要规划好自己的死法，以此解开超过 65 个密室逻辑谜题。自愿赴死，破解悖论。 遇见你的伙伴方块 你并非孤身一人待在循环中。通过投掷、推搡和操控你的“伙伴方块”来触发机关，扭曲悖论的规则。谁知道这颗方块背后隐藏着什么秘密？ 极简主义的悖论 探索一个超现实且相互关联的世界，体验其迷人的复古美学。通过发现并解锁24种独特的1位色调色板——从经典的Game Boy绿色到鲜艳的霓虹对比色——来定制您的视觉体验。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-24T23:23:07+08:00",
+    "updatedAt": "2026-12-24T23:23:07+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 3596910,
+      "developer": "alwaystired44、raylenda",
+      "publisher": "1bitteam",
+      "releaseDate": "2026 年 11 月 10 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "languages": "英语, 西班牙语 - 西班牙, 葡萄牙语 - 巴西, 日语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 繁体中文",
+      "summary": "唯一的出路，就是踏过你自己……字面意义上的。一款建立在你不断堆高的尸体之上的1-bit解谜平台游戏，还有一个时刻注视着你的神秘箱子。",
+      "description": "【注意：目前的试玩版（Demo）暂不支持简体中文，但完整版将包含此语言支持。】\n死亡是唯一的前进之路\n这里没有“游戏结束”（Game Over）。当你死亡时，你的遗骸会留在关卡中。你必须“故意”结束生命，利用遗骸搭建桥梁、挡住致命激光，并为你的下一次转生开启大门开关。配合你的“伙伴方块”，你需要规划好自己的死法，以此解开超过 65 个密室逻辑谜题。自愿赴死，破解悖论。\n遇见你的伙伴方块\n你并非孤身一人待在循环中。通过投掷、推搡和操控你的“伙伴方块”来触发机关，扭曲悖论的规则。谁知道这颗方块背后隐藏着什么秘密？\n极简主义的悖论\n探索一个超现实且相互关联的世界，体验其迷人的复古美学。通过发现并解锁24种独特的1位色调色板——从经典的Game Boy绿色到鲜艳的霓虹对比色——来定制您的视觉体验。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/4332122fd93066467148312f662f6ea6fd402f09/ss_4332122fd93066467148312f662f6ea6fd402f09.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/3791bcd93ad74432abeb19f584ff61873c97f391/ss_3791bcd93ad74432abeb19f584ff61873c97f391.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/6f27e9e76869c609b58277da5ef9bcf739ffa8ba/ss_6f27e9e76869c609b58277da5ef9bcf739ffa8ba.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/833060b26f095310ff47ecac54b66527dba65169/ss_833060b26f095310ff47ecac54b66527dba65169.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/e820d306f5ccb3d6db716d29e179335a2ccc0b39/ss_e820d306f5ccb3d6db716d29e179335a2ccc0b39.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/a1afd2cc33b4a750bda32f76044c678b04a3ebd1/ss_a1afd2cc33b4a750bda32f76044c678b04a3ebd1.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/9dec5105fb113663766f2ee52ff07e782a500d5d/ss_9dec5105fb113663766f2ee52ff07e782a500d5d.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/287edc5ba4b539e09ed237f22cbc48cd664f6538/ss_287edc5ba4b539e09ed237f22cbc48cd664f6538.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/bdde2f6d553ebd8f04d49ee76eaea65d26accd70/ss_bdde2f6d553ebd8f04d49ee76eaea65d26accd70.1920x1080.jpg?t=1794629659",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596910/415942182d90b7b2b155cdf61067c0d81b549309/ss_415942182d90b7b2b155cdf61067c0d81b549309.1920x1080.jpg?t=1794629659"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10",
+          "处理器: Dual Core 2 GHz",
+          "内存: 2 GB RAM",
+          "显卡:  Support for OpenGL 3.3",
+          "存储空间: 需要 1 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "内存: 4 GB RAM"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 24.75,
+        "initial": 33,
+        "discountPercent": 25
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 19,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 100
+      },
+      "storeUrl": "https://store.steampowered.com/app/3596910/",
+      "fetchedAt": "2026-12-24T23:23:11.828Z"
+    }
   }
 ]
