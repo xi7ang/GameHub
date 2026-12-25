@@ -101041,5 +101041,25 @@
       "storeUrl": "https://store.steampowered.com/app/4634150/",
       "fetchedAt": "2026-12-25T23:29:03.856Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0013",
+    "title": "森林冰火人1：森林神庙/Fireboy & Watergirl 1 The Forest Temple   Build.24653010   免安装中文版",
+    "enTitle": "",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/78b3a38145f4?pwd=UqNV",
+    "pwd": "UqNV",
+    "size": "88MB",
+    "sizeBytes": 92268929,
+    "cover": "",
+    "steamAppID": 5084260,
+    "desc": "《森林冰火人1：森林神庙》是经典益智平台游戏系列极具代表性的开篇之作。 解开谜题、争分夺秒，收集全部钻石！ 独自游玩，或与好友一起加入火娃和水娃的首次冒险！支持在同一台设备上与好友同玩，也可通过 Steam 远程同乐联机。 系统配置 最低配置: 操作系统 *: Windows 7 处理器: Intel Pentium 4 内存: 512 MB RAM 存储空间: 需要 177 MB 可用空间 游戏截图",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-25T23:39:52+08:00",
+    "updatedAt": "2026-12-25T23:39:52+08:00",
+    "month": "202612"
   }
 ]
