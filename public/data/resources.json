@@ -100622,7 +100622,7 @@
   {
     "id": "casual-202612-0007",
     "title": "骸骨放置/Bone Idle   Build.27454949   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Bone Idle",
     "category": "casual",
     "tags": [],
     "platform": "quark",
@@ -100630,13 +100630,68 @@
     "pwd": "jCX0",
     "size": "573.3MB",
     "sizeBytes": 601158362,
-    "cover": "",
+    "cover": "/covers/5221700.webp",
     "steamAppID": 5221700,
     "desc": "点击坟墓，收集骨头。雇下第一具骷髅，让它开工。Bone Idle是一款单人增量游戏：从一座小墓地起步，靠一笔笔可疑的投资，养出不断壮大的亡灵队伍。 把骨头再投入到新工人和升级中，或者一键买下所有买得起的东西。每个新工人都会加入人群：骷髅们挖掘自己的地块，把骨头运到仓库，再喂给机器。每座岛都有自己的机械，会随着劳动力增长分三个阶段扩建：绞车把棺材从地里拉出来，把骨头倒进滑槽，坩埚倾倒，铁锤敲击，烟囱冒烟。你征服的每座岛上都会遍布旗帜和骨堆。用自由镜头凑近看看，它们可没白拿工钱。 穿越三幕中的 18 座岛屿，每座岛都有自己的工人、机械和守卫。当守卫挡住去路时，岛屿就会变成竞技场：在每个阶段斩击、格挡、打破封印，召唤战斗之力，并在它跪倒、你的大军冲锋时狠狠一击。每位守卫都能赢得铜牌、银牌或金牌。每一级奖牌都会永久提高产量，而且每次大仪式之后守卫都会归来，让你刷新纪录。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-24T23:38:53+08:00",
     "updatedAt": "2026-12-24T23:38:53+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5221700,
+      "developer": "Skollheim",
+      "publisher": "Skollheim",
+      "releaseDate": "2026 年 10 月 16 日",
+      "genres": [
+        "休闲",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 保加利亚语, 捷克语, 丹麦语, 荷兰语, 芬兰语, 希腊语, 匈牙利语, 印度尼西亚语, 日语, 韩语, 马来语, 挪威语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 罗马尼亚语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 瑞典语, 泰语, 繁体中文, 土耳其语, 乌克兰语, 越南语",
+      "summary": "让亡者开工。挖出骨头，雇佣骷髅，看你的大军把骨头运过 18 座浮空墓园。击败守卫赢取永久奖牌，举行大仪式，培育一棵有 31 个节点的树。你不在的时候，工人们也会继续挖掘。",
+      "description": "点击坟墓，收集骨头。雇下第一具骷髅，让它开工。Bone Idle是一款单人增量游戏：从一座小墓地起步，靠一笔笔可疑的投资，养出不断壮大的亡灵队伍。\n把骨头再投入到新工人和升级中，或者一键买下所有买得起的东西。每个新工人都会加入人群：骷髅们挖掘自己的地块，把骨头运到仓库，再喂给机器。每座岛都有自己的机械，会随着劳动力增长分三个阶段扩建：绞车把棺材从地里拉出来，把骨头倒进滑槽，坩埚倾倒，铁锤敲击，烟囱冒烟。你征服的每座岛上都会遍布旗帜和骨堆。用自由镜头凑近看看，它们可没白拿工钱。\n穿越三幕中的 18 座岛屿，每座岛都有自己的工人、机械和守卫。当守卫挡住去路时，岛屿就会变成竞技场：在每个阶段斩击、格挡、打破封印，召唤战斗之力，并在它跪倒、你的大军冲锋时狠狠一击。每位守卫都能赢得铜牌、银牌或金牌。每一级奖牌都会永久提高产量，而且每次大仪式之后守卫都会归来，让你刷新纪录。让下一轮更强\n准备好重头开始时，就举行大仪式。骨头、工人和岛屿会重置，但你会获得符文，用来培育一棵有 31 个节点的仪式之树。大军分支强化产量和自动购买，骨堂分支奖励守卫、金色坟墓、水晶和奖杯，祭礼分支强化你的铲子、能力、供品和任务。它的树干永无尽头。\n点击坟墓获取额外骨头，接下可选任务，抓住金色坟墓，稳定收入交给工人就好。离开后再回来，还能拿到离线收益，最多计算八小时，按较低的产量结算。总有下一个工人值得你攒骨头。\n癫痫警告：本游戏含有闪光和镜头抖动效果。游戏启动时会显示警告，关闭“震动与闪光”（选项 > 游戏）即可停用这些效果。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/34310b76cea7feb40159dbb603e98680102f77dc/ss_34310b76cea7feb40159dbb603e98680102f77dc.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/9af651af14c606bfb477799762d762d06da4f8f1/ss_9af651af14c606bfb477799762d762d06da4f8f1.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/986aa52ff57856954a7aef70d69ed62fb1caf566/ss_986aa52ff57856954a7aef70d69ed62fb1caf566.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/a23ef53cb955788d2de0d1b5f34f6414c0b7ac76/ss_a23ef53cb955788d2de0d1b5f34f6414c0b7ac76.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/9eae0bde0e7e55a5e8cd0662355264aef02d1438/ss_9eae0bde0e7e55a5e8cd0662355264aef02d1438.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/e3bb0c61fd1e4dfe63b98dcee4f1f8098975928c/ss_e3bb0c61fd1e4dfe63b98dcee4f1f8098975928c.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/b43b293c3cd567cde39387faecfc0606fd439d02/ss_b43b293c3cd567cde39387faecfc0606fd439d02.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/5037b70ea46613f650e79054f08732e37008cf66/ss_5037b70ea46613f650e79054f08732e37008cf66.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/899bcec52d23466d0d817b7e495fe51d015da704/ss_899bcec52d23466d0d817b7e495fe51d015da704.1920x1080.jpg?t=1797207529",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/884cf6fc24794b09e939bd3eed15e7e69646c053/ss_884cf6fc24794b09e939bd3eed15e7e69646c053.1920x1080.jpg?t=1797207529"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 21H1 (19043), Windows 11 (x64)",
+          "处理器: x64 (SSE2)",
+          "内存: 8 GB RAM",
+          "显卡: DirectX 11",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 15.4,
+        "initial": 22,
+        "discountPercent": 30
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 16,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 81
+      },
+      "storeUrl": "https://store.steampowered.com/app/5221700/",
+      "fetchedAt": "2026-12-24T23:58:34.690Z"
+    }
   }
 ]
