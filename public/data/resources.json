@@ -100622,7 +100622,7 @@
   {
     "id": "casual-202612-0007",
     "title": "骸骨放置/Bone Idle   Build.27454949   免安装中文版",
-    "enTitle": "Bone Idle",
+    "enTitle": "",
     "category": "casual",
     "tags": [],
     "platform": "quark",
@@ -100630,68 +100630,97 @@
     "pwd": "jCX0",
     "size": "573.3MB",
     "sizeBytes": 601158362,
-    "cover": "/covers/5221700.webp",
+    "cover": "",
     "steamAppID": 5221700,
     "desc": "点击坟墓，收集骨头。雇下第一具骷髅，让它开工。Bone Idle是一款单人增量游戏：从一座小墓地起步，靠一笔笔可疑的投资，养出不断壮大的亡灵队伍。 把骨头再投入到新工人和升级中，或者一键买下所有买得起的东西。每个新工人都会加入人群：骷髅们挖掘自己的地块，把骨头运到仓库，再喂给机器。每座岛都有自己的机械，会随着劳动力增长分三个阶段扩建：绞车把棺材从地里拉出来，把骨头倒进滑槽，坩埚倾倒，铁锤敲击，烟囱冒烟。你征服的每座岛上都会遍布旗帜和骨堆。用自由镜头凑近看看，它们可没白拿工钱。 穿越三幕中的 18 座岛屿，每座岛都有自己的工人、机械和守卫。当守卫挡住去路时，岛屿就会变成竞技场：在每个阶段斩击、格挡、打破封印，召唤战斗之力，并在它跪倒、你的大军冲锋时狠狠一击。每位守卫都能赢得铜牌、银牌或金牌。每一级奖牌都会永久提高产量，而且每次大仪式之后守卫都会归来，让你刷新纪录。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-24T23:38:53+08:00",
     "updatedAt": "2026-12-24T23:38:53+08:00",
+    "month": "202612"
+  },
+  {
+    "id": "shooter-202612-0009",
+    "title": "摆放就好：温馨小屋整理记/Just Place It Tidy Up the Cozy House   Build.27595194   免安装中文版",
+    "enTitle": "Just Place It: Tidy Up the Cozy House",
+    "category": "shooter",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/43ed1c68dbd4?pwd=sSP5",
+    "pwd": "sSP5",
+    "size": "3.6GB",
+    "sizeBytes": 3882406147,
+    "cover": "",
+    "steamAppID": 4984150,
+    "desc": "欢迎来到这款沉浸式 3D 第一人称收纳整理游戏，在轻松治愈的氛围中卸下疲惫。步入堆满数千件物品的杂乱房间，亲手让混乱重归井然，在没有时间限制、也不会失败的自由空间里，打造真正温馨如家的港湾。 超过 3,000 件物理物品与 999+ 种独特物件：面对散落在地板与台面上的成堆杂物，拾起一件件物品，找到它们的专属区域并妥善安放。探索数百种各具特色的装饰品与生活日用品——包括食品杂货、书籍、冰箱贴、古董摆件等等，每一件都在等待回到属于它的位置。 将物品归位即可赚取金钱，用来解锁实用的新技能与高效加成。 移动升级：解锁冲刺、跳跃和蹲伏等基础移动能力，以及能让你在杂物堆中轻松穿梭的特殊专长。 效率升级：同时拿取更多物品、延长拾取距离，并扩大物品摆放预览的显示范围。 搜索升级：快速获知手中物品所属的置物架、追踪置物架上虚影对应的物品，并精准定位散落在屋内各处的同类物品。 需要额外的助力吗？",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-25T00:04:37+08:00",
+    "updatedAt": "2026-12-25T00:04:37+08:00",
     "month": "202612",
     "steam": {
-      "appId": 5221700,
-      "developer": "Skollheim",
-      "publisher": "Skollheim",
-      "releaseDate": "2026 年 10 月 16 日",
+      "appId": 4984150,
+      "developer": "Studio Clowder",
+      "publisher": "Studio Clowder",
+      "releaseDate": "2026 年 12 月 11 日",
       "genres": [
         "休闲",
+        "独立",
         "模拟"
       ],
-      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 保加利亚语, 捷克语, 丹麦语, 荷兰语, 芬兰语, 希腊语, 匈牙利语, 印度尼西亚语, 日语, 韩语, 马来语, 挪威语, 波兰语, 葡萄牙语 - 巴西, 葡萄牙语 - 葡萄牙, 罗马尼亚语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 瑞典语, 泰语, 繁体中文, 土耳其语, 乌克兰语, 越南语",
-      "summary": "让亡者开工。挖出骨头，雇佣骷髅，看你的大军把骨头运过 18 座浮空墓园。击败守卫赢取永久奖牌，举行大仪式，培育一棵有 31 个节点的树。你不在的时候，工人们也会继续挖掘。",
-      "description": "点击坟墓，收集骨头。雇下第一具骷髅，让它开工。Bone Idle是一款单人增量游戏：从一座小墓地起步，靠一笔笔可疑的投资，养出不断壮大的亡灵队伍。\n把骨头再投入到新工人和升级中，或者一键买下所有买得起的东西。每个新工人都会加入人群：骷髅们挖掘自己的地块，把骨头运到仓库，再喂给机器。每座岛都有自己的机械，会随着劳动力增长分三个阶段扩建：绞车把棺材从地里拉出来，把骨头倒进滑槽，坩埚倾倒，铁锤敲击，烟囱冒烟。你征服的每座岛上都会遍布旗帜和骨堆。用自由镜头凑近看看，它们可没白拿工钱。\n穿越三幕中的 18 座岛屿，每座岛都有自己的工人、机械和守卫。当守卫挡住去路时，岛屿就会变成竞技场：在每个阶段斩击、格挡、打破封印，召唤战斗之力，并在它跪倒、你的大军冲锋时狠狠一击。每位守卫都能赢得铜牌、银牌或金牌。每一级奖牌都会永久提高产量，而且每次大仪式之后守卫都会归来，让你刷新纪录。让下一轮更强\n准备好重头开始时，就举行大仪式。骨头、工人和岛屿会重置，但你会获得符文，用来培育一棵有 31 个节点的仪式之树。大军分支强化产量和自动购买，骨堂分支奖励守卫、金色坟墓、水晶和奖杯，祭礼分支强化你的铲子、能力、供品和任务。它的树干永无尽头。\n点击坟墓获取额外骨头，接下可选任务，抓住金色坟墓，稳定收入交给工人就好。离开后再回来，还能拿到离线收益，最多计算八小时，按较低的产量结算。总有下一个工人值得你攒骨头。\n癫痫警告：本游戏含有闪光和镜头抖动效果。游戏启动时会显示警告，关闭“震动与闪光”（选项 > 游戏）即可停用这些效果。",
+      "languages": "英语, 德语, 日语, 韩语, 俄语, 简体中文, 法语, 意大利语, 西班牙语 - 西班牙, 土耳其语, 繁体中文",
+      "summary": "《Just Place It: Tidy Up the Cozy House》是一款温馨治愈的第一人称家居收纳模拟器。拾起并摆放 3,000 多件散落物品，解锁实用技能，用自定义置物架布局装点你的空间。在零压力的轻松旅程中整理超过 999 种独特物件。",
+      "description": "欢迎来到这款沉浸式 3D 第一人称收纳整理游戏，在轻松治愈的氛围中卸下疲惫。步入堆满数千件物品的杂乱房间，亲手让混乱重归井然，在没有时间限制、也不会失败的自由空间里，打造真正温馨如家的港湾。\n超过 3,000 件物理物品与 999+ 种独特物件：面对散落在地板与台面上的成堆杂物，拾起一件件物品，找到它们的专属区域并妥善安放。探索数百种各具特色的装饰品与生活日用品——包括食品杂货、书籍、冰箱贴、古董摆件等等，每一件都在等待回到属于它的位置。\n将物品归位即可赚取金钱，用来解锁实用的新技能与高效加成。\n移动升级：解锁冲刺、跳跃和蹲伏等基础移动能力，以及能让你在杂物堆中轻松穿梭的特殊专长。\n效率升级：同时拿取更多物品、延长拾取距离，并扩大物品摆放预览的显示范围。\n搜索升级：快速获知手中物品所属的置物架、追踪置物架上虚影对应的物品，并精准定位散落在屋内各处的同类物品。\n需要额外的助力吗？前往车库里的泡泡糖机即可获取随机增益效果，例如缩短技能冷却时间、为现有技能附加额外效果，以及加快物品的拾取与放置速度。\n整理房间可不只是大扫除而已，对吧？它更是展现个人品味、营造专属氛围的方式。使用 3 种风格迥异的置物架布局，随心塑造契合你心情的空间：\n完美主义（The Perfectionist）：精准、对称、严丝合缝的整洁陈列。\n温馨生活（Lived-in）：温暖、亲切、自然舒适的居家摆设。\n创意混沌（Creative Chaos）：不拘一格、富有表现力与艺术感的自由布局。\n自定义氛围：将窗外天气从明媚晨光切换为淅沥细雨，并通过游戏内置的音乐播放器聆听你喜爱的曲目。\n零压力、无评分、无时间限制，看着杂乱无章的房间在一件件物品的归位中化作宁静港湾。\n整理超过 3,000 件物理物品与超过 999 种独特物件，涵盖日常杂货到古董软装。\n将物品摆放到正确的位置即可赚取金钱，从而解锁移动加成、效率提升、智能寻物能力，以及来自车库泡泡糖机的随机额外增益。\n三种鲜明的收纳风格任你布置：完美主义、温馨生活或创意混沌。\n自由切换晴雨天气，并在游戏内播放你最喜爱的音乐。",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/34310b76cea7feb40159dbb603e98680102f77dc/ss_34310b76cea7feb40159dbb603e98680102f77dc.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/9af651af14c606bfb477799762d762d06da4f8f1/ss_9af651af14c606bfb477799762d762d06da4f8f1.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/986aa52ff57856954a7aef70d69ed62fb1caf566/ss_986aa52ff57856954a7aef70d69ed62fb1caf566.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/a23ef53cb955788d2de0d1b5f34f6414c0b7ac76/ss_a23ef53cb955788d2de0d1b5f34f6414c0b7ac76.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/9eae0bde0e7e55a5e8cd0662355264aef02d1438/ss_9eae0bde0e7e55a5e8cd0662355264aef02d1438.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/e3bb0c61fd1e4dfe63b98dcee4f1f8098975928c/ss_e3bb0c61fd1e4dfe63b98dcee4f1f8098975928c.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/b43b293c3cd567cde39387faecfc0606fd439d02/ss_b43b293c3cd567cde39387faecfc0606fd439d02.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/5037b70ea46613f650e79054f08732e37008cf66/ss_5037b70ea46613f650e79054f08732e37008cf66.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/899bcec52d23466d0d817b7e495fe51d015da704/ss_899bcec52d23466d0d817b7e495fe51d015da704.1920x1080.jpg?t=1797207529",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/884cf6fc24794b09e939bd3eed15e7e69646c053/ss_884cf6fc24794b09e939bd3eed15e7e69646c053.1920x1080.jpg?t=1797207529"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/41da918b5aaffe3bd8bbc285370a2380f56d8711/ss_41da918b5aaffe3bd8bbc285370a2380f56d8711.1920x1080.jpg?t=1797550339",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/b11f340b3e4d5236ea6560ae7baa42c283799116/ss_b11f340b3e4d5236ea6560ae7baa42c283799116.1920x1080.jpg?t=1797550339",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/f1250af779fca833eac5863b4d258c3b80fedb9e/ss_f1250af779fca833eac5863b4d258c3b80fedb9e.1920x1080.jpg?t=1797550339",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/ba1ad05f6d7b9c718bb1d74cc217d99f8a78adec/ss_ba1ad05f6d7b9c718bb1d74cc217d99f8a78adec.1920x1080.jpg?t=1797550339",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/8257e4ec833febfd56878917a7534613b62317a9/ss_8257e4ec833febfd56878917a7534613b62317a9.1920x1080.jpg?t=1797550339",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/b129a39d2bbb00685db95130503aea76efa6dc93/ss_b129a39d2bbb00685db95130503aea76efa6dc93.1920x1080.jpg?t=1797550339",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/86d84c74f41b7356023191af55f603339e99e6cd/ss_86d84c74f41b7356023191af55f603339e99e6cd.1920x1080.jpg?t=1797550339",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984150/45d30ac9e8d4be0bf3377540f505054bd086b7dd/ss_45d30ac9e8d4be0bf3377540f505054bd086b7dd.1920x1080.jpg?t=1797550339"
       ],
       "requirements": {
         "minimum": [
           "需要 64 位处理器和操作系统",
-          "操作系统: Windows 10 21H1 (19043), Windows 11 (x64)",
-          "处理器: x64 (SSE2)",
-          "内存: 8 GB RAM",
-          "显卡: DirectX 11",
-          "DirectX 版本: 11",
-          "存储空间: 需要 2 GB 可用空间"
+          "操作系统: Windows 11 (64-bit)",
+          "处理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
+          "内存: 12 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon RX 580 (8 GB) / Intel Arc A580 (8 GB)",
+          "DirectX 版本: 12",
+          "存储空间: 需要 4 GB 可用空间",
+          "声卡: Windows compatible audio device",
+          "附注事项: SSD strongly recommended."
         ],
         "recommended": [
-          "需要 64 位处理器和操作系统"
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11 (64-bit)",
+          "处理器: Intel Core i5-11600K / AMD Ryzen 5 5600X",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 3060 (12 GB) / AMD Radeon RX 6700 XT (12 GB) / Intel Arc A770 (16 GB)",
+          "DirectX 版本: 12",
+          "存储空间: 需要 4 GB 可用空间",
+          "声卡: Windows compatible audio device",
+          "附注事项: SSD required for seamless texture streaming."
         ]
       },
       "price": {
         "free": false,
         "currency": "CNY",
-        "final": 15.4,
+        "final": 19.8,
         "initial": 22,
-        "discountPercent": 30
+        "discountPercent": 10
       },
       "rating": {
-        "scoreDesc": "Positive",
-        "totalReviews": 16,
+        "scoreDesc": "Very Positive",
+        "totalReviews": 57,
         "positive": null,
         "negative": null,
-        "positiveRate": 81
+        "positiveRate": 87
       },
-      "storeUrl": "https://store.steampowered.com/app/5221700/",
-      "fetchedAt": "2026-12-24T23:58:34.690Z"
+      "storeUrl": "https://store.steampowered.com/app/4984150/",
+      "fetchedAt": "2026-12-25T00:04:45.848Z"
     }
   }
 ]
