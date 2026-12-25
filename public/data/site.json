@@ -7,8 +7,46 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-24-86",
+    "version": "2026-12-25-87",
     "items": [
+      {
+        "date": "2026-12-25",
+        "tag": "更新",
+        "title": "【2026-12-25】游戏资源更新通知",
+        "games": [
+          {
+            "title": "亲族|血脉羁绊/Kins   Build.27590316   免安装中文版",
+            "description": "支持1至4人合作的实时网格战斗RPG，14种职业、宠物养成和25+小游戏一起开整！",
+            "url": "https://pan.devmini.space/resource.html?id=nr0r2a",
+            "cover": "/covers/4884550.webp"
+          },
+          {
+            "title": "牌术高手/Cardsharp   Build.26497599   免安装中文版",
+            "description": "黑暗房间里的21点生死局，输掉一手牌就少一根手指，还能用道具给对手添堵！",
+            "url": "https://pan.devmini.space/resource.html?id=mlu8p9",
+            "cover": "/covers/5094940.webp"
+          },
+          {
+            "title": "开箱：1比特悖论/UNBOXING 1-BIT PARADOX   Build.26825504   免安装中文版",
+            "description": "用自己的遗骸搭桥、挡激光，在1-bit复古世界里解开65+个死亡悖论谜题！",
+            "url": "https://pan.devmini.space/resource.html?id=pjs7vr",
+            "cover": "/covers/3596910.webp"
+          },
+          {
+            "title": "骸骨放置/Bone Idle   Build.27454949   免安装中文版",
+            "description": "从小墓地起步，点击收集骨头、雇佣骷髅、扩张岛屿，把亡灵流水线越做越大！",
+            "url": "https://pan.devmini.space/resource.html?id=fgjzzc",
+            "cover": ""
+          },
+          {
+            "title": "摆放就好：温馨小屋整理记/Just Place It Tidy Up the Cozy House   Build.27595194   免安装中文版",
+            "description": "零压力第一人称收纳整理，归位3000+件物品，打造你自己的温馨小屋！",
+            "url": "https://pan.devmini.space/resource.html?id=7ie5s9",
+            "cover": ""
+          }
+        ],
+        "content": "🎉 今晚新资源到站！这波 5 款新货刚刚补齐，来看看有没有你的菜~\n\n🎮《亲族|血脉羁绊/Kins   Build.27590316   免安装中文版》（体育）（12-24 上新）\n支持1至4人合作的实时网格战斗RPG，14种职业、宠物养成和25+小游戏一起开整！\n详情链接 https://pan.devmini.space/resource.html?id=nr0r2a\n\n🎮《牌术高手/Cardsharp   Build.26497599   免安装中文版》（其他）（12-24 上新）\n黑暗房间里的21点生死局，输掉一手牌就少一根手指，还能用道具给对手添堵！\n详情链接 https://pan.devmini.space/resource.html?id=mlu8p9\n\n🎮《开箱：1比特悖论/UNBOXING 1-BIT PARADOX   Build.26825504   免安装中文版》（解谜）（12-24 上新）\n用自己的遗骸搭桥、挡激光，在1-bit复古世界里解开65+个死亡悖论谜题！\n详情链接 https://pan.devmini.space/resource.html?id=pjs7vr\n\n🎮《骸骨放置/Bone Idle   Build.27454949   免安装中文版》（休闲）（12-24 上新）\n从小墓地起步，点击收集骨头、雇佣骷髅、扩张岛屿，把亡灵流水线越做越大！\n详情链接 https://pan.devmini.space/resource.html?id=fgjzzc\n\n🎮《摆放就好：温馨小屋整理记/Just Place It Tidy Up the Cozy House   Build.27595194   免安装中文版》（射击）（12-25 上新）\n零压力第一人称收纳整理，归位3000+件物品，打造你自己的温馨小屋！\n详情链接 https://pan.devmini.space/resource.html?id=7ie5s9\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-24",
         "tag": "更新",
@@ -1786,7 +1824,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-23T23:48:22+08:00"
+    "watermark": "2026-12-25T00:04:37+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
