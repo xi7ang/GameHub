@@ -101711,5 +101711,25 @@
       "storeUrl": "https://store.steampowered.com/app/4843520/",
       "fetchedAt": "2026-12-27T23:23:26.270Z"
     }
+  },
+  {
+    "id": "puzzle-202612-0014",
+    "title": "星际谜阵/Satelital   Build.26668287   免安装中文版",
+    "enTitle": "",
+    "category": "puzzle",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/100907bd6921?pwd=bapR",
+    "pwd": "bapR",
+    "size": "595.2MB",
+    "sizeBytes": 624158670,
+    "cover": "",
+    "steamAppID": 3256790,
+    "desc": "《Satelital》 是一款规则探索类游戏，玩家需通过观察和实验来解开外星谜题。完整通关需要 2 到 5 小时 。 在六颗天体之间穿梭，每颗天体都拥有独特的规则体系。将符号放置在网格上，研究它们之间的相互作用，从而了解其运作原理。每个谜题都会引入一个新概念，并在你之前所学的基础上进一步拓展，无需冗长的教程或明确的解释。 聆听宁静的氛围音景，按自己的节奏探索宇宙。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-27T23:38:02+08:00",
+    "updatedAt": "2026-12-27T23:38:02+08:00",
+    "month": "202612"
   }
 ]
