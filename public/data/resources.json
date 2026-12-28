@@ -101947,5 +101947,83 @@
       "storeUrl": "https://store.steampowered.com/app/5589670/",
       "fetchedAt": "2026-12-28T23:05:33.214Z"
     }
+  },
+  {
+    "id": "other-202612-0036",
+    "title": "向月而生/Moon-Oriented Autonomous Biological Model   Build.27602829   免安装中文版",
+    "enTitle": "Moon-Oriented Autonomous Biological Model",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/31ac7e34ccc2?pwd=eu9N",
+    "pwd": "eu9N",
+    "size": "266.3MB",
+    "sizeBytes": 279219343,
+    "cover": "/covers/2780850.webp",
+    "steamAppID": 2780850,
+    "desc": "Moon-Oriented Autonomous Biological Model 你不觉得过度思考很痛苦吗？我睡不着，无法正常思考。这，这让我难受…手机这类的东西就不该存在…带我去月球吧。有时候会想得要疯。啊，我现在该怎么办？我们会没事吧？我们的地球…地球…会…这个夜晚会保护我们吗？那必然出现的晨光会再次迎接我们吗？多爱我一点…4：05真是个无聊的时间。单调又无趣的时间。一个没人知晓该何去何从的时间。我们所爱的音乐和故事会丰富我们的生活。我们会没事的。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-28T23:16:57+08:00",
+    "updatedAt": "2026-12-28T23:16:57+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 2780850,
+      "developer": "Mortem4",
+      "publisher": "Mortem4",
+      "releaseDate": "2026 年 11 月 3 日",
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "languages": "英语, 日语, 韩语, 俄语, 繁体中文, 简体中文",
+      "summary": "When I was sunken in a deep depression, I set off on a journey.",
+      "description": "Moon-Oriented Autonomous Biological Model\n你不觉得过度思考很痛苦吗？我睡不着，无法正常思考。这，这让我难受…手机这类的东西就不该存在…带我去月球吧。有时候会想得要疯。啊，我现在该怎么办？我们会没事吧？我们的地球…地球…会…这个夜晚会保护我们吗？那必然出现的晨光会再次迎接我们吗？多爱我一点…4：05真是个无聊的时间。单调又无趣的时间。一个没人知晓该何去何从的时间。我们所爱的音乐和故事会丰富我们的生活。我们会没事的。\n- 特点\n互动媒体艺术\n游戏时长较短，约为 1 小时\n几乎没有战斗或解谜元素\n通过点击屏幕上的元素来推进故事的游戏\n-Credits\nIllustration help - ChoiMinQue\nFont\nStray — MaowCraft1282 — CC BY-ND 3.0\nCubic 11 — ACh — SIL Open Font License 1.1\nZ Labs Pixel 12px (CN) — Z Labs — SIL Open Font License 1.1\nGalmuri 11 — Lee Minseo (quiple) — SIL Open Font License 1.1\nNeo둥근모 — Eunbin Jeong (Dalgona.) — SIL Open Font License 1.1\nIntel One Mono Medium — Intel One Mono Project Authors — SIL Open Font License 1.1\nEnglish translation - STONEONE\nRussian translation - snr_nik\nTraditional Chinese translation - JiaXi Yu\n简体中文翻译 - 超波奇酱",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780850/1e5d5a81ad6b3fc5b3ea1079c451745338b290c1/ss_1e5d5a81ad6b3fc5b3ea1079c451745338b290c1.1920x1080.jpg?t=1797957326",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780850/0be137eaa69b6de5ca8bb39ac98547176a30c4f1/ss_0be137eaa69b6de5ca8bb39ac98547176a30c4f1.1920x1080.jpg?t=1797957326",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780850/f335e4145104caa294b641a72b4c03cec05b0c90/ss_f335e4145104caa294b641a72b4c03cec05b0c90.1920x1080.jpg?t=1797957326",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780850/28b3e7f506acda89ac9e1b34f968e4383ae86170/ss_28b3e7f506acda89ac9e1b34f968e4383ae86170.1920x1080.jpg?t=1797957326",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780850/7110fe775ac3010d8f66f525f84bf676541d5fbe/ss_7110fe775ac3010d8f66f525f84bf676541d5fbe.1920x1080.jpg?t=1797957326",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780850/87ff8773ca909832c241b21ae53f14b8eec79d38/ss_87ff8773ca909832c241b21ae53f14b8eec79d38.1920x1080.jpg?t=1797957326"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: windows10",
+          "处理器: i3",
+          "内存: 100 MB RAM",
+          "显卡: nVidia GT1030",
+          "存储空间: 需要 400 MB 可用空间",
+          "声卡: Realtek"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: windows10",
+          "处理器: i3",
+          "内存: 100 MB RAM",
+          "显卡: nVidia GT1030",
+          "存储空间: 需要 400 MB 可用空间",
+          "声卡: Realtek"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 8.8,
+        "initial": 11,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 137,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 89
+      },
+      "storeUrl": "https://store.steampowered.com/app/2780850/",
+      "fetchedAt": "2026-12-28T23:17:01.449Z"
+    }
   }
 ]
