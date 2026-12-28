@@ -102025,5 +102025,81 @@
       "storeUrl": "https://store.steampowered.com/app/2780850/",
       "fetchedAt": "2026-12-28T23:17:01.449Z"
     }
+  },
+  {
+    "id": "fighting-202612-0001",
+    "title": "黑帮之路/Gangsters Way   Build.26664831   免安装中文版",
+    "enTitle": "Gangsters Way",
+    "category": "fighting",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/b47da16536bd?pwd=RTxe",
+    "pwd": "RTxe",
+    "size": "800.2MB",
+    "sizeBytes": 839053992,
+    "cover": "/covers/3724680.webp",
+    "steamAppID": 3724680,
+    "desc": "一场一场打过去，向黑帮宣战 Gangsters Way 是一款单人第三人称动作格斗游戏。扮演街头斗士约翰·布朗，在一对一决斗和以一敌多的混战中迎战黑帮最强的打手。 闪避、反击、打出连招 观察对手的动作，躲开来袭的拳脚，抓住破绽打出连招。陷入混战时，解决眼前的对手，也要留意其他正在逼近的人。 看准时机施展必杀技 等对手露出破绽，再使出必杀技。一次干脆利落的命中，就能为你争取转身迎战下一个对手的机会。 靠拳头赢得家族的一席之地 约翰·布朗惹上了黑帮老大维克托·“獠牙”·洛伦佐。如今，洛伦佐给了他一个加入家族的机会。条件很简单：打败老大手下最强的打手。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-28T23:28:27+08:00",
+    "updatedAt": "2026-12-28T23:28:27+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 3724680,
+      "developer": "Whale Rock Games",
+      "publisher": "Whale Rock Games",
+      "releaseDate": "2026 年 11 月 16 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "体育"
+      ],
+      "languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 繁体中文, 简体中文, 韩语, 波兰语, 葡萄牙语 - 葡萄牙, 俄语, 泰语, 土耳其语, 乌克兰语, 捷克语, 日语",
+      "summary": "在这款单人第三人称动作格斗游戏中，靠拳头赢得黑帮家族的一席之地。闪避攻击、打出连招、施展必杀技，在一对一决斗和以一敌多的混战中迎战黑帮最强的打手。",
+      "description": "一场一场打过去，向黑帮宣战\nGangsters Way 是一款单人第三人称动作格斗游戏。扮演街头斗士约翰·布朗，在一对一决斗和以一敌多的混战中迎战黑帮最强的打手。\n闪避、反击、打出连招\n观察对手的动作，躲开来袭的拳脚，抓住破绽打出连招。陷入混战时，解决眼前的对手，也要留意其他正在逼近的人。\n看准时机施展必杀技\n等对手露出破绽，再使出必杀技。一次干脆利落的命中，就能为你争取转身迎战下一个对手的机会。\n靠拳头赢得家族的一席之地\n约翰·布朗惹上了黑帮老大维克托·“獠牙”·洛伦佐。如今，洛伦佐给了他一个加入家族的机会。条件很简单：打败老大手下最强的打手。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724680/adc27e8b0321a48c8a82a76ebe2cba76dba1e1dc/ss_adc27e8b0321a48c8a82a76ebe2cba76dba1e1dc.1920x1080.jpg?t=1794869417",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724680/0821ccc4bbd44a5c453d6810984ea2c104450c0d/ss_0821ccc4bbd44a5c453d6810984ea2c104450c0d.1920x1080.jpg?t=1794869417",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724680/2612fd8f7824defe8db1f0b73dbe419dacd05ec8/ss_2612fd8f7824defe8db1f0b73dbe419dacd05ec8.1920x1080.jpg?t=1794869417",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724680/5807598b057afec272e77d8df30a14b4eb221aac/ss_5807598b057afec272e77d8df30a14b4eb221aac.1920x1080.jpg?t=1794869417",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724680/335e6a9efad394180f24363a0d54430fadd4bd7b/ss_335e6a9efad394180f24363a0d54430fadd4bd7b.1920x1080.jpg?t=1794869417"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (64 bit)",
+          "处理器: Intel Core i5-4590 / AMD FX 8350",
+          "显卡: Nvidia GTX 1060",
+          "DirectX 版本: 11",
+          "存储空间: 需要 4 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (64 bit)",
+          "处理器: Intel Core i5-4590 / AMD FX 8350",
+          "显卡: NVIDIA GeForce GTX 1660 SUPER / AMD Radeon RX 5600 XT",
+          "DirectX 版本: 11",
+          "存储空间: 需要 6 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 22.2,
+        "initial": 74,
+        "discountPercent": 70
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 60,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 83
+      },
+      "storeUrl": "https://store.steampowered.com/app/3724680/",
+      "fetchedAt": "2026-12-28T23:28:32.288Z"
+    }
   }
 ]
