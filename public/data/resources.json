@@ -101803,7 +101803,7 @@
     "id": "other-202612-0034",
     "title": "旅行猫咪：圣诞倒数日历/Travellin Cats Advent Calendar   Build.27582681   免安装中文版",
     "enTitle": "Travellin Cats Advent Calendar",
-    "category": "other",
+    "category": "casual",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/403d12675e6a?pwd=NdXd",
@@ -101872,7 +101872,7 @@
     "id": "other-202612-0035",
     "title": "依附于我/Stuck On Me   Build.27606197   免安装中文版",
     "enTitle": "Stuck On Me",
-    "category": "other",
+    "category": "casual",
     "tags": [],
     "platform": "quark",
     "url": "https://pan.quark.cn/s/c4320a881558?pwd=YlOa",
@@ -102105,7 +102105,7 @@
   {
     "id": "simulation-202612-0022",
     "title": "繁荣与衰退：财政部长的困境/Boom and Bust A Minister’s Dilemma   Build.27651253   免安装中文版",
-    "enTitle": "",
+    "enTitle": "Boom and Bust: A Minister's Dilemma",
     "category": "simulation",
     "tags": [],
     "platform": "quark",
@@ -102113,13 +102113,79 @@
     "pwd": "kkse",
     "size": "1.9GB",
     "sizeBytes": 2041125497,
-    "cover": "",
+    "cover": "/covers/5783200.webp",
     "steamAppID": 5783200,
     "desc": "从部长的办公桌开始重建国家 科尔扎基亚的旧政府已经倒台。货币不断贬值，银行隐瞒亏损，临时政府急需有人来维持经济运转。你从海外归来，接下了这份差事。 身为财政与国家重建部长，你要决定国家如何筹集资金、把钱花在哪里，以及有能力满足哪些诉求。总统要看到成果。你签发的每一道命令，都会影响全国百姓的生活。 每份文件背后，都有决策的代价 送到你桌上的是申请、报告和政策手册。读完文件，盖章答复。你可以批准、否决、暂缓处理、列为机密，也可以把文件呈交总统裁决。 银行需要援助，工厂等着批文，公共服务需要经费。这些诉求最终都汇集到你的部门，而你手中的资源有限，各项职责又相互牵制。想清楚签字意味着国家要承担什么，再迎接下一个季度。 制定牵动整个经济的政策 逐项编制预算，确定税率，安排政府借款。研究利率指令、银行监管、汇率政策和外汇储备等问题，修订有关贸易和生产的法律。",
     "status": "active",
     "featured": false,
     "addedAt": "2026-12-28T23:44:16+08:00",
     "updatedAt": "2026-12-28T23:44:16+08:00",
-    "month": "202612"
+    "month": "202612",
+    "steam": {
+      "appId": 5783200,
+      "developer": "Valtice Center for Economic and Statistical Research",
+      "publisher": "Valtice Center for Economic and Statistical Research",
+      "releaseDate": "2026 年 12 月 26 日",
+      "genres": [
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "languages": "英语, 法语, 德语, 捷克语, 波兰语, 葡萄牙语 - 巴西, 俄语, 西班牙语 - 拉丁美洲, 土耳其语, 简体中文, 日语, 韩语, 荷兰语",
+      "summary": "体验迄今为止最具深度的经济模拟游戏。坐在部长的办公桌前，带领科尔扎基亚渡过经济危机。编制预算，制定税收和货币政策，应对银行倒闭和政治压力。在这个环环相扣的经济模拟系统中，你将亲自面对每项决策带来的后果。",
+      "description": "从部长的办公桌开始重建国家\n科尔扎基亚的旧政府已经倒台。货币不断贬值，银行隐瞒亏损，临时政府急需有人来维持经济运转。你从海外归来，接下了这份差事。\n身为财政与国家重建部长，你要决定国家如何筹集资金、把钱花在哪里，以及有能力满足哪些诉求。总统要看到成果。你签发的每一道命令，都会影响全国百姓的生活。\n每份文件背后，都有决策的代价\n送到你桌上的是申请、报告和政策手册。读完文件，盖章答复。你可以批准、否决、暂缓处理、列为机密，也可以把文件呈交总统裁决。\n银行需要援助，工厂等着批文，公共服务需要经费。这些诉求最终都汇集到你的部门，而你手中的资源有限，各项职责又相互牵制。想清楚签字意味着国家要承担什么，再迎接下一个季度。\n制定牵动整个经济的政策\n逐项编制预算，确定税率，安排政府借款。研究利率指令、银行监管、汇率政策和外汇储备等问题，修订有关贸易和生产的法律。\n决策的影响会沿着信贷、供应链和公共财政传导。增加拨款就得找到资金来源。收紧信贷，可能会让你希望维持生产的企业陷入困境。每当新的证据摆上办公桌，你都要决定是坚持原有方针，还是改变方向。\n从数字读懂国情\n通过官方统计终端跟踪物价、生产、就业、信贷和政府债务的变化。放大图表，查看一项关键指标背后的历史记录。\n官方数据和幕僚的预测可能并不完整，也存在不确定性。财政部能衡量哪些指标，取决于国家统计机构的能力。把这些数据与眼前的文件、报告和申请相互印证。即使还无法完全解释国内的经济状况，你也得及时做出政策决定。\n在游戏中亲手运用央行经济模型\n《Boom and Bust》由 HERMETIC Engine 驱动。这一经济建模平台专为研究和政策分析而开发，将基于主体的经济模型、存量与流量一致的核算体系和季度预测模型相结合，用来分析货币政策、财政政策和金融政策如何影响一个相互关联的经济体。\n每个季度，数千次计算将家庭财务、企业决策、物价、信贷和政府账目联系起来。模拟涵盖5个生产阶段的25个行业。一场标准战役开始时，有576个带权重的家庭主体、199家企业和8家银行。\n引擎会在战役中记录超过170组时间序列数据。模型中的经济关系和参数校准都参考了已发表的研究成果，因此你可以用数据衡量政策决定对模拟经济造成的影响。\n管好财政部，也要顾好自己的生活\n在办公室接待代表团，听取他们的诉求。关注各党支持率，比较政纲，处理好与总统的关系。一项政策可能帮了某个经济部门，却让其他部门背上新的负担。\n治理国家时，你掌握的信息总是有限的。有些经济状况只能依据不完备的统计数据加以推断。公众和总统对你的支持程度，会从谈话、行为和正式答复中流露出来。游戏不会显示确切的关系分数。这既反映了制定政策时面临的不确定性，也考验你在信息不足时采取行动的判断力。\n暂时放下公文，乘车穿过首都，听司机讲述官方报告之外的日常生活。你家里也有账单要付，家人也对你有所期待。你领到的工资，正是用你负责管理的货币支付的。\n回到办公桌前，又一个季度等着你来主持大局。国家有待改革，总统等着你交出成绩，先前决策的影响也仍在延续。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/382a28711cb7feeeaeaff6022daa65c56ebe277c/ss_382a28711cb7feeeaeaff6022daa65c56ebe277c.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/e496039d375503016349c1cf6743687b91fb60a4/ss_e496039d375503016349c1cf6743687b91fb60a4.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/6c1e7e0fad33e0b58dd9809d43d9b2f2d3250f9b/ss_6c1e7e0fad33e0b58dd9809d43d9b2f2d3250f9b.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/edd7b82f0f4faee0ddcadaf4a9f2a05f93eca771/ss_edd7b82f0f4faee0ddcadaf4a9f2a05f93eca771.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/2aaf6e83d78f36b78251a799f40aeb4b00beeb79/ss_2aaf6e83d78f36b78251a799f40aeb4b00beeb79.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/aab8632b7e39dc692ca59dba97a6df1f5bdc3b39/ss_aab8632b7e39dc692ca59dba97a6df1f5bdc3b39.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/620e9685bae2e7cb7ecb7e87fab0b655842804ed/ss_620e9685bae2e7cb7ecb7e87fab0b655842804ed.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/29da38e61d5cb34bb9c7feb49e4ce525b3ee4372/ss_29da38e61d5cb34bb9c7feb49e4ce525b3ee4372.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/db26921384c2e6d4cdee305701d5e5bd3d2cd2d9/ss_db26921384c2e6d4cdee305701d5e5bd3d2cd2d9.1920x1080.jpg?t=1798329336",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/e14f30c01bd0e3b29c1d81b6fc36886962633455/ss_e14f30c01bd0e3b29c1d81b6fc36886962633455.1920x1080.jpg?t=1798329336"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit, version 22H2",
+          "处理器: Dual-core Intel or AMD processor with 64-bit and SSE4.2 support",
+          "内存: 4 GB RAM",
+          "显卡: Intel UHD Graphics from an 11th-generation Intel Core processor, or equivalent",
+          "DirectX 版本: 12",
+          "存储空间: 需要 5 GB 可用空间",
+          "声卡: Windows-compatible audio device",
+          "附注事项: Minimum targets 720p Low. Recommended targets 1080p Balanced. Requires 64-bit Windows, DirectX 12 feature level 12_0, keyboard and mouse. Internet required for online multiplayer. Single-player can be played offline."
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11 64-bit",
+          "处理器: Quad-core Intel or AMD processor with 64-bit and SSE4.2 support",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1650, or equivalent",
+          "DirectX 版本: 12",
+          "存储空间: 需要 5 GB 可用空间",
+          "声卡: Windows-compatible audio device",
+          "附注事项: SSD recommended."
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 52.7,
+        "initial": 62,
+        "discountPercent": 15
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 65,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 95
+      },
+      "storeUrl": "https://store.steampowered.com/app/5783200/",
+      "fetchedAt": "2026-12-28T23:58:28.950Z"
+    }
   }
 ]
