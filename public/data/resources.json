@@ -102442,5 +102442,25 @@
       "storeUrl": "https://store.steampowered.com/app/3704540/",
       "fetchedAt": "2026-12-29T23:27:17.736Z"
     }
+  },
+  {
+    "id": "other-202612-0038",
+    "title": "天堂奇缘/Paradise Romance   Build.26482324   免安装中文版",
+    "enTitle": "",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/4479fae7b259?pwd=y40o",
+    "pwd": "y40o",
+    "size": "24.4GB",
+    "sizeBytes": 26246235210,
+    "cover": "",
+    "steamAppID": 5166460,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-29T23:42:09+08:00",
+    "updatedAt": "2026-12-29T23:42:09+08:00",
+    "month": "202612"
   }
 ]
