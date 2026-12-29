@@ -102266,5 +102266,98 @@
       "storeUrl": "https://store.steampowered.com/app/5608670/",
       "fetchedAt": "2026-12-29T23:08:36.114Z"
     }
+  },
+  {
+    "id": "other-202612-0037",
+    "title": "砖上花园/Brickrium   Build.27676736   免安装中文版",
+    "enTitle": "Brickrium",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/51e8aa879121?pwd=aZhb",
+    "pwd": "aZhb",
+    "size": "243MB",
+    "sizeBytes": 254770370,
+    "cover": "",
+    "steamAppID": 3476280,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-29T23:15:06+08:00",
+    "updatedAt": "2026-12-29T23:15:06+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 3476280,
+      "developer": "BUNRIN Works",
+      "publisher": "BUNRIN Works",
+      "releaseDate": "2026 年 12 月 25 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "日语, 韩语, 英语, 简体中文",
+      "summary": "用洒水壶给窗边架子上的砖块浇上满满的水吧！会长出各种各样的东西哦！ 窗外的时间与天气不断流转，雨天时雨滴会顺着玻璃滑落。没有胜负、没有分数、也没有时间限制，关闭游戏时时间也在流逝，放着不管也没关系。打造只属于你的有趣苔砖吧！",
+      "description": "让砖块生长吧！\n窗边的架子上，有一块砖。浇浇水，看一看，再浇浇水。没有胜负，没有分数，也没有时间限制。浇水\n用洒水壶尽情地浇吧，不用客气。还可以唤来一朵小雨云，让它下雨。会长出什么\n最先长出来的是苔藓。不久，蒲公英、堇菜、蕨类和蘑菇会探出头来，最后甚至会长出迷你樱花和迷你松树。\n只在雨天出现的蘑菇、在昏暗中幽幽发光的苔藓，偶尔还会冒出从未见过的颜色的植株。\n就算断了水也不会枯萎，请放心，按照自己的节奏悠闲地照料吧。有兴趣的话，也可以试着集齐植物图鉴。还有水族箱\n摆上水族箱砖，一个小小的水族世界就完成了。放入石头和流木，静静地看着，水草会发芽，鱼儿们也会到来。淡水和海水都能享受。窗边的时光\n6 分钟就是一天。窗外清晨到来、雨水落下、夜晚降临。夜里，就在月光下点亮台灯吧。\n即使你不在游戏世界里，时间也在流逝。回来的时候，说不定会有从未见过的植物发芽哦？不只是种植：压花与干花\n间下来的植株，扔掉也太可惜了。\n夹在书里做成压花，再装进相框挂到墙上。倒挂起来做成干花，再扎成花束挂饰。\n从砖块上摘下的花，会让房间一点点变得多彩。相机有 3 种！\n俯视对焦屏取景的双反相机\"MONOFLEX\"。巴掌大小的玩具相机\"Obscura Neo\"。还有充满复古气息的\"Type.M\"。\n发现喜欢的植株，就靠近、虚化背景、咔嚓一声。拍下的照片会存进相册里。\n用 Obscura Neo 拍下植物，那张照片就会收进图鉴。用你自己的照片填满图鉴吧。无法启动时（Windows 11）\n如果在 Windows 11 上启动游戏时出现错误代码 0x11C7 而无法启动，这是由于 Microsoft 独有的机制，Windows 的“智能应用控制”阻止了游戏启动。按以下步骤操作即可启动。\n从开始菜单打开“Windows 安全中心”\n打开“应用和浏览器控制”→“智能应用控制设置”\n选择“关闭”\n从 Steam 重新启动苔砖\n最新版的 Windows 11 可以稍后在同一页面重新开启。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/9420108b1f1bf50c90a7d3998d8e3cf1f652d118/ss_9420108b1f1bf50c90a7d3998d8e3cf1f652d118.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/f26ba1abbb3d8a1ce39ebb56983d8679f28a7e9d/ss_f26ba1abbb3d8a1ce39ebb56983d8679f28a7e9d.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/02c408fc08168510a89793872e59b3e60978b326/ss_02c408fc08168510a89793872e59b3e60978b326.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/76ea7a3f56ef22de1d911850c8f723a64a4127d4/ss_76ea7a3f56ef22de1d911850c8f723a64a4127d4.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/1b68cafbd1a9311bff89c6637c61a4771509d13a/ss_1b68cafbd1a9311bff89c6637c61a4771509d13a.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/360bb050673d948c66563e6bc3a2ad15ef7677e8/ss_360bb050673d948c66563e6bc3a2ad15ef7677e8.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/0d4b925fcd3e38a370468fdda91934bdc2cc2506/ss_0d4b925fcd3e38a370468fdda91934bdc2cc2506.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/dc696e48268c21c36452cda8f2ec2abd47f957ed/ss_dc696e48268c21c36452cda8f2ec2abd47f957ed.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/e1ad05f5c171e5ff6f17eae0df4f1ebf2466f51e/ss_e1ad05f5c171e5ff6f17eae0df4f1ebf2466f51e.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/e3fc316465f149fb02fbb398587f4f5817b2391b/ss_e3fc316465f149fb02fbb398587f4f5817b2391b.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/28620bf010d01a9303f0562bcb7d3f4979a25a30/ss_28620bf010d01a9303f0562bcb7d3f4979a25a30.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/d644b4352528c67ec4cf1ffc16d541f758588703/ss_d644b4352528c67ec4cf1ffc16d541f758588703.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/fae136fae24307b2797efb7c0a33a5a5b8b425c0/ss_fae136fae24307b2797efb7c0a33a5a5b8b425c0.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/39f04bd577726c29edf464019cd110fdeaaf29fa/ss_39f04bd577726c29edf464019cd110fdeaaf29fa.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/71c0a080341b67caf2de630b828355ba7fe2c8d0/ss_71c0a080341b67caf2de630b828355ba7fe2c8d0.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/c0fd292f9b7f0103f74a779d51332d78ce555f28/ss_c0fd292f9b7f0103f74a779d51332d78ce555f28.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/4ac3af0fdb0c5a1463b3a54c718ccfff001ee61b/ss_4ac3af0fdb0c5a1463b3a54c718ccfff001ee61b.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/b788f885e1fc04f189d7404b9ae8d2c2482d3624/ss_b788f885e1fc04f189d7404b9ae8d2c2482d3624.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/0d690efcc7208fbc2e7cfec1e9206bc9e616825e/ss_0d690efcc7208fbc2e7cfec1e9206bc9e616825e.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/02ff19a533001a603986747106c339f82a6b3f35/ss_02ff19a533001a603986747106c339f82a6b3f35.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/20bd6ee9bbb6e7fcc51a67ab1032655efd0377e8/ss_20bd6ee9bbb6e7fcc51a67ab1032655efd0377e8.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/c17601fe7ab5662ad8e158127eb0711d62b2f706/ss_c17601fe7ab5662ad8e158127eb0711d62b2f706.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/698bc0e1806cccc569850061860206481855a26e/ss_698bc0e1806cccc569850061860206481855a26e.1920x1080.jpg?t=1798550489",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/3f170fe0fe18f96cd68b26bbcb78d9aba2a23c53/ss_3f170fe0fe18f96cd68b26bbcb78d9aba2a23c53.1920x1080.jpg?t=1798550489"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 或更高版本（64 位）",
+          "显卡: NVIDIA GeForce GTX 1060 / GTX 1650 或同等性能以上。集成显卡：AMD Ryzen Radeon Graphics / Intel Iris Xe 或更高。不支持较旧的集成显卡（Intel HD / UHD Graphics）。",
+          "DirectX 版本: 12",
+          "存储空间: 需要 500 MB 可用空间",
+          "附注事项: 需要支持 WebGPU 的显卡驱动程序。"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 或更高版本（64 位）",
+          "显卡: NVIDIA GeForce RTX 3060 / AMD Radeon 780M 或更高",
+          "DirectX 版本: 12",
+          "存储空间: 需要 500 MB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 14.69,
+        "initial": 18.37,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 18,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 100
+      },
+      "storeUrl": "https://store.steampowered.com/app/3476280/",
+      "fetchedAt": "2026-12-29T23:15:18.360Z"
+    }
   }
 ]
