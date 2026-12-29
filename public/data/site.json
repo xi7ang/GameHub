@@ -7,8 +7,46 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-28-90",
+    "version": "2026-12-29-91",
     "items": [
+      {
+        "date": "2026-12-29",
+        "tag": "更新",
+        "title": "【2026-12-29】游戏资源更新通知",
+        "games": [
+          {
+            "title": "旅行猫咪：圣诞倒数日历/Travellin Cats Advent Calendar   Build.27582681   免安装中文版",
+            "description": "Travellin Cats Advent Calendar（原名：Cats Hidden in Advent Calendar）是一款适合全家一起放松游玩的找猫降临节日历 每天打开一扇门，或者一次性全部玩完",
+            "url": "https://pan.devmini.space/resource.html?id=kxwmjf",
+            "cover": "/covers/2806540.webp"
+          },
+          {
+            "title": "依附于我/Stuck On Me   Build.27606197   免安装中文版",
+            "description": "你额头上的卡牌就是这24张之一",
+            "url": "https://pan.devmini.space/resource.html?id=knx0ug",
+            "cover": "/covers/5589670.webp"
+          },
+          {
+            "title": "向月而生/Moon-Oriented Autonomous Biological Model   Build.27602829   免安装中文版",
+            "description": "Moon-Oriented Autonomous Biological Model 你不觉得过度思考很痛苦吗",
+            "url": "https://pan.devmini.space/resource.html?id=lhvtxd",
+            "cover": "/covers/2780850.webp"
+          },
+          {
+            "title": "黑帮之路/Gangsters Way   Build.26664831   免安装中文版",
+            "description": "一场一场打过去，向黑帮宣战 Gangsters Way 是一款单人第三人称动作格斗游戏",
+            "url": "https://pan.devmini.space/resource.html?id=5cgkoh",
+            "cover": "/covers/3724680.webp"
+          },
+          {
+            "title": "繁荣与衰退：财政部长的困境/Boom and Bust A Minister’s Dilemma   Build.27651253   免安装中文版",
+            "description": "从部长的办公桌开始重建国家 科尔扎基亚的旧政府已经倒台",
+            "url": "https://pan.devmini.space/resource.html?id=muqhnj",
+            "cover": "/covers/5783200.webp"
+          }
+        ],
+        "content": "🎉 今晚又有新资源到货！这波刚补齐，看看有没有你的菜~\n\n🎮《旅行猫咪：圣诞倒数日历/Travellin Cats Advent Calendar   Build.27582681   免安装中文版》（休闲）（12-28 上新）\nTravellin Cats Advent Calendar（原名：Cats Hidden in Advent Calendar）是一款适合全家一起放松游玩的找猫降临节日历 每天打开一扇门，或者一次性全部玩完\n详情链接 https://pan.devmini.space/resource.html?id=kxwmjf\n\n🎮《依附于我/Stuck On Me   Build.27606197   免安装中文版》（休闲）（12-28 上新）\n你额头上的卡牌就是这24张之一\n详情链接 https://pan.devmini.space/resource.html?id=knx0ug\n\n🎮《向月而生/Moon-Oriented Autonomous Biological Model   Build.27602829   免安装中文版》（其他）（12-28 上新）\nMoon-Oriented Autonomous Biological Model 你不觉得过度思考很痛苦吗\n详情链接 https://pan.devmini.space/resource.html?id=lhvtxd\n\n🎮《黑帮之路/Gangsters Way   Build.26664831   免安装中文版》（格斗）（12-28 上新）\n一场一场打过去，向黑帮宣战 Gangsters Way 是一款单人第三人称动作格斗游戏\n详情链接 https://pan.devmini.space/resource.html?id=5cgkoh\n\n🎮《繁荣与衰退：财政部长的困境/Boom and Bust A Minister’s Dilemma   Build.27651253   免安装中文版》（模拟）（12-28 上新）\n从部长的办公桌开始重建国家 科尔扎基亚的旧政府已经倒台\n详情链接 https://pan.devmini.space/resource.html?id=muqhnj\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-28",
         "tag": "更新",
@@ -1932,7 +1970,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-27T23:38:02+08:00"
+    "watermark": "2026-12-28T23:44:16+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
