@@ -102517,5 +102517,73 @@
       "storeUrl": "https://store.steampowered.com/app/5166460/",
       "fetchedAt": "2026-12-29T23:59:52.000Z"
     }
+  },
+  {
+    "id": "visual-novel-202612-0007",
+    "title": "软盘里的少女/DISK-Y   Build.26667466   免安装中文版",
+    "enTitle": "DISK-Y",
+    "category": "visual-novel",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/982cb3e5fb4d?pwd=qQhF",
+    "pwd": "qQhF",
+    "size": "149.3MB",
+    "sizeBytes": 156522188,
+    "cover": "",
+    "steamAppID": 5088960,
+    "desc": "1.44MB的容量限制 这是一部实验性的微型复古视觉小说。整个游戏控制在单张3.5英寸软盘（1.44MB）的容量以内。 ※本作是将实际收录于软盘的游戏进行Steam适配化后的版本，因此Steam版与软盘版的容量并不相同。 带转学生〈优〉参观学校吧！ 故事将于一所展现精神世界的学校中上演。而在那里登场的，是拥有人类外形的精神体。 在体验这个像做梦一样毫无逻辑、荒诞不经的故事的同时，与优之间那奇妙的关系也会逐渐发生变化。 是与她飘摇不定的心融合，还是将她拒之门外？选择权掌握在你（我）手中。 ※本作是一部短篇游戏，与同作者的另一部游戏在剧情上有所关联。 游戏可作为一款独立作品游玩。不过，如果您了解相关作品，这个故事将会为您展现不为人知的另一面。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-30T23:06:32+08:00",
+    "updatedAt": "2026-12-30T23:06:32+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5088960,
+      "developer": "びぶ/viv、※",
+      "publisher": "びぶ/viv",
+      "releaseDate": "2026 年 11 月 6 日",
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "languages": "日语, 英语, 越南语, 简体中文, 繁体中文, 韩语, 意大利语, 西班牙语 - 西班牙",
+      "summary": "带转学生〈优〉参观学校吧。本作是一部短篇心理恐怖小说。故事如同梦一般天马行空地展开。与她之间这段奇妙的关系，将会在这个故事里一点点浮现。 原版是收录于一张3.5英寸软盘的实验性复古游戏。本作为其Steam版。",
+      "description": "1.44MB的容量限制\n这是一部实验性的微型复古视觉小说。整个游戏控制在单张3.5英寸软盘（1.44MB）的容量以内。\n※本作是将实际收录于软盘的游戏进行Steam适配化后的版本，因此Steam版与软盘版的容量并不相同。\n带转学生〈优〉参观学校吧！\n故事将于一所展现精神世界的学校中上演。而在那里登场的，是拥有人类外形的精神体。\n在体验这个像做梦一样毫无逻辑、荒诞不经的故事的同时，与优之间那奇妙的关系也会逐渐发生变化。\n是与她飘摇不定的心融合，还是将她拒之门外？选择权掌握在你（我）手中。\n※本作是一部短篇游戏，与同作者的另一部游戏在剧情上有所关联。\n游戏可作为一款独立作品游玩。不过，如果您了解相关作品，这个故事将会为您展现不为人知的另一面。\n特色\n・流程短（单个结局：15分钟／全结局收集：30分钟）\n・以320px × 240px的画面为舞台，呈现唯美的像素艺术\n・使用FM音源创作的独特BGM\n・如同梦一般天马行空的心理恐怖",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088960/cde7aa6b47b7f8ce92ba91d09e53ce9f7475c5e9/ss_cde7aa6b47b7f8ce92ba91d09e53ce9f7475c5e9.1920x1080.jpg?t=1794720091",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088960/1c87c6ccc0ec21a61c8a67a666065ba601b0bbe4/ss_1c87c6ccc0ec21a61c8a67a666065ba601b0bbe4.1920x1080.jpg?t=1794720091",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088960/eba582397811bb9606fceb746b7669c166d1d1bd/ss_eba582397811bb9606fceb746b7669c166d1d1bd.1920x1080.jpg?t=1794720091",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088960/5f6f449c0c4485234b2a756f145ee368b87913cb/ss_5f6f449c0c4485234b2a756f145ee368b87913cb.1920x1080.jpg?t=1794720091",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088960/433f0f7ee6b9d6d4b2df7058314e4d537a3077aa/ss_433f0f7ee6b9d6d4b2df7058314e4d537a3077aa.1920x1080.jpg?t=1794720091"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (64bit)以降",
+          "内存: 8 GB RAM",
+          "显卡: OpenGLに対応したもの VRAM 1 GB以上",
+          "存储空间: 需要 400 MB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 9.9,
+        "initial": 11,
+        "discountPercent": 10
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 166,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 92
+      },
+      "storeUrl": "https://store.steampowered.com/app/5088960/",
+      "fetchedAt": "2026-12-30T23:06:44.880Z"
+    }
   }
 ]
