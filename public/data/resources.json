@@ -102674,5 +102674,91 @@
       "storeUrl": "https://store.steampowered.com/app/5770790/",
       "fetchedAt": "2026-12-30T23:18:46.633Z"
     }
+  },
+  {
+    "id": "simulation-202612-0024",
+    "title": "移山模拟器/Mountain Mover   Build.27712833   免安装中文版",
+    "enTitle": "Mountain Mover",
+    "category": "simulation",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/182f6a56f11c?pwd=bQrE",
+    "pwd": "bQrE",
+    "size": "108.5MB",
+    "sizeBytes": 113754649,
+    "cover": "",
+    "steamAppID": 5733720,
+    "desc": "",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2026-12-30T23:30:51+08:00",
+    "updatedAt": "2026-12-30T23:30:51+08:00",
+    "month": "202612",
+    "steam": {
+      "appId": 5733720,
+      "developer": "AWeekGame",
+      "publisher": "AWeekGame",
+      "releaseDate": "2026 年 12 月 24 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 俄语, 土耳其语, 日语, 波兰语, 简体中文, 繁体中文, 葡萄牙语 - 巴西, 西班牙语 - 拉丁美洲, 韩语",
+      "summary": "开局一把勺子，目标是搬走眼前这座山。在这款第一人称挖掘模拟游戏里，你可以从一把勺子开始挖掉这座山。卖掉挖出来的土，换把趁手的铁镐，再雇几个帮手。把传送带从回收器铺到土堆，土块就能一路快速送到回收器卖掉，也可以乘坐传送带快速回到一开始的地方。趁工人们忙着挖土，带上宝石去铁匠铺，把传家木剑强化出真正的威力。也可以操作直升机或者其它设备，和机群一起削平山头。还记得开局那把勺子吗？试试无限进化模式，把它强化到能炸山为止。",
+      "description": "开局一把勺子，可以挖走这座山吗？\n从一把勺子开始\n挑一处山坡，挖下第一勺土。背包装满了，就把土送到山脚的回收器换成金币。攒够钱买把铁镐，回到刚才挖出的小坑旁，接着往里凿。\n将这座山挖掉吧！\n让泥土自己去回收\n越挖越远，背着土往回走的路也越来越长。在自动化模式里，你可以雇工地小子一起开挖，让搬运工把土块送上传送带，一路运回回收器。\n不同地方挖出来的土，可以用合流器汇到同一条传送带上。沿途装一道筛选门，还能把煤炭单独分出来，送去发电。想看看哪儿还堵着？坐上传送带，跟着一块土走完全程。\n趁着工人们忙着搬运泥土，去河边钓几条鱼吧。把鱼存进鱼仓库，工人累了就会自己过来吃鱼，恢复体力后继续干活。\n一把木剑也能劈山\n把挖到的宝石带去铁匠铺，用它们强化传家木剑。等它变成裂界木剑，对准山腰挥上一剑，剑气就会在岩壁上劈开一道长长的豁口。\n换上强化后的法杖，抬手指向山巅。三层星阵在空中展开，一道光柱从天而降。等光芒散去，山头已经矮了一截。\n从空中看看自己的工地\n让盾构机继续往山腹深处钻，自己开上直升机，沿着山脊飞一圈，整座工地尽收眼底。顺着传送带往回看，还认得最初挖的那片山坡吗？\n操控设备，和机群一起向岩壁开火。几道火线扫过，成片的土块从山坡上滚落下来。\n如果一直用那把勺子呢？\n试试无限进化模式。这一回，先别急着买铁镐，拿第一笔金币去铁匠铺强化勺子。随着强化等级越来越高，原本只能舀起一小撮土的勺子，也能在山坡上炸开一道缺口。\n在这个模式里，六件手持工具和三种载具都能用金币或宝石强化。解锁新技能后，你可以亲自驾驶盾构机，用贯穿脉冲打通山腹，或是开上直升机，向山脊发射一轮散射导弹。\n等你挖平整座山，积雪消融，春天又回来了。再走一遍当初那条近路吧。路还在，头顶的山已经没了。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/a37ced0fff1652bd00ebf2269ef5b0c11213a539/ss_a37ced0fff1652bd00ebf2269ef5b0c11213a539.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/11b37c7b382651153ef2f46d8101ec35109ae0f9/ss_11b37c7b382651153ef2f46d8101ec35109ae0f9.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/9e8b322aae3b75fe0f0f314037bb14e01c059f57/ss_9e8b322aae3b75fe0f0f314037bb14e01c059f57.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/bd2422e279d7ec2f1bc0c1dd6157de5516f761ff/ss_bd2422e279d7ec2f1bc0c1dd6157de5516f761ff.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/b15c171db533a5b7b7969eecd954c118c13f2701/ss_b15c171db533a5b7b7969eecd954c118c13f2701.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/886902e24a9429f9223d2bc09ed7ea84c0104664/ss_886902e24a9429f9223d2bc09ed7ea84c0104664.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/67c0142b72c59d2ce267d3f80a0733571f58fb90/ss_67c0142b72c59d2ce267d3f80a0733571f58fb90.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/70b4906cb07f4940a67435585a2e13876358e244/ss_70b4906cb07f4940a67435585a2e13876358e244.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/a3ff06e1d0ff28546a0c8c232bd898c7baae6b38/ss_a3ff06e1d0ff28546a0c8c232bd898c7baae6b38.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/d940fe8c19ef51f30be6c2c85b691d5703120a91/ss_d940fe8c19ef51f30be6c2c85b691d5703120a91.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/4e934016645d3fc4c355f6d51619c605e84a69ce/ss_4e934016645d3fc4c355f6d51619c605e84a69ce.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/d841f9f3869598d58b23a3ca5b1d6743f9e861be/ss_d841f9f3869598d58b23a3ca5b1d6743f9e861be.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/d9803838913e788558b37c8286b8a8fa4ddf5281/ss_d9803838913e788558b37c8286b8a8fa4ddf5281.1920x1080.jpg?t=1798113738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/4065c21ec2a9366452088880571f9c70cfdbb45c/ss_4065c21ec2a9366452088880571f9c70cfdbb45c.1920x1080.jpg?t=1798113738"
+      ],
+      "requirements": {
+        "minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 64-bit (version 21H1 or later)",
+          "处理器: Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1650 (4 GB) / AMD Radeon RX 570 (4 GB) or equivalent",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ],
+        "recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 (version 21H1 or later) / Windows 11 64-bit",
+          "处理器: Intel Core i5-12400 / AMD Ryzen 5 5600 or better",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce RTX 2060 (6 GB) / AMD Radeon RX 6600 (8 GB) or better",
+          "DirectX 版本: 12",
+          "存储空间: 需要 2 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 12,
+        "initial": 15,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 26,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 84
+      },
+      "storeUrl": "https://store.steampowered.com/app/5733720/",
+      "fetchedAt": "2026-12-30T23:30:59.236Z"
+    }
   }
 ]
