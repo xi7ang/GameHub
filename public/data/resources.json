@@ -103324,5 +103324,81 @@
       "storeUrl": "https://store.steampowered.com/app/4910350/",
       "fetchedAt": "2026-12-31T23:43:11.819Z"
     }
+  },
+  {
+    "id": "other-202701-0001",
+    "title": "一款摘水果的游戏/A Game About Picking Fruits   Build.27546391   免安装中文版",
+    "enTitle": "A Game About Picking Fruits",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/636ac5762452?pwd=zCoL",
+    "pwd": "zCoL",
+    "size": "2.6GB",
+    "sizeBytes": 2790705331,
+    "cover": "/covers/5243280.webp",
+    "steamAppID": 5243280,
+    "desc": "有这么多水果等着你采摘和装箱。你受雇来清理果园，并赚取一些度假用的钱。 放松身心，采摘水果 慢慢来，不必着急。 没有计时器 ，也 没有排行榜 。这里只有你、果园，以及简单的采摘乐趣。放慢脚步，享受宁静的氛围，找到属于自己的片刻平静。 工具 徒手采摘水果只是开始。随着工作的进行，你将获得 新的工具 ，让采摘变得更加轻松，也能更快地清理果园！ 装满所有箱子 每种水果都有自己的位置。采摘、分类，然后将收获装进 箱子 。把所有箱子都装满，退后一步，享受完成一项工作的满足感。 世界变化 看看当这些甜美的水果全部被采摘后，果园会发生怎样的变化！",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2027-01-01T22:59:41+08:00",
+    "updatedAt": "2027-01-01T22:59:41+08:00",
+    "month": "202701",
+    "steam": {
+      "appId": 5243280,
+      "developer": "Duck Gang",
+      "publisher": "Duck Gang",
+      "releaseDate": "2026 年 11 月 4 日",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 波兰语, 俄语, 日语, 葡萄牙语 - 葡萄牙, 乌克兰语, 简体中文",
+      "summary": "采摘苹果、品尝浆果 - 还记得那些夏日时光吗？也许你曾把它当作暑期工作，或者帮爷爷打理果园。现在，你可以回到过去，再次体验那些日子。采摘数十种不同的水果、浆果和葡萄，然后把它们装进箱子。",
+      "description": "有这么多水果等着你采摘和装箱。你受雇来清理果园，并赚取一些度假用的钱。\n放松身心，采摘水果\n慢慢来，不必着急。没有计时器，也没有排行榜。这里只有你、果园，以及简单的采摘乐趣。放慢脚步，享受宁静的氛围，找到属于自己的片刻平静。\n工具\n徒手采摘水果只是开始。随着工作的进行，你将获得新的工具，让采摘变得更加轻松，也能更快地清理果园！\n装满所有箱子\n每种水果都有自己的位置。采摘、分类，然后将收获装进箱子。把所有箱子都装满，退后一步，享受完成一项工作的满足感。\n世界变化\n看看当这些甜美的水果全部被采摘后，果园会发生怎样的变化！",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/ea506f55832b6adc0e94a27f036b4fd9d7360e47/ss_ea506f55832b6adc0e94a27f036b4fd9d7360e47.1920x1080.jpg?t=1797700520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/c082cb5159b94eaa74491dff2a209484dd0d5fa5/ss_c082cb5159b94eaa74491dff2a209484dd0d5fa5.1920x1080.jpg?t=1797700520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/008a34e54dcf90de4b427333dda962db8df06af5/ss_008a34e54dcf90de4b427333dda962db8df06af5.1920x1080.jpg?t=1797700520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/c803d2d0c6cc1ddb882df7a8dbfa97c7aa2e7051/ss_c803d2d0c6cc1ddb882df7a8dbfa97c7aa2e7051.1920x1080.jpg?t=1797700520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/741ba45eb382431e8b38f05b43676c5589fcb8c0/ss_741ba45eb382431e8b38f05b43676c5589fcb8c0.1920x1080.jpg?t=1797700520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/168b72061a599ffa4bdf98c27ba8ddedfe2fe851/ss_168b72061a599ffa4bdf98c27ba8ddedfe2fe851.1920x1080.jpg?t=1797700520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/5e4ddc3d2905defc94e44dfdda2cc22899229950/ss_5e4ddc3d2905defc94e44dfdda2cc22899229950.1920x1080.jpg?t=1797700520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243280/6c14905691c519fba31556794601afd5ca3581c5/ss_6c14905691c519fba31556794601afd5ca3581c5.1920x1080.jpg?t=1797700520"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统 *: Windows 7/10/11",
+          "处理器: Intel Core i5-3470 or AMD FX-8370",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 960, 2 GB or AMD Radeon HD 7770, 2 GB",
+          "存储空间: 需要 4 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统 *: Windows 7/10/11",
+          "处理器: Intel Core i5-3470 or AMD FX-8370",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1050, 4 GB or AMD RX 560, 4GB",
+          "存储空间: 需要 4 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 17.59,
+        "initial": 21.99,
+        "discountPercent": 20
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 28,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 96
+      },
+      "storeUrl": "https://store.steampowered.com/app/5243280/",
+      "fetchedAt": "2027-01-01T22:59:44.571Z"
+    }
   }
 ]
