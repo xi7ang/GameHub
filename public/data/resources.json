@@ -103400,5 +103400,82 @@
       "storeUrl": "https://store.steampowered.com/app/5243280/",
       "fetchedAt": "2027-01-01T22:59:44.571Z"
     }
+  },
+  {
+    "id": "other-202701-0002",
+    "title": "峡湾领地/Fjordal   Build.26585831   免安装中文版",
+    "enTitle": "Fjordal",
+    "category": "other",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/19d4adf0891f?pwd=sE8b",
+    "pwd": "sE8b",
+    "size": "368.2MB",
+    "sizeBytes": 386134668,
+    "cover": "/covers/5105360.webp",
+    "steamAppID": 5105360,
+    "desc": "《Fjordal》是一款以维京时代为背景的村庄建造游戏，故事发生在公元995年的挪威峡湾。你的村庄正处于奥拉夫·特里格瓦松国王铁腕统治的年代。 建造北欧风格的建筑，安排村民劳作，以满足奥拉夫·特里格瓦松国王的要求。 加工足够的资源来满足他，否则后果自负。 永远有事可做。采集资源来提升你的村民。有些资源比其他的更为稀有。 蘑菇能带来短暂的增益，而持久的增益则来自制作更好的食物。 熬过寒冬，在物资富足时举办宴会。你永远不知道何时会需要这份体力。 总有一天，你或许会强大到足以反击。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2027-01-01T23:10:59+08:00",
+    "updatedAt": "2027-01-01T23:10:59+08:00",
+    "month": "202701",
+    "steam": {
+      "appId": 5105360,
+      "developer": "Andreasintech",
+      "publisher": "Andreasintech",
+      "releaseDate": "2026 年 11 月 4 日",
+      "genres": [
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 挪威语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文, 繁体中文, 土耳其语, 乌克兰语",
+      "summary": "建立一座北欧村庄，加工这片土地的资源。向国王进贡，或者变得强大到足以反击。一款维京殖民模拟游戏，拥有完整的生产链与资源管理。",
+      "description": "《Fjordal》是一款以维京时代为背景的村庄建造游戏，故事发生在公元995年的挪威峡湾。你的村庄正处于奥拉夫·特里格瓦松国王铁腕统治的年代。\n建造北欧风格的建筑，安排村民劳作，以满足奥拉夫·特里格瓦松国王的要求。\n加工足够的资源来满足他，否则后果自负。\n永远有事可做。采集资源来提升你的村民。有些资源比其他的更为稀有。\n蘑菇能带来短暂的增益，而持久的增益则来自制作更好的食物。\n熬过寒冬，在物资富足时举办宴会。你永远不知道何时会需要这份体力。\n总有一天，你或许会强大到足以反击。",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105360/e1ab39fe5cf213c83012bfec80d37e7dde58663e/ss_e1ab39fe5cf213c83012bfec80d37e7dde58663e.1920x1080.jpg?t=1795917412",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105360/401223e93495a7b1f03d55493cdbe2295c66417e/ss_401223e93495a7b1f03d55493cdbe2295c66417e.1920x1080.jpg?t=1795917412",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105360/6cc24b9cbc002a0795f4a223ca894aff90830bc8/ss_6cc24b9cbc002a0795f4a223ca894aff90830bc8.1920x1080.jpg?t=1795917412",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105360/a734ddd9d140c431fdb3a61b28edb980092b8d97/ss_a734ddd9d140c431fdb3a61b28edb980092b8d97.1920x1080.jpg?t=1795917412",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105360/5b56d4e0cc46687c4039b0eba2a65255d32c4720/ss_5b56d4e0cc46687c4039b0eba2a65255d32c4720.1920x1080.jpg?t=1795917412",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105360/15632653634e3c492c8aed7dadabea03294ffc72/ss_15632653634e3c492c8aed7dadabea03294ffc72.1920x1080.jpg?t=1795917412",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105360/b690beaea20254c0e2d1e33b1cf8cb098d9f1e91/ss_b690beaea20254c0e2d1e33b1cf8cb098d9f1e91.1920x1080.jpg?t=1795917412"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 64-bit",
+          "处理器: Intel Core i5-6600 / AMD Ryzen 5 1600",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1050 Ti / AMD Radeon RX 570, 4 GB VRAM",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ],
+        "recommended": [
+          "操作系统: Windows 11 64-bit",
+          "处理器: Intel Core i5-12400 / AMD Ryzen 5 5600X",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, 8 GB VRAM",
+          "DirectX 版本: 11",
+          "存储空间: 需要 2 GB 可用空间"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 42.75,
+        "initial": 57,
+        "discountPercent": 25
+      },
+      "rating": {
+        "scoreDesc": "Positive",
+        "totalReviews": 20,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 80
+      },
+      "storeUrl": "https://store.steampowered.com/app/5105360/",
+      "fetchedAt": "2027-01-01T23:11:03.541Z"
+    }
   }
 ]
