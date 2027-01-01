@@ -7,8 +7,46 @@
     "enabled": true,
     "title": "🎉游戏源神欢迎您~",
     "content": "这里是个游戏源神の资源仓库，单机/手游/Switch/联机/MOD 都有，全部免费，主打一个分享交流～\n\n上手就三步：\n① 顶部搜🎮游戏名，或者按分类慢慢逛；\n② 看到喜欢的点进去，都是俺筛选过的；\n③ 转存到自己☁️网盘再下载，稳的一批。\n\n小提示：\n· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补。\n\n聊游戏、求资源，欢迎来🐧QQ 群 / ✈️Telegram 找我玩！",
-    "version": "2026-12-31-93",
+    "version": "2027-01-01-94",
     "items": [
+      {
+        "date": "2027-01-01",
+        "tag": "更新",
+        "title": "【2027-01-01】游戏资源更新通知",
+        "games": [
+          {
+            "title": "繁育者协议/Breeder Protocol   v1.0   免安装中文版",
+            "description": "1至4人合作撤离类 Roguelite，空降活体外星虫巢，救援船员并杀出重围。",
+            "url": "https://pan.devmini.space/resource.html?id=bebqzu",
+            "cover": "/covers/5507200.webp"
+          },
+          {
+            "title": "吸弹幸存者/ガッチャ！サバイバー   Build.27721758   免安装中文版",
+            "description": "切换光暗属性吸收敌方弹幕、积攒能量，再释放角色专属爆发攻击的 Roguelike 动作游戏。",
+            "url": "https://pan.devmini.space/resource.html?id=3wz4cs",
+            "cover": "/covers/4560870.webp"
+          },
+          {
+            "title": "绵羊牧场/Sheepscape   Build.27479547   免安装中文版",
+            "description": "温馨惬意的养羊农场模拟：指挥牧羊犬、亲手剪羊毛，一季又一季培育更好的羊群。",
+            "url": "https://pan.devmini.space/resource.html?id=m0rokm",
+            "cover": "/covers/4714850.webp"
+          },
+          {
+            "title": "战争演变/Warlapse   Build.27690805   免安装中文版",
+            "description": "从石器时代一路打到现代，包围敌人、切断补给、瓦解士气，用战术赢下战争。",
+            "url": "https://pan.devmini.space/resource.html?id=j9aqa0",
+            "cover": "/covers/4920680.webp"
+          },
+          {
+            "title": "蚁都：蚁群模拟器/Antopolis The Ant Colony Simulator   Build.27628057   免安装中文版",
+            "description": "从一只蚁后和一小块泥土开始，挖掘地下巢穴、培育蚁群，在后院食物链中生存扩张。",
+            "url": "https://pan.devmini.space/resource.html?id=lqs2vn",
+            "cover": "/covers/4910350.webp"
+          }
+        ],
+        "content": "🎉 元旦也有新货到站！这波刚刚补齐，看看有没有你的菜~\n\n🎮《繁育者协议/Breeder Protocol   v1.0   免安装中文版》（射击）\n1至4人合作撤离类 Roguelite，空降活体外星虫巢，救援船员并杀出重围。\n详情链接 https://pan.devmini.space/resource.html?id=bebqzu\n\n🎮《吸弹幸存者/ガッチャ！サバイバー   Build.27721758   免安装中文版》（动作）\n切换光暗属性吸收敌方弹幕、积攒能量，再释放角色专属爆发攻击的 Roguelike 动作游戏。\n详情链接 https://pan.devmini.space/resource.html?id=3wz4cs\n\n🎮《绵羊牧场/Sheepscape   Build.27479547   免安装中文版》（模拟）\n温馨惬意的养羊农场模拟：指挥牧羊犬、亲手剪羊毛，一季又一季培育更好的羊群。\n详情链接 https://pan.devmini.space/resource.html?id=m0rokm\n\n🎮《战争演变/Warlapse   Build.27690805   免安装中文版》（策略）\n从石器时代一路打到现代，包围敌人、切断补给、瓦解士气，用战术赢下战争。\n详情链接 https://pan.devmini.space/resource.html?id=j9aqa0\n\n🎮《蚁都：蚁群模拟器/Antopolis The Ant Colony Simulator   Build.27628057   免安装中文版》（模拟）\n从一只蚁后和一小块泥土开始，挖掘地下巢穴、培育蚁群，在后院食物链中生存扩张。\n详情链接 https://pan.devmini.space/resource.html?id=lqs2vn\n\n资源挂了或找不到，来 QQ 群 / Telegram 喊一声，看到就补~"
+      },
       {
         "date": "2026-12-31",
         "tag": "更新",
@@ -2040,7 +2078,7 @@
         "content": "· 每天都有新货上架，没事回来蹲蹲；\n· 资源仅供学习交流，喜欢的话记得支持正版；\n· 游戏挂了/找不到，来群里喊一声，看到就会补；\n· 聊游戏、求资源，欢迎来 QQ 群 / Telegram 找我玩！"
       }
     ],
-    "watermark": "2026-12-30T23:47:15+08:00"
+    "watermark": "2026-12-31T23:43:06+08:00"
   },
   "siteName": "游戏源神",
   "slogan": "全网游戏资源聚合 · 免费 · 持续更新",
