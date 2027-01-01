@@ -103546,5 +103546,82 @@
       "storeUrl": "https://store.steampowered.com/app/4978010/",
       "fetchedAt": "2027-01-01T23:22:25.781Z"
     }
+  },
+  {
+    "id": "sandbox-202701-0001",
+    "title": "罪人制造者/Sinner Maker   Build.27501997   免安装中文版",
+    "enTitle": "Sinner Maker",
+    "category": "sandbox",
+    "tags": [],
+    "platform": "quark",
+    "url": "https://pan.quark.cn/s/055e96933fe8?pwd=frmY",
+    "pwd": "frmY",
+    "size": "246.4MB",
+    "sizeBytes": 258374823,
+    "cover": "/covers/4610100.webp",
+    "steamAppID": 4610100,
+    "desc": "在「被提」之后的末世中创造角色，模拟一个社会。 《Sinner Maker》是一款受 Wii / 任天堂 DS 时代经典游戏与角色启发的电子游戏。你可以随心创造任意角色，与他们交谈、喂食、建立关系，而且不限一人：你能够模拟一整个罪人社会，他们会有各自的问题与人际关系。 游戏将可爱迷人的画风与深厚的宗教主题融合在一起。你既可以跟随主线剧情，也可以把它当成沙盒来创造自己的故事；《Sinner Maker》既能作为创作工具，而如果你在找一款社会与管理模拟游戏，也一定会喜欢它。 主要背景设定：被提之后，你被留在地球上，身边尽是罪人。但一切并未彻底失去希望，上帝给了你最后一次机会：只要能生存下来并建立一个兴旺的社群，你就可能得到宽恕。坚持撑过 33 天，便可升入天堂。",
+    "status": "active",
+    "featured": false,
+    "addedAt": "2027-01-01T23:33:41+08:00",
+    "updatedAt": "2027-01-01T23:33:41+08:00",
+    "month": "202701",
+    "steam": {
+      "appId": 4610100,
+      "developer": "Divine Machine",
+      "publisher": "Divine Machine",
+      "releaseDate": "2026 年 6 月 5 日",
+      "genres": [
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "languages": "英语, 西班牙语 - 西班牙, 简体中文, 葡萄牙语 - 巴西\n具有完全音频支持的语言",
+      "summary": "Sinner Maker allows you to create characters and simulate a society built around them. Construct homes, manage their needs, and watch as they fall in love, form friendships, and even become enemies. Manage resources and solve emerging problems if you want your soul to be saved.",
+      "description": "Create characters and simulate a society in the midst of a post-Rapture apocalypse.\nSinner Maker is a videogame inspired by the classic games and characters of the Wii /Nintendo DS era.\nIt allows you to make any character you want, talk to them, feed them, have a relationship with them, and it's not limited to one, you can simulate a whole society of sinners, which will have their own problems and relaionships\nThe game blends a cute and charming aesthetic with deep religious themes.\nYou can choose to follow the main narrative or use it as a sandbox to create your own stories, Sinner Maker can serve as a creative tool, but if you are looking for a society and management simulator you will definitely enjoy it.\nThis is the main lore:\nAfter the Rapture, you are left on Earth surrounded by sinners. But not everything is lost. God grants you one final chance: if you can survive and build a thriving community, you may be spared. Endure for 33 days, and you will ascend to Heaven.",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610100/a74963d611bea156b9157432fc4c405c78a1a566/ss_a74963d611bea156b9157432fc4c405c78a1a566.1920x1080.jpg?t=1798827400",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610100/8442fedd3f4dbd23ad72c4d895ae013007c624f0/ss_8442fedd3f4dbd23ad72c4d895ae013007c624f0.1920x1080.jpg?t=1798827400",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610100/0abb6d6f531645570ba5a93afc622689d6edd725/ss_0abb6d6f531645570ba5a93afc622689d6edd725.1920x1080.jpg?t=1798827400",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610100/eb3f19324b6695ead47a9cd783217348fe9b352d/ss_eb3f19324b6695ead47a9cd783217348fe9b352d.1920x1080.jpg?t=1798827400",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610100/f2e59311260731540a170bfd3b2c4902b2357d54/ss_f2e59311260731540a170bfd3b2c4902b2357d54.1920x1080.jpg?t=1798827400"
+      ],
+      "requirements": {
+        "minimum": [
+          "操作系统: Windows 10 (64-bit)",
+          "处理器:  Dual-core x86-64 @ 2.0 GHz",
+          "内存: 4096 MB RAM",
+          "显卡: 1 GB VRAM",
+          "存储空间: 需要 1024 MB 可用空间",
+          "声卡: Any DirectX-compatible sound device",
+          "附注事项: Requires a 64-bit OS; keyboard + mouse"
+        ],
+        "recommended": [
+          "操作系统: Windows 10 / 11 (64-bit)",
+          "处理器: Quad-core @ 2.5 GHz",
+          "内存: 8192 MB RAM",
+          "显卡: Any dedicated GPU with 2 GB",
+          "存储空间: 需要 1024 MB 可用空间",
+          "声卡: Any DirectX-compatible sound device",
+          "附注事项: Requires a 64-bit OS; keyboard + mouse"
+        ]
+      },
+      "price": {
+        "free": false,
+        "currency": "CNY",
+        "final": 28.05,
+        "initial": 40.66,
+        "discountPercent": 31
+      },
+      "rating": {
+        "scoreDesc": "Very Positive",
+        "totalReviews": 953,
+        "positive": null,
+        "negative": null,
+        "positiveRate": 91
+      },
+      "storeUrl": "https://store.steampowered.com/app/4610100/",
+      "fetchedAt": "2027-01-01T23:33:45.754Z"
+    }
   }
 ]
